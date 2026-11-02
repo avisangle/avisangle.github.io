@@ -13,7 +13,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       slug: 'macos-full-disk-access-ai-coding-agents',
-      lastModified: '2026-10-06',
+      lastModified: '2026-11-02',
     },
     {
       slug: 'rules-vs-llm-dictation-cleanup',

@@ -16,6 +16,9 @@ const HEADLINE = "Apple's Full Disk Access Change: Audit Your AI Coding Agent"
 const DESCRIPTION =
   "Apple is tightening macOS Full Disk Access over AI agents. See how Claude Code inherits it from your terminal, how to audit it, and how to shrink it."
 const PUBLISHED = "2026-10-06"
+const MODIFIED = "2026-11-02"
+const VIDEO_ID = "yqvgss5b2ME"
+const VIDEO_TITLE = "Full Disk Access Off. My AI Agent Still Read My SSH Keys."
 
 export const metadata: Metadata = {
   // 40 chars: the layout template adds 17, so the rendered title is 57
@@ -129,7 +132,7 @@ const techArticleSchema = JSON.stringify({
   },
   publisher: { "@type": "Person", name: "Avinash Sangle", url: "https://avinashsangle.com" },
   datePublished: PUBLISHED,
-  dateModified: PUBLISHED,
+  dateModified: MODIFIED,
   mainEntityOfPage: { "@type": "WebPage", "@id": POST_URL },
   keywords:
     "macOS Full Disk Access, Claude Code, AI coding agents, Terminal Full Disk Access, Claude Code sandbox, TCC",
@@ -203,6 +206,20 @@ const howToSchema = JSON.stringify({
   ],
 })
 
+const videoSchema = JSON.stringify({
+  "@context": "https://schema.org",
+  "@type": "VideoObject",
+  name: VIDEO_TITLE,
+  description:
+    "I switched off Full Disk Access for my terminal and my AI coding agent could still read my SSH keys. Why it happens, and the 15-minute sandbox fix.",
+  thumbnailUrl: [`https://i.ytimg.com/vi/${VIDEO_ID}/maxresdefault.jpg`],
+  uploadDate: "2026-11-02",
+  duration: "PT1M11S",
+  contentUrl: `https://www.youtube.com/watch?v=${VIDEO_ID}`,
+  embedUrl: `https://www.youtube.com/embed/${VIDEO_ID}`,
+  publisher: { "@type": "Person", name: "Avinash Sangle", url: "https://avinashsangle.com" },
+})
+
 const toc = [
   ["what-is-apple-changing", "What is Apple changing about Full Disk Access?"],
   ["does-claude-code-need-fda", "Does Claude Code need Full Disk Access?"],
@@ -264,6 +281,7 @@ export default function MacosFullDiskAccessAiCodingAgentsPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: breadcrumbSchema }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: faqSchema }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: howToSchema }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: videoSchema }} />
 
       <div className="container-project py-12">
         <Breadcrumb
@@ -303,6 +321,20 @@ export default function MacosFullDiskAccessAiCodingAgentsPage() {
             ))}
           </div>
         </header>
+
+        {/* Video summary (YouTube Short, 9:16) */}
+        <div className="mx-auto mb-12 w-full max-w-md">
+          <div className="aspect-[9/16] overflow-hidden rounded-2xl border border-border">
+            <iframe
+              className="h-full w-full"
+              src={`https://www.youtube.com/embed/${VIDEO_ID}`}
+              title={VIDEO_TITLE}
+              loading="lazy"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowFullScreen
+            />
+          </div>
+        </div>
 
         {/* Direct answer + TL;DR */}
         <section className="mb-12">
