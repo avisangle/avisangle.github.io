@@ -42,7 +42,8 @@
     "yt:upload": "tsx scripts/youtube-upload.ts",
     "yt:playlists": "tsx scripts/youtube-playlists.ts",
     "captions:srt": "tsx scripts/captions-to-srt.ts",
-    "news:render": "tsx scripts/news-render.ts"
+    "news:render": "tsx scripts/news-render.ts",
+    "gallery": "tsx ../../video-kit/scripts/gallery.ts"
   },
   "sideEffects": [
     "*.css"

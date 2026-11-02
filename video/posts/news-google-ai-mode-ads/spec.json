@@ -37,7 +37,6 @@
         "title": { "text": "Now in 10 more countries", "at": 0.1, "emphasis": ["10"] },
         "groups": [
           {
-            "big": 4,
             "items": [
               { "text": "India", "at": "@india" },
               { "text": "Canada", "at": "@canada" },

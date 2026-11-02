@@ -82,6 +82,7 @@ import newsGoogleAiModeAdsScenes from "../public/voiceover/NewsGoogleAiModeAds/s
 import newsGoogleAiModeAdsCaptions from "../public/voiceover/NewsGoogleAiModeAds/captions.json";
 import newsGoogleAiModeAdsSpec from "../posts/news-google-ai-mode-ads/spec.json";
 import { NewsShort, type NewsShortProps, type NewsSpec } from "@kit/compositions/NewsShort";
+import { SceneGallery, galleryMetadata, type SceneGalleryProps } from "@kit/compositions/SceneGallery";
 
 // Legacy export — kept so existing compositions that import { WIDTH, HEIGHT }
 // from "../Root" (if any) continue to resolve to the Shorts canvas.
@@ -428,6 +429,17 @@ export const RemotionRoot: React.FC = () => {
           } satisfies NewsShortProps
         }
         calculateMetadata={(o) => buildCalcMetadata<NewsShortProps>(o.props.scenesData)(o)}
+      />
+      {/* One registry scene from its example, any theme, with layout checks: `npm run gallery`. */}
+      <Composition
+        id="SceneGallery"
+        component={SceneGallery}
+        durationInFrames={120}
+        fps={FPS}
+        width={WIDTH}
+        height={HEIGHT}
+        defaultProps={{ scene: "KineticHook", theme: "paper", check: true } satisfies SceneGalleryProps}
+        calculateMetadata={galleryMetadata}
       />
       <Composition
         id="LibraryShowcase"
