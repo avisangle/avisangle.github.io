@@ -15,7 +15,9 @@ const HEADLINE = "Rules vs LLM for Dictation Cleanup: What I Measured on My Spee
 const DESCRIPTION =
   "I built a dictation app for Mac and Windows, hand-checked my own dictations, and compared offline rules to two cloud LLMs. On everyday speech the rules won."
 const PUBLISHED = "2026-10-04"
-const MODIFIED = "2026-10-21"
+const MODIFIED = "2026-11-02"
+const VIDEO_ID = "JkGK0YauN7s"
+const VIDEO_TITLE = "I Tested Rules vs Two Cloud LLMs on My Dictation. The Rules Won."
 
 export const metadata: Metadata = {
   // 41 chars: the layout template adds 17, so the rendered title is 58
@@ -158,6 +160,20 @@ const faqSchema = JSON.stringify({
   })),
 })
 
+const videoSchema = JSON.stringify({
+  "@context": "https://schema.org",
+  "@type": "VideoObject",
+  name: VIDEO_TITLE,
+  description:
+    "I tested offline hand-written rules against two cloud LLMs for cleaning up my own dictation. The rules won on everyday speech, and a third of the LLM calls returned nothing new.",
+  thumbnailUrl: [`https://i.ytimg.com/vi/${VIDEO_ID}/maxresdefault.jpg`],
+  uploadDate: "2026-11-02",
+  duration: "PT1M14S",
+  contentUrl: `https://www.youtube.com/watch?v=${VIDEO_ID}`,
+  embedUrl: `https://www.youtube.com/embed/${VIDEO_ID}`,
+  publisher: { "@type": "Person", name: "Avinash Sangle", url: "https://avinashsangle.com" },
+})
+
 const toc = [
   ["raw-speech-to-text", "The problem with raw speech-to-text"],
   ["what-i-built", "What I built"],
@@ -176,6 +192,7 @@ export default function RulesVsLlmDictationCleanupPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: techArticleSchema }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: breadcrumbSchema }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: faqSchema }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: videoSchema }} />
 
       <div className="container-project py-12">
         <Breadcrumb
@@ -218,6 +235,20 @@ export default function RulesVsLlmDictationCleanupPage() {
             )}
           </div>
         </header>
+
+        {/* Video summary (YouTube Short, 9:16) */}
+        <div className="mx-auto mb-12 w-full max-w-md">
+          <div className="aspect-[9/16] overflow-hidden rounded-2xl border border-border">
+            <iframe
+              className="h-full w-full"
+              src={`https://www.youtube.com/embed/${VIDEO_ID}`}
+              title={VIDEO_TITLE}
+              loading="lazy"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowFullScreen
+            />
+          </div>
+        </div>
 
         {/* Table of Contents */}
         <Card className="mb-12">

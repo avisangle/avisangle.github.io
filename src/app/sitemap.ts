@@ -17,7 +17,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       slug: 'rules-vs-llm-dictation-cleanup',
-      lastModified: '2026-10-21',
+      lastModified: '2026-11-02',
     },
     {
       slug: 'deepseek-v4-1-flash-multimodal-coding-guide',
