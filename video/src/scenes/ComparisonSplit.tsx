@@ -12,6 +12,15 @@ export type ComparisonSide = {
   body: string;
   color?: string;
   badge?: string;
+  /** Example line with one marked span (stacked layout). */
+  example?: {
+    before?: string;
+    mark: string;
+    after?: string;
+    /** `missing`: dashed gap marker. `wrong`: red strike + replacement note. */
+    markStyle: "missing" | "wrong";
+    note?: string;
+  };
 };
 
 export type ComparisonSplitProps = {
@@ -19,6 +28,10 @@ export type ComparisonSplitProps = {
   left?: ComparisonSide;
   right?: ComparisonSide;
   verdict?: { text: string; color?: string };
+  /** `row` (default): side by side. `stacked`: top/bottom, suits 9:16. */
+  layout?: "row" | "stacked";
+  /** Scene-relative reveal times in seconds, to sync with the VO. */
+  delays?: { left?: number; right?: number; verdict?: number };
 };
 
 const DEFAULT_LEFT: ComparisonSide = {
@@ -32,11 +45,82 @@ const DEFAULT_RIGHT: ComparisonSide = {
   color: COLORS.green,
 };
 
+const Example: React.FC<{
+  ex: NonNullable<ComparisonSide["example"]>;
+  local: number;
+  accent: string;
+}> = ({ ex, local, accent }) => {
+  const { fps } = useVideoConfig();
+  const mark = interpolate(local, [0.8 * fps, 1.3 * fps], [0, 1], {
+    extrapolateLeft: "clamp",
+    extrapolateRight: "clamp",
+  });
+  return (
+    <div
+      style={{
+        fontFamily: FONTS.mono,
+        fontSize: 40,
+        lineHeight: 1.5,
+        color: COLORS.textPrimary,
+        background: COLORS.codeBg,
+        border: `2px solid ${COLORS.codeBorder}`,
+        borderRadius: 20,
+        padding: "24px 28px",
+      }}
+    >
+      {ex.before}
+      <span style={{ position: "relative", display: "inline-block" }}>
+        <span
+          style={{
+            color: ex.markStyle === "wrong" && mark > 0.5 ? COLORS.red : COLORS.textPrimary,
+            outline:
+              ex.markStyle === "missing" && mark > 0
+                ? `3px dashed ${accent}`
+                : undefined,
+            outlineOffset: 4,
+            borderRadius: 6,
+            padding: ex.markStyle === "missing" ? "0 6px" : undefined,
+          }}
+        >
+          {ex.mark}
+        </span>
+        {ex.markStyle === "wrong" && (
+          <span
+            style={{
+              position: "absolute",
+              left: -4,
+              top: "55%",
+              height: 5,
+              width: `calc(${mark * 100}% + 8px)`,
+              background: COLORS.red,
+              borderRadius: 3,
+            }}
+          />
+        )}
+      </span>
+      {ex.after}
+      {ex.note && (
+        <div
+          style={{
+            opacity: mark,
+            fontSize: 30,
+            color: accent,
+            marginTop: 8,
+          }}
+        >
+          {ex.note}
+        </div>
+      )}
+    </div>
+  );
+};
+
 const SideCard: React.FC<{
   side: ComparisonSide;
   delay: number;
   from: "left" | "right";
-}> = ({ side, delay, from }) => {
+  stacked?: boolean;
+}> = ({ side, delay, from, stacked = false }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const local = frame - delay;
@@ -63,10 +147,10 @@ const SideCard: React.FC<{
         background: COLORS.bgRaised,
         border: `2px solid ${COLORS.codeBorder}`,
         borderRadius: 28,
-        padding: "56px 48px",
+        padding: stacked ? "40px 44px 40px 52px" : "56px 48px",
         display: "flex",
         flexDirection: "column",
-        gap: 32,
+        gap: stacked ? 22 : 32,
         position: "relative",
         overflow: "hidden",
       }}
@@ -97,7 +181,7 @@ const SideCard: React.FC<{
         style={{
           fontFamily: FONTS.sans,
           fontWeight: 700,
-          fontSize: 56,
+          fontSize: stacked ? 54 : 56,
           color: COLORS.textPrimary,
           lineHeight: 1.2,
           letterSpacing: -0.5,
@@ -105,6 +189,7 @@ const SideCard: React.FC<{
       >
         {side.body}
       </div>
+      {side.example && <Example ex={side.example} local={local} accent={accent} />}
       {side.badge && (
         <div
           style={{
@@ -130,9 +215,12 @@ export const ComparisonSplit: React.FC<ComparisonSplitProps> = ({
   left = DEFAULT_LEFT,
   right = DEFAULT_RIGHT,
   verdict,
+  layout = "row",
+  delays,
 }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
+  const stacked = layout === "stacked";
 
   const headerOpacity = interpolate(frame, [0, 0.5 * fps], [0, 1], {
     easing: Easing.bezier(...EASING.enter),
@@ -140,7 +228,7 @@ export const ComparisonSplit: React.FC<ComparisonSplitProps> = ({
     extrapolateRight: "clamp",
   });
 
-  const verdictDelay = 1.6 * fps;
+  const verdictDelay = (delays?.verdict ?? 1.6) * fps;
   const verdictOpacity = interpolate(
     frame,
     [verdictDelay, verdictDelay + 0.5 * fps],
@@ -188,12 +276,13 @@ export const ComparisonSplit: React.FC<ComparisonSplitProps> = ({
         style={{
           flex: 1,
           display: "flex",
+          flexDirection: stacked ? "column" : "row",
           gap: 32,
           alignItems: "stretch",
         }}
       >
-        <SideCard side={left} delay={0.3 * fps} from="left" />
-        <SideCard side={right} delay={0.9 * fps} from="right" />
+        <SideCard side={left} delay={(delays?.left ?? 0.3) * fps} from="left" stacked={stacked} />
+        <SideCard side={right} delay={(delays?.right ?? 0.9) * fps} from="right" stacked={stacked} />
       </div>
       {verdict && (
         <div

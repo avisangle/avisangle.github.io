@@ -1,0 +1,25 @@
+{
+  "format": "short",
+  "title": "Gemini 4 Argon Is Half the Price of Opus. It Still Cost More.",
+  "description": "Gemini 4 Argon is half the per-token price of Claude Opus until November 30. On a real coding test it still cost more.\n\nGoogle's own benchmarks split: Argon wins DeepSWE (77.9 vs 74.2) and loses Terminal-Bench (57.4 vs 66.4). In an independent run on a real codebase, Argon passed 16 of 20 vs 13 for Opus, but produced 2.8x the output tokens, so the bill came out 26% higher at the intro price. On December 1 the price moves to $4 / $20 per million tokens, and the same test lands around 2.5x Opus. It was also about twice as slow per run.\n\nYou can try it from Claude Code this month through a LiteLLM proxy. Set DISABLE_PROMPT_CACHING=1 or every request fails.\n\nFull setup: https://avinashsangle.com/blog/gemini-4-argon-agentic-coding-guide\n\n#Gemini #ClaudeCode #AICoding #LLM #DeveloperTools",
+  "tags": [
+    "gemini 4 argon",
+    "gemini 4 argon pricing",
+    "gemini vs claude opus",
+    "gemini 4 argon claude code",
+    "litellm proxy",
+    "claude code litellm",
+    "agentic coding",
+    "ai coding benchmark",
+    "llm cost comparison",
+    "deepswe",
+    "terminal bench",
+    "claude opus"
+  ],
+  "categoryId": "28",
+  "privacy": "private",
+  "selfDeclaredMadeForKids": false,
+  "embeddable": true,
+  "blogUrl": "https://avinashsangle.com/blog/gemini-4-argon-agentic-coding-guide",
+  "compositionId": "Gemini4Argon"
+}

@@ -1,0 +1,12 @@
+{
+  "compositionId": "Gemini4Argon",
+  "scenes": [
+    { "id": "scene-1-hook", "text": "Gemini 4 Argon costs half what Opus does per token, until November thirtieth. In a real coding test, it still cost more." },
+    { "id": "scene-2-bench", "text": "On Google's own numbers it's close. Argon wins one coding benchmark, seventy-eight to seventy-four, and loses the terminal benchmark, fifty-seven to sixty-six." },
+    { "id": "scene-3-test", "text": "Then a developer ran both on a real codebase. Argon passed more runs, sixteen to thirteen, but wrote almost three times the tokens, so it cost a quarter more, even at the intro price." },
+    { "id": "scene-4-price", "text": "On December first the price doubles to match Opus, and that same test comes out about two and a half times more expensive." },
+    { "id": "scene-5-speed", "text": "It's also about twice as slow per run, and one reply that was just the word okay took thirty-seven seconds." },
+    { "id": "scene-6-setup", "text": "If you live in Claude Code, you can still try it this month through a local proxy. Set one flag to switch prompt caching off, or every request fails." },
+    { "id": "scene-7-outro", "text": "Test it on your own tasks while it's cheap, and compare the final bill. That's the number that flipped. Full setup, link in the description." }
+  ]
+}

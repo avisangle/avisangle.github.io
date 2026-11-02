@@ -1,0 +1,119 @@
+1
+00:00:00,000 --> 00:00:02,080
+I switched off Full Disk Access for
+
+2
+00:00:02,107 --> 00:00:04,720
+my terminal, and my AI agent could
+
+3
+00:00:04,773 --> 00:00:07,000
+still read my SSH keys.
+
+4
+00:00:07,413 --> 00:00:09,600
+Apple just said it's tightening that permission
+
+5
+00:00:09,650 --> 00:00:11,200
+because of AI agents.
+
+6
+00:00:11,314 --> 00:00:13,360
+Claude Code never asks for it.
+
+7
+00:00:13,493 --> 00:00:16,320
+It borrows whatever your terminal has, so
+
+8
+00:00:16,360 --> 00:00:18,400
+a grant you gave iTerm years ago
+
+9
+00:00:18,440 --> 00:00:20,880
+for a backup tool now covers every
+
+10
+00:00:20,960 --> 00:00:23,600
+agent you run there, your Mail, your
+
+11
+00:00:23,671 --> 00:00:25,760
+Messages, your Safari history.
+
+12
+00:00:26,373 --> 00:00:28,000
+So I turned it off and tested.
+
+13
+00:00:28,120 --> 00:00:30,480
+Those three folders came back blocked.
+
+14
+00:00:30,608 --> 00:00:33,440
+Then I listed my SSH folder, and
+
+15
+00:00:33,467 --> 00:00:34,840
+there were my keys.
+
+16
+00:00:35,232 --> 00:00:37,280
+That permission only guards a few Apple
+
+17
+00:00:37,350 --> 00:00:37,920
+folders.
+
+18
+00:00:38,032 --> 00:00:41,360
+Your SSH keys, cloud logins and
+
+19
+00:00:41,420 --> 00:00:44,240
+project secrets sit in your home folder,
+
+20
+00:00:44,260 --> 00:00:46,240
+and the Claude Code sandbox that would
+
+21
+00:00:46,307 --> 00:00:48,160
+block them is off by default.
+
+22
+00:00:48,900 --> 00:00:50,480
+The fix takes fifteen minutes.
+
+23
+00:00:50,608 --> 00:00:52,640
+Turn your terminal off in that settings
+
+24
+00:00:52,704 --> 00:00:55,840
+pane, restart it, then switch the sandbox
+
+25
+00:00:55,947 --> 00:00:57,840
+on and limit reads to the project
+
+26
+00:00:57,860 --> 00:00:58,320
+you're in.
+
+27
+00:00:58,853 --> 00:01:00,640
+If you run any coding agent from
+
+28
+00:01:00,720 --> 00:01:03,120
+a Mac terminal, check that pane today.
+
+29
+00:01:03,264 --> 00:01:05,440
+Mine looked safe and wasn't.
+
+30
+00:01:05,568 --> 00:01:08,560
+Full checklist, link in the description.

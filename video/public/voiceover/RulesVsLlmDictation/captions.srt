@@ -1,0 +1,131 @@
+1
+00:00:00,000 --> 00:00:02,560
+I tested hand-written rules against two cloud
+
+2
+00:00:02,680 --> 00:00:04,640
+L L Ms on my own dictation.
+
+3
+00:00:04,780 --> 00:00:06,280
+The rules won.
+
+4
+00:00:06,620 --> 00:00:09,760
+Raw speech-to-text gives you this: um, so
+
+5
+00:00:09,808 --> 00:00:12,240
+move the call to Tuesday, scratch that,
+
+6
+00:00:12,312 --> 00:00:14,400
+Wednesday, and let Sam know.
+
+7
+00:00:14,620 --> 00:00:17,280
+You meant one clean sentence, and somebody
+
+8
+00:00:17,340 --> 00:00:18,401
+has to fix the rest.
+
+9
+00:00:19,080 --> 00:00:20,800
+The usual fix is handing it to
+
+10
+00:00:20,853 --> 00:00:22,960
+an AI to tidy up, so I
+
+11
+00:00:23,013 --> 00:00:25,360
+built both paths into my dictation app
+
+12
+00:00:25,500 --> 00:00:27,520
+and scored them against what I meant
+
+13
+00:00:27,547 --> 00:00:28,080
+to write.
+
+14
+00:00:28,693 --> 00:00:31,360
+On everyday speech the rules did better,
+
+15
+00:00:31,400 --> 00:00:33,360
+and the AI only pulled ahead on
+
+16
+00:00:33,460 --> 00:00:36,080
+odd edge cases, because a model gets
+
+17
+00:00:36,151 --> 00:00:38,320
+creative, and that's a bug when you
+
+18
+00:00:38,368 --> 00:00:40,000
+just want your words written down.
+
+19
+00:00:40,400 --> 00:00:42,640
+A rule's worst case is a missed
+
+20
+00:00:42,707 --> 00:00:43,120
+comma.
+
+21
+00:00:43,400 --> 00:00:45,520
+A model's worst case is changing a
+
+22
+00:00:45,584 --> 00:00:46,400
+word you meant.
+
+23
+00:00:47,152 --> 00:00:49,680
+Then I counted the AI calls: fifty
+
+24
+00:00:49,740 --> 00:00:51,600
+out of a hundred and forty-six came
+
+25
+00:00:51,648 --> 00:00:53,680
+back with exactly what the rules already
+
+26
+00:00:53,800 --> 00:00:56,800
+had mostly on short phrases, so now
+
+27
+00:00:56,853 --> 00:00:59,440
+anything under six words skips the AI
+
+28
+00:00:59,498 --> 00:01:00,160
+completely.
+
+29
+00:01:00,853 --> 00:01:02,800
+If your app sends every request to
+
+30
+00:01:02,840 --> 00:01:05,120
+a model, test it against the boring
+
+31
+00:01:05,160 --> 00:01:06,080
+version first.
+
+32
+00:01:06,267 --> 00:01:08,400
+In mine, the boring version won.
+
+33
+00:01:08,544 --> 00:01:11,520
+Full numbers, link in the description.

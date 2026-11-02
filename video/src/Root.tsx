@@ -35,6 +35,19 @@ import {
 } from "./compositions/AntCliGettingStarted";
 import { Gemini35Flash, Gemini35FlashProps } from "./compositions/Gemini35Flash";
 import {
+  RulesVsLlmDictation,
+  RulesVsLlmDictationProps,
+} from "./compositions/RulesVsLlmDictation";
+import {
+  MacosFullDiskAccess,
+  MacosFullDiskAccessProps,
+} from "./compositions/MacosFullDiskAccess";
+import { Gemini4Argon, Gemini4ArgonProps } from "./compositions/Gemini4Argon";
+import {
+  LIBRARY_SHOWCASE_FRAMES,
+  LibraryShowcase,
+} from "./compositions/LibraryShowcase";
+import {
   FPS,
   LONG_HEIGHT,
   LONG_THUMBNAIL_HOLD_FRAMES,
@@ -53,6 +66,9 @@ import regressionProofScenes from "../public/voiceover/RegressionProofClaudeCode
 import regressionProofLongFormScenes from "../public/voiceover/RegressionProofLongForm/scenes.json";
 import antCliGettingStartedScenes from "../public/voiceover/AntCliGettingStarted/scenes.json";
 import gemini35FlashScenes from "../public/voiceover/Gemini35Flash/scenes.json";
+import rulesVsLlmDictationScenes from "../public/voiceover/RulesVsLlmDictation/scenes.json";
+import macosFdaScenes from "../public/voiceover/MacosFullDiskAccess/scenes.json";
+import gemini4ArgonScenes from "../public/voiceover/Gemini4Argon/scenes.json";
 
 // Legacy export — kept so existing compositions that import { WIDTH, HEIGHT }
 // from "../Root" (if any) continue to resolve to the Shorts canvas.
@@ -294,6 +310,64 @@ export const RemotionRoot: React.FC = () => {
         calculateMetadata={buildCalcMetadata<Gemini35FlashProps>(
           gemini35FlashScenes,
         )}
+      />
+      <Composition
+        id="RulesVsLlmDictation"
+        component={RulesVsLlmDictation}
+        durationInFrames={2200}
+        fps={FPS}
+        width={WIDTH}
+        height={HEIGHT}
+        defaultProps={
+          {
+            sceneDurations: [213, 374, 289, 554, 224, 188, 339],
+            audioOffsetFrames: 0,
+            thumbnailSrc: "thumbnails/rules-vs-llm-dictation-cleanup.png",
+          } satisfies RulesVsLlmDictationProps
+        }
+        calculateMetadata={buildCalcMetadata<RulesVsLlmDictationProps>(
+          rulesVsLlmDictationScenes,
+        )}
+      />
+      <Composition
+        id="MacosFullDiskAccess"
+        component={MacosFullDiskAccess}
+        durationInFrames={2100}
+        fps={FPS}
+        width={WIDTH}
+        height={HEIGHT}
+        defaultProps={
+          {
+            sceneDurations: [],
+            audioOffsetFrames: 0,
+            thumbnailSrc: "thumbnails/macos-full-disk-access-ai-coding-agents.png",
+          } satisfies MacosFullDiskAccessProps
+        }
+        calculateMetadata={buildCalcMetadata<MacosFullDiskAccessProps>(macosFdaScenes)}
+      />
+      <Composition
+        id="Gemini4Argon"
+        component={Gemini4Argon}
+        durationInFrames={2100}
+        fps={FPS}
+        width={WIDTH}
+        height={HEIGHT}
+        defaultProps={
+          {
+            sceneDurations: [],
+            audioOffsetFrames: 0,
+            thumbnailSrc: "thumbnails/gemini-4-argon-agentic-coding-guide.png",
+          } satisfies Gemini4ArgonProps
+        }
+        calculateMetadata={buildCalcMetadata<Gemini4ArgonProps>(gemini4ArgonScenes)}
+      />
+      <Composition
+        id="LibraryShowcase"
+        component={LibraryShowcase}
+        durationInFrames={LIBRARY_SHOWCASE_FRAMES}
+        fps={FPS}
+        width={WIDTH}
+        height={HEIGHT}
       />
     </>
   );

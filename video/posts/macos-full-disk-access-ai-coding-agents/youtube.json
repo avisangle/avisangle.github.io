@@ -1,0 +1,25 @@
+{
+  "format": "short",
+  "title": "Full Disk Access Off. My AI Agent Still Read My SSH Keys.",
+  "description": "I switched off Full Disk Access for my terminal and my AI coding agent could still list my SSH keys. Apple says it is tightening that permission because of AI agents, but Claude Code never asks for it: it inherits whatever your terminal already has.\n\nWith the grant off, Mail, Messages and Safari came back blocked. ~/.ssh, cloud logins and .env files are outside that permission entirely, and the Claude Code sandbox that would block them is off by default.\n\nThe 15-minute fix: switch your terminal off under Privacy & Security, Full Disk Access, restart it, turn on /sandbox and limit reads to the project folder.\n\nFull checklist: https://avinashsangle.com/blog/macos-full-disk-access-ai-coding-agents\n\n#ClaudeCode #macOS #AIAgents #DevSecOps #DeveloperTools",
+  "tags": [
+    "macos full disk access",
+    "full disk access terminal",
+    "claude code sandbox",
+    "claude code security",
+    "ai coding agent security",
+    "ssh keys",
+    "iterm2",
+    "macos privacy settings",
+    "codex cli",
+    "gemini cli",
+    "developer security",
+    "claude code"
+  ],
+  "categoryId": "28",
+  "privacy": "private",
+  "selfDeclaredMadeForKids": false,
+  "embeddable": true,
+  "blogUrl": "https://avinashsangle.com/blog/macos-full-disk-access-ai-coding-agents",
+  "compositionId": "MacosFullDiskAccess"
+}

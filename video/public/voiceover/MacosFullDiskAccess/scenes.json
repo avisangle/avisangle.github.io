@@ -1,0 +1,84 @@
+{
+  "compositionId": "MacosFullDiskAccess",
+  "voiceId": "nPczCjzI2devNBz1zQrb",
+  "modelId": "eleven_v3",
+  "voiceSettings": {
+    "stability": 0.75,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "use_speaker_boost": true
+  },
+  "masterFile": "master.mp3",
+  "fps": 30,
+  "audioOffsetFrames": 15,
+  "sceneSeparators": {
+    "default": " ... ",
+    "bridge": " "
+  },
+  "audioDurationSeconds": 68.56,
+  "scenes": [
+    {
+      "id": "scene-1-hook",
+      "text": "I switched off Full Disk Access for my terminal, and my AI agent could still read my SSH keys.",
+      "spokenText": "I switched off Full Disk Access for my terminal, and my AI agent could still read my SSH keys.",
+      "startSeconds": 0,
+      "durationSeconds": 7.413,
+      "bridge": false,
+      "precedingSeparator": ""
+    },
+    {
+      "id": "scene-2-inherit",
+      "text": "Apple just said it's tightening that permission because of AI agents. Claude Code never asks for it. It borrows whatever your terminal has, so a grant you gave iTerm years ago for a backup tool now covers every agent you run there,",
+      "spokenText": "Apple just said it's tightening that permission because of AI agents. Claude Code never asks for it. It borrows whatever your terminal has, so a grant you gave iTerm years ago for a backup tool now covers every agent you run there,",
+      "startSeconds": 7.413,
+      "durationSeconds": 14.779,
+      "bridge": false,
+      "precedingSeparator": " ... "
+    },
+    {
+      "id": "scene-3-data",
+      "text": "your Mail, your Messages, your Safari history.",
+      "spokenText": "your Mail, your Messages, your Safari history.",
+      "startSeconds": 22.192,
+      "durationSeconds": 4.181000000000001,
+      "bridge": true,
+      "precedingSeparator": " "
+    },
+    {
+      "id": "scene-4-test",
+      "text": "So I turned it off and tested. Those three folders came back blocked. Then I listed my SSH folder, and there were my keys.",
+      "spokenText": "So I turned it off and tested. Those three folders came back blocked. Then I listed my SSH folder, and there were my keys.",
+      "startSeconds": 26.373,
+      "durationSeconds": 8.858999999999998,
+      "bridge": false,
+      "precedingSeparator": " ... "
+    },
+    {
+      "id": "scene-5-gap",
+      "text": "That permission only guards a few Apple folders. Your SSH keys, cloud logins and project secrets sit in your home folder, and the Claude Code sandbox that would block them is off by default.",
+      "spokenText": "That permission only guards a few Apple folders. Your SSH keys, cloud logins and project secrets sit in your home folder, and the Claude Code sandbox that would block them is off by default.",
+      "startSeconds": 35.232,
+      "durationSeconds": 13.668,
+      "bridge": false,
+      "precedingSeparator": " ... "
+    },
+    {
+      "id": "scene-6-fix",
+      "text": "The fix takes fifteen minutes. Turn your terminal off in that settings pane, restart it, then switch the sandbox on and limit reads to the project you're in.",
+      "spokenText": "The fix takes fifteen minutes. Turn your terminal off in that settings pane, restart it, then switch the sandbox on and limit reads to the project you're in.",
+      "startSeconds": 48.9,
+      "durationSeconds": 9.953000000000003,
+      "bridge": false,
+      "precedingSeparator": " ... "
+    },
+    {
+      "id": "scene-7-outro",
+      "text": "If you run any coding agent from a Mac terminal, check that pane today. Mine looked safe and wasn't. Full checklist, link in the description.",
+      "spokenText": "If you run any coding agent from a Mac terminal, check that pane today. Mine looked safe and wasn't. Full checklist, link in the description.",
+      "startSeconds": 58.853,
+      "durationSeconds": 9.707,
+      "bridge": false,
+      "precedingSeparator": " ... "
+    }
+  ]
+}

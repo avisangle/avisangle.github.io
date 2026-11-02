@@ -7,7 +7,9 @@
  *  - Inter-scene pauses are real audio silence, not awkward stitching
  *  - Boundaries are exact (no per-clip clipping, no leading-word truncation)
  *
- * Run: npm run vo
+ * Run: npm run vo                 (uses the inline SCENES below)
+ *      npm run vo -- <slug>       (reads posts/<slug>/vo.json:
+ *                                  { compositionId, scenes: Scene[] })
  *
  * Env (loaded from video/.env):
  *   ELEVENLABS_API_KEY    — required
@@ -21,6 +23,7 @@ import {
   copyFileSync,
   existsSync,
   mkdirSync,
+  readFileSync,
   writeFileSync,
 } from "node:fs";
 import { dirname, join } from "node:path";
@@ -34,7 +37,7 @@ const execFileAsync = promisify(execFile);
 // `npm run vo` invokes tsx from the package root, so cwd === video/.
 loadEnv();
 
-const COMPOSITION_ID = "Gemini35Flash";
+const INLINE_COMPOSITION_ID = "RulesVsLlmDictation";
 
 // Inter-scene separators. Default is an ellipsis pause; the bridge
 // variant is a single space so the voice flows continuously across the
@@ -55,38 +58,58 @@ type Scene = {
   bridge?: boolean;
 };
 
-const SCENES: ReadonlyArray<Scene> = [
+const INLINE_SCENES: ReadonlyArray<Scene> = [
   {
-    id: "scene-1-title",
+    id: "scene-1-versus",
     text:
-      "Three reasons to route your next agent task to Gemini 3.5 Flash, not Claude.",
+      "I tested hand-written rules against two cloud LLMs on my own dictation. The rules won.",
   },
   {
-    id: "scene-2-price",
+    id: "scene-2-diff",
     text:
-      "One — price. A dollar fifty per million tokens in, nine out — roughly a third of what an Opus agent loop costs you today.",
+      "Raw speech-to-text gives you this: um, so move the call to Tuesday, scratch that, Wednesday, and let Sam know. You meant one clean sentence, and somebody has to fix the rest.",
   },
   {
-    id: "scene-3-benchmark",
+    id: "scene-3-two-paths",
     text:
-      "Two — it's genuinely good at the agent part. On the benchmark that measures calling tools and chaining them together, Flash scored about eighty-four percent, past Claude's own Opus 4.7 — and Google only shipped it eight days ago.",
+      "The usual fix is handing it to an AI to tidy up, so I built both paths into my dictation app and scored them against what I meant to write.",
   },
   {
-    id: "scene-4-routing",
+    id: "scene-4-comparison",
     text:
-      "Three — you don't have to switch everything. If your agent spends most of its time calling tools and planning, not editing files, that's the work to move: send it to Flash, and keep the actual repo edits on Claude Code.",
+      "On everyday speech the rules did better, and the AI only pulled ahead on odd edge cases, because a model gets creative, and that's a bug when you just want your words written down. A rule's worst case is a missed comma. A model's worst case is changing a word you meant.",
   },
   {
-    id: "scene-5-trap",
+    id: "scene-5-metric",
     text:
-      "But there's a trap. Flash defaults to thinking hard on every call, so a script you copied from the docs quietly burns thirty to fifty percent more on a long loop. Turn that down to low, and you get the price you were promised.",
+      "Then I counted the AI calls: fifty out of a hundred and forty-six came back with exactly what the rules already had —",
   },
   {
-    id: "scene-6-outro",
+    id: "scene-6-gate",
     text:
-      "Three reasons to move the work — one setting that decides if it's actually cheaper.",
+      "mostly on short phrases, so now anything under six words skips the AI completely.",
+    bridge: true,
+  },
+  {
+    id: "scene-7-outro",
+    text:
+      "If your app sends every request to a model, test it against the boring version first. In mine, the boring version won. Full numbers, link in the description.",
   },
 ];
+
+// Per-post scene file wins over the inline list, so several videos can be
+// voiced without editing this script.
+const slugArg = process.argv[2];
+const voFile = slugArg ? join(process.cwd(), "posts", slugArg, "vo.json") : null;
+if (voFile && !existsSync(voFile)) {
+  console.error(`No vo.json at ${voFile}`);
+  process.exit(1);
+}
+const voSpec = voFile
+  ? (JSON.parse(readFileSync(voFile, "utf8")) as { compositionId: string; scenes: Scene[] })
+  : null;
+const COMPOSITION_ID = voSpec?.compositionId ?? INLINE_COMPOSITION_ID;
+const SCENES: ReadonlyArray<Scene> = voSpec?.scenes ?? INLINE_SCENES;
 
 const apiKey = process.env.ELEVENLABS_API_KEY;
 const voiceId = process.env.ELEVENLABS_VOICE_ID ?? "nPczCjzI2devNBz1zQrb";

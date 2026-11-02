@@ -882,3 +882,13 @@ Chose push over the ISR-pull variant (built first) because the scout repo is PRI
 Scout side (separate repo): build_dashboard.py emits canonical→bio + nav (absolute URLs) + SEO title/desc; new "Publish dashboard to bio site" step in hybrid-fetch.yml (guarded by BIO_REPO_TOKEN); Cloudflare automation deleted. Manual: create BIO_REPO_TOKEN (Contents:write on bio repo) in scout secrets; delete the CF Worker.
 - 2026-10-06 PR 84: merged topic suggestion (Apple macOS Full Disk Access) via squash
 - 2026-10-06 macos-full-disk-access-ai-coding-agents: research brief saved to .claude/content-briefs/ (uncommitted)
+- 2026-10-20 PR-90: merged topic suggestion Gemini 4 Argon Agentic Coding Guide (f8891c3)
+- 2026-10-20 gemini-4-argon-agentic-coding-guide: content brief written, 6 topic-suggestion claims corrected (.claude/content-briefs/gemini-4-argon-agentic-coding-guide.md, uncommitted)
+- 2026-10-20 gemini-4-argon-agentic-coding-guide: blog post published with original API + Claude Code/LiteLLM test data, IndexNow 200 (5ae8612)
+- 2026-10-20 gemini-4-argon-agentic-coding-guide: OG image + 6 social drafts, Reddit r/ClaudeAI + r/LLMDevs, GSC sitemap resubmitted (3ba8de6)
+- 2026-10-21 roundhand-windows: blog post, project page, projects.ts, llms.txt, sitemap and dev.to/Reddit drafts updated for the Windows release (Parakeet via ONNX, C#/.NET 10, password-field wording corrected per windows-32 session), pushed to main, live, IndexNow 200 (7a60046)
+- 2026-11-02 lead-scoring-agent project page: added /projects/lead-scoring-agent with SEO/AEO schemas, OG image, sitemap, llms.txt (27da2c7)
+- 2026-11-02 video rules-vs-llm-dictation-cleanup: pilot short on the upgraded scene library (transitions, Backdrop/SceneShell, Versus, DiffReveal, FlowDiagram, MetricMorph, SFX) rendered to video/out/, not yet uploaded (uncommitted)
+- 2026-11-02 video rules-vs-llm-dictation-cleanup: uploaded to YouTube as Private with English captions, ID JkGK0YauN7s (uncommitted)
+- 2026-11-02 video-blog-embed rules-vs-llm-dictation-cleanup: Short JkGK0YauN7s embedded + VideoObject schema, sitemap/dateModified bumped, build passes (uncommitted; hold push until video is Public)
+- 2026-11-02 video kit: src/kit/ (7 themes, 8 backdrops, 13 transitions, VideoShell, motion primitives) + 12 new scenes + LibraryShowcase reel; sample shorts MacosFullDiskAccess (terminal) and Gemini4Argon (synth) rendered to video/out/, not uploaded (uncommitted)

@@ -1,0 +1,1290 @@
+[
+  {
+    "text": " I",
+    "startMs": 0,
+    "endMs": 160,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " switched",
+    "startMs": 196,
+    "endMs": 480,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " off",
+    "startMs": 540,
+    "endMs": 720,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Full",
+    "startMs": 784,
+    "endMs": 1040,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Disk",
+    "startMs": 1104,
+    "endMs": 1360,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Access",
+    "startMs": 1440,
+    "endMs": 1920,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " for",
+    "startMs": 1960,
+    "endMs": 2080,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " my",
+    "startMs": 2107,
+    "endMs": 2160,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " terminal,",
+    "startMs": 2222,
+    "endMs": 3120,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " and",
+    "startMs": 3160,
+    "endMs": 3280,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " my",
+    "startMs": 3333,
+    "endMs": 3440,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " AI",
+    "startMs": 3600,
+    "endMs": 3920,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " agent",
+    "startMs": 4000,
+    "endMs": 4400,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " could",
+    "startMs": 4453,
+    "endMs": 4720,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " still",
+    "startMs": 4773,
+    "endMs": 5040,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " read",
+    "startMs": 5104,
+    "endMs": 5360,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " my",
+    "startMs": 5413,
+    "endMs": 5520,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " SSH",
+    "startMs": 5700,
+    "endMs": 6240,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " keys.",
+    "startMs": 6320,
+    "endMs": 7000,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " ...",
+    "startMs": 7090,
+    "endMs": 7360,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Apple",
+    "startMs": 7413,
+    "endMs": 7680,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " just",
+    "startMs": 7744,
+    "endMs": 8000,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " said",
+    "startMs": 8032,
+    "endMs": 8160,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " it's",
+    "startMs": 8213,
+    "endMs": 8400,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " tightening",
+    "startMs": 8444,
+    "endMs": 8880,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " that",
+    "startMs": 8912,
+    "endMs": 9040,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " permission",
+    "startMs": 9091,
+    "endMs": 9600,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " because",
+    "startMs": 9650,
+    "endMs": 10000,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " of",
+    "startMs": 10053,
+    "endMs": 10160,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " AI",
+    "startMs": 10293,
+    "endMs": 10560,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " agents.",
+    "startMs": 10640,
+    "endMs": 11200,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Claude",
+    "startMs": 11314,
+    "endMs": 12000,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Code",
+    "startMs": 12080,
+    "endMs": 12400,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " never",
+    "startMs": 12440,
+    "endMs": 12640,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " asks",
+    "startMs": 12704,
+    "endMs": 12960,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " for",
+    "startMs": 13000,
+    "endMs": 13120,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " it.",
+    "startMs": 13173,
+    "endMs": 13360,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " It",
+    "startMs": 13493,
+    "endMs": 13760,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " borrows",
+    "startMs": 13840,
+    "endMs": 14320,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " whatever",
+    "startMs": 14356,
+    "endMs": 14640,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " your",
+    "startMs": 14672,
+    "endMs": 14800,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " terminal",
+    "startMs": 14844,
+    "endMs": 15200,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " has,",
+    "startMs": 15320,
+    "endMs": 16080,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " so",
+    "startMs": 16160,
+    "endMs": 16320,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 16360,
+    "endMs": 16400,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " grant",
+    "startMs": 16467,
+    "endMs": 16800,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " you",
+    "startMs": 16840,
+    "endMs": 16960,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " gave",
+    "startMs": 17008,
+    "endMs": 17200,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " iTerm",
+    "startMs": 17333,
+    "endMs": 17840,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " years",
+    "startMs": 17880,
+    "endMs": 18080,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " ago",
+    "startMs": 18160,
+    "endMs": 18400,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " for",
+    "startMs": 18440,
+    "endMs": 18560,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 18600,
+    "endMs": 18640,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " backup",
+    "startMs": 18709,
+    "endMs": 19120,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " tool",
+    "startMs": 19184,
+    "endMs": 19440,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " now",
+    "startMs": 19600,
+    "endMs": 20080,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " covers",
+    "startMs": 20137,
+    "endMs": 20480,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " every",
+    "startMs": 20547,
+    "endMs": 20880,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " agent",
+    "startMs": 20960,
+    "endMs": 21360,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " you",
+    "startMs": 21380,
+    "endMs": 21440,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " run",
+    "startMs": 21500,
+    "endMs": 21680,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " there,",
+    "startMs": 21720,
+    "endMs": 22080,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " your",
+    "startMs": 22192,
+    "endMs": 22640,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Mail,",
+    "startMs": 22720,
+    "endMs": 23120,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " your",
+    "startMs": 23216,
+    "endMs": 23600,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Messages,",
+    "startMs": 23671,
+    "endMs": 24320,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " your",
+    "startMs": 24400,
+    "endMs": 24720,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Safari",
+    "startMs": 24789,
+    "endMs": 25200,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " history.",
+    "startMs": 25260,
+    "endMs": 25760,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " ...",
+    "startMs": 25900,
+    "endMs": 26320,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " So",
+    "startMs": 26373,
+    "endMs": 26480,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " I",
+    "startMs": 26560,
+    "endMs": 26640,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " turned",
+    "startMs": 26674,
+    "endMs": 26880,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " it",
+    "startMs": 26933,
+    "endMs": 27040,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " off",
+    "startMs": 27100,
+    "endMs": 27280,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " and",
+    "startMs": 27320,
+    "endMs": 27440,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " tested.",
+    "startMs": 27509,
+    "endMs": 28000,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Those",
+    "startMs": 28120,
+    "endMs": 28720,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " three",
+    "startMs": 28760,
+    "endMs": 28960,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " folders",
+    "startMs": 29020,
+    "endMs": 29440,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " came",
+    "startMs": 29488,
+    "endMs": 29680,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " back",
+    "startMs": 29728,
+    "endMs": 29920,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " blocked.",
+    "startMs": 29980,
+    "endMs": 30480,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Then",
+    "startMs": 30608,
+    "endMs": 31120,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " I",
+    "startMs": 31160,
+    "endMs": 31200,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " listed",
+    "startMs": 31257,
+    "endMs": 31600,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " my",
+    "startMs": 31680,
+    "endMs": 31840,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " SSH",
+    "startMs": 31980,
+    "endMs": 32400,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " folder,",
+    "startMs": 32457,
+    "endMs": 33280,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " and",
+    "startMs": 33320,
+    "endMs": 33440,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " there",
+    "startMs": 33467,
+    "endMs": 33600,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " were",
+    "startMs": 33632,
+    "endMs": 33760,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " my",
+    "startMs": 33813,
+    "endMs": 33920,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " keys.",
+    "startMs": 34032,
+    "endMs": 34840,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " ...",
+    "startMs": 34930,
+    "endMs": 35200,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " That",
+    "startMs": 35232,
+    "endMs": 35360,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " permission",
+    "startMs": 35411,
+    "endMs": 35920,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " only",
+    "startMs": 36000,
+    "endMs": 36320,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " guards",
+    "startMs": 36366,
+    "endMs": 36640,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 36720,
+    "endMs": 36800,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " few",
+    "startMs": 36840,
+    "endMs": 36960,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Apple",
+    "startMs": 37013,
+    "endMs": 37280,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " folders.",
+    "startMs": 37350,
+    "endMs": 37920,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Your",
+    "startMs": 38032,
+    "endMs": 38480,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " SSH",
+    "startMs": 38660,
+    "endMs": 39200,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " keys,",
+    "startMs": 39296,
+    "endMs": 39760,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " cloud",
+    "startMs": 39867,
+    "endMs": 40400,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " logins",
+    "startMs": 40480,
+    "endMs": 40960,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " and",
+    "startMs": 41060,
+    "endMs": 41360,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " project",
+    "startMs": 41420,
+    "endMs": 41840,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " secrets",
+    "startMs": 41910,
+    "endMs": 42400,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " sit",
+    "startMs": 42500,
+    "endMs": 42800,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " in",
+    "startMs": 42827,
+    "endMs": 42880,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " your",
+    "startMs": 42912,
+    "endMs": 43040,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " home",
+    "startMs": 43088,
+    "endMs": 43280,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " folder,",
+    "startMs": 43337,
+    "endMs": 44240,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " and",
+    "startMs": 44260,
+    "endMs": 44320,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 44360,
+    "endMs": 44480,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Claude",
+    "startMs": 44537,
+    "endMs": 44880,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Code",
+    "startMs": 44960,
+    "endMs": 45280,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " sandbox",
+    "startMs": 45370,
+    "endMs": 46000,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " that",
+    "startMs": 46016,
+    "endMs": 46080,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " would",
+    "startMs": 46107,
+    "endMs": 46240,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " block",
+    "startMs": 46307,
+    "endMs": 46640,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " them",
+    "startMs": 46688,
+    "endMs": 46880,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " is",
+    "startMs": 46987,
+    "endMs": 47200,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " off",
+    "startMs": 47260,
+    "endMs": 47440,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " by",
+    "startMs": 47493,
+    "endMs": 47600,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " default.",
+    "startMs": 47660,
+    "endMs": 48160,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " ...",
+    "startMs": 48340,
+    "endMs": 48880,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " The",
+    "startMs": 48900,
+    "endMs": 48960,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " fix",
+    "startMs": 49040,
+    "endMs": 49280,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " takes",
+    "startMs": 49320,
+    "endMs": 49520,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " fifteen",
+    "startMs": 49570,
+    "endMs": 49920,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " minutes.",
+    "startMs": 49970,
+    "endMs": 50480,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Turn",
+    "startMs": 50608,
+    "endMs": 51120,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " your",
+    "startMs": 51136,
+    "endMs": 51200,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " terminal",
+    "startMs": 51262,
+    "endMs": 51760,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " off",
+    "startMs": 51820,
+    "endMs": 52000,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " in",
+    "startMs": 52027,
+    "endMs": 52080,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " that",
+    "startMs": 52112,
+    "endMs": 52240,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " settings",
+    "startMs": 52284,
+    "endMs": 52640,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " pane,",
+    "startMs": 52704,
+    "endMs": 53360,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " restart",
+    "startMs": 53430,
+    "endMs": 53920,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " it,",
+    "startMs": 53973,
+    "endMs": 54480,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " then",
+    "startMs": 54512,
+    "endMs": 54640,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " switch",
+    "startMs": 54697,
+    "endMs": 55040,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 55060,
+    "endMs": 55120,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " sandbox",
+    "startMs": 55210,
+    "endMs": 55840,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " on",
+    "startMs": 55947,
+    "endMs": 56160,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " and",
+    "startMs": 56220,
+    "endMs": 56400,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " limit",
+    "startMs": 56453,
+    "endMs": 56720,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " reads",
+    "startMs": 56787,
+    "endMs": 57120,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " to",
+    "startMs": 57147,
+    "endMs": 57200,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 57220,
+    "endMs": 57280,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " project",
+    "startMs": 57350,
+    "endMs": 57840,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " you're",
+    "startMs": 57860,
+    "endMs": 58000,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " in.",
+    "startMs": 58080,
+    "endMs": 58320,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " ...",
+    "startMs": 58440,
+    "endMs": 58800,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " If",
+    "startMs": 58853,
+    "endMs": 58960,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " you",
+    "startMs": 58980,
+    "endMs": 59040,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " run",
+    "startMs": 59140,
+    "endMs": 59440,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " any",
+    "startMs": 59500,
+    "endMs": 59680,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " coding",
+    "startMs": 59749,
+    "endMs": 60160,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " agent",
+    "startMs": 60213,
+    "endMs": 60480,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " from",
+    "startMs": 60512,
+    "endMs": 60640,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 60720,
+    "endMs": 60800,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Mac",
+    "startMs": 60860,
+    "endMs": 61040,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " terminal,",
+    "startMs": 61084,
+    "endMs": 61920,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " check",
+    "startMs": 61960,
+    "endMs": 62160,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " that",
+    "startMs": 62208,
+    "endMs": 62400,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " pane",
+    "startMs": 62448,
+    "endMs": 62640,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " today.",
+    "startMs": 62693,
+    "endMs": 63120,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Mine",
+    "startMs": 63264,
+    "endMs": 63840,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " looked",
+    "startMs": 63886,
+    "endMs": 64160,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " safe",
+    "startMs": 64240,
+    "endMs": 64560,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " and",
+    "startMs": 64640,
+    "endMs": 64880,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " wasn't.",
+    "startMs": 64944,
+    "endMs": 65440,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Full",
+    "startMs": 65568,
+    "endMs": 66080,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " checklist,",
+    "startMs": 66144,
+    "endMs": 67120,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " link",
+    "startMs": 67184,
+    "endMs": 67440,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " in",
+    "startMs": 67520,
+    "endMs": 67680,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 67700,
+    "endMs": 67760,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " description.",
+    "startMs": 67813,
+    "endMs": 68560,
+    "timestampMs": null,
+    "confidence": null
+  }
+]

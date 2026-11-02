@@ -1,0 +1,12 @@
+{
+  "compositionId": "MacosFullDiskAccess",
+  "scenes": [
+    { "id": "scene-1-hook", "text": "I switched off Full Disk Access for my terminal, and my AI agent could still read my SSH keys." },
+    { "id": "scene-2-inherit", "text": "Apple just said it's tightening that permission because of AI agents. Claude Code never asks for it. It borrows whatever your terminal has, so a grant you gave iTerm years ago for a backup tool now covers every agent you run there," },
+    { "id": "scene-3-data", "text": "your Mail, your Messages, your Safari history.", "bridge": true },
+    { "id": "scene-4-test", "text": "So I turned it off and tested. Those three folders came back blocked. Then I listed my SSH folder, and there were my keys." },
+    { "id": "scene-5-gap", "text": "That permission only guards a few Apple folders. Your SSH keys, cloud logins and project secrets sit in your home folder, and the Claude Code sandbox that would block them is off by default." },
+    { "id": "scene-6-fix", "text": "The fix takes fifteen minutes. Turn your terminal off in that settings pane, restart it, then switch the sandbox on and limit reads to the project you're in." },
+    { "id": "scene-7-outro", "text": "If you run any coding agent from a Mac terminal, check that pane today. Mine looked safe and wasn't. Full checklist, link in the description." }
+  ]
+}

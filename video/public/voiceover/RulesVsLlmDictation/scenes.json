@@ -1,0 +1,84 @@
+{
+  "compositionId": "RulesVsLlmDictation",
+  "voiceId": "nPczCjzI2devNBz1zQrb",
+  "modelId": "eleven_v3",
+  "voiceSettings": {
+    "stability": 0.75,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "use_speaker_boost": true
+  },
+  "masterFile": "master.mp3",
+  "fps": 30,
+  "audioOffsetFrames": 15,
+  "sceneSeparators": {
+    "default": " ... ",
+    "bridge": " "
+  },
+  "audioDurationSeconds": 71.52,
+  "scenes": [
+    {
+      "id": "scene-1-versus",
+      "text": "I tested hand-written rules against two cloud LLMs on my own dictation. The rules won.",
+      "spokenText": "I tested hand-written rules against two cloud L L Ms on my own dictation. The rules won.",
+      "startSeconds": 0,
+      "durationSeconds": 6.62,
+      "bridge": false,
+      "precedingSeparator": ""
+    },
+    {
+      "id": "scene-2-diff",
+      "text": "Raw speech-to-text gives you this: um, so move the call to Tuesday, scratch that, Wednesday, and let Sam know. You meant one clean sentence, and somebody has to fix the rest.",
+      "spokenText": "Raw speech-to-text gives you this: um, so move the call to Tuesday, scratch that, Wednesday, and let Sam know. You meant one clean sentence, and somebody has to fix the rest.",
+      "startSeconds": 6.62,
+      "durationSeconds": 12.459999999999997,
+      "bridge": false,
+      "precedingSeparator": " ... "
+    },
+    {
+      "id": "scene-3-two-paths",
+      "text": "The usual fix is handing it to an AI to tidy up, so I built both paths into my dictation app and scored them against what I meant to write.",
+      "spokenText": "The usual fix is handing it to an AI to tidy up, so I built both paths into my dictation app and scored them against what I meant to write.",
+      "startSeconds": 19.08,
+      "durationSeconds": 9.613000000000003,
+      "bridge": false,
+      "precedingSeparator": " ... "
+    },
+    {
+      "id": "scene-4-comparison",
+      "text": "On everyday speech the rules did better, and the AI only pulled ahead on odd edge cases, because a model gets creative, and that's a bug when you just want your words written down. A rule's worst case is a missed comma. A model's worst case is changing a word you meant.",
+      "spokenText": "On everyday speech the rules did better, and the AI only pulled ahead on odd edge cases, because a model gets creative, and that's a bug when you just want your words written down. A rule's worst case is a missed comma. A model's worst case is changing a word you meant.",
+      "startSeconds": 28.693,
+      "durationSeconds": 18.459,
+      "bridge": false,
+      "precedingSeparator": " ... "
+    },
+    {
+      "id": "scene-5-metric",
+      "text": "Then I counted the AI calls: fifty out of a hundred and forty-six came back with exactly what the rules already had —",
+      "spokenText": "Then I counted the AI calls: fifty out of a hundred and forty-six came back with exactly what the rules already had —",
+      "startSeconds": 47.152,
+      "durationSeconds": 7.464999999999996,
+      "bridge": false,
+      "precedingSeparator": " ... "
+    },
+    {
+      "id": "scene-6-gate",
+      "text": "mostly on short phrases, so now anything under six words skips the AI completely.",
+      "spokenText": "mostly on short phrases, so now anything under six words skips the AI completely.",
+      "startSeconds": 54.617,
+      "durationSeconds": 6.236000000000004,
+      "bridge": true,
+      "precedingSeparator": " "
+    },
+    {
+      "id": "scene-7-outro",
+      "text": "If your app sends every request to a model, test it against the boring version first. In mine, the boring version won. Full numbers, link in the description.",
+      "spokenText": "If your app sends every request to a model, test it against the boring version first. In mine, the boring version won. Full numbers, link in the description.",
+      "startSeconds": 60.853,
+      "durationSeconds": 10.666999999999994,
+      "bridge": false,
+      "precedingSeparator": " ... "
+    }
+  ]
+}

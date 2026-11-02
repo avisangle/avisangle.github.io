@@ -1,0 +1,26 @@
+{
+  "format": "short",
+  "title": "I Tested Rules vs Two Cloud LLMs on My Dictation. The Rules Won.",
+  "description": "I built a dictation app for Mac and Windows with two ways to clean up speech-to-text: offline hand-written rules, and a cloud LLM. I expected the LLM to win. On my own hand-checked dictations, the rules did better on everyday speech, and the LLMs only came out ahead on edge cases.\n\nThen I counted the cloud calls: 50 of 146 returned exactly what the rules had already produced. They cluster on short phrases, so the app now skips the LLM for anything under 6 words by default.\n\nThe lesson for any app that puts a model on every request: measure it against the boring baseline first.\n\nFull breakdown: https://avinashsangle.com/blog/rules-vs-llm-dictation-cleanup\n\n#AI #LLM #SpeechToText #Dictation #AIEngineering #DeveloperTools #Roundhand",
+  "tags": [
+    "dictation cleanup",
+    "rules vs llm",
+    "speech to text",
+    "speech to text cleanup",
+    "llm cost",
+    "skip llm calls",
+    "on-device dictation",
+    "mac dictation app",
+    "windows dictation app",
+    "roundhand",
+    "parakeet",
+    "ai engineering",
+    "llm evaluation"
+  ],
+  "categoryId": "28",
+  "privacy": "private",
+  "selfDeclaredMadeForKids": false,
+  "embeddable": true,
+  "blogUrl": "https://avinashsangle.com/blog/rules-vs-llm-dictation-cleanup",
+  "compositionId": "RulesVsLlmDictation"
+}

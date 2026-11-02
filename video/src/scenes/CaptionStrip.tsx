@@ -31,6 +31,8 @@ const DISPLAY_SUBSTITUTIONS: ReadonlyArray<readonly [string[], string]> = [
   // different first tokens (claude / V / I / etc.) order rarely matters here.
   [["claude", "dot", "A", "I", "slash", "code"], "claude.ai/code"],
   [["jay", "sun", "ell"], "JSONL"],
+  [["L", "L", "Ms"], "LLMs"],
+  [["L", "L", "M"], "LLM"],
   [["kube", "control"], "kubectl"],
   [["V", "S", "Code"], "VS Code"],
   [["I", "D", "Es"], "IDEs"],
@@ -90,7 +92,10 @@ function preprocessCaptions(raw: Caption[]): Caption[] {
   return out;
 }
 
-const CaptionPage: React.FC<{ page: TikTokPage }> = ({ page }) => {
+const CaptionPage: React.FC<{ page: TikTokPage; activeColor: string }> = ({
+  page,
+  activeColor,
+}) => {
   const frame = useCurrentFrame();
   const { fps, width, height } = useVideoConfig();
   const localTimeMs = (frame / fps) * 1000;
@@ -140,7 +145,7 @@ const CaptionPage: React.FC<{ page: TikTokPage }> = ({ page }) => {
               <span
                 key={i}
                 style={{
-                  color: isActive ? COLORS.accent : COLORS.textPrimary,
+                  color: isActive ? activeColor : COLORS.textPrimary,
                 }}
               >
                 {token.text}
@@ -156,11 +161,14 @@ const CaptionPage: React.FC<{ page: TikTokPage }> = ({ page }) => {
 export type CaptionStripProps = {
   captions: Caption[];
   audioDurationSeconds: number;
+  /** Highlight for the word being spoken. Defaults to the brand orange. */
+  activeColor?: string;
 };
 
 export const CaptionStrip: React.FC<CaptionStripProps> = ({
   captions: rawCaptions,
   audioDurationSeconds,
+  activeColor = COLORS.accent,
 }) => {
   const { fps } = useVideoConfig();
 
@@ -193,7 +201,7 @@ export const CaptionStrip: React.FC<CaptionStripProps> = ({
             from={startFrame}
             durationInFrames={durationInFrames}
           >
-            <CaptionPage page={page} />
+            <CaptionPage page={page} activeColor={activeColor} />
           </Sequence>
         );
       })}

@@ -8,6 +8,8 @@
 
 export const PRONUNCIATIONS: ReadonlyArray<readonly [RegExp, string]> = [
   [/\bJSONL\b/g, "jay sun ell"],
+  [/\bLLMs\b/g, "L L Ms"],
+  [/\bLLM\b/g, "L L M"],
   [/\bMCP\b/g, "M C P"],
   [/\bCLI\b/g, "C L I"],
   [/\bAPI\b/g, "A P I"],

@@ -1,0 +1,119 @@
+1
+00:00:00,000 --> 00:00:02,800
+Gemini 4 Argon costs half what Opus
+
+2
+00:00:02,848 --> 00:00:05,440
+does per token, until November thirtieth.
+
+3
+00:00:05,653 --> 00:00:07,920
+In a real coding test, it still
+
+4
+00:00:08,000 --> 00:00:08,720
+cost more.
+
+5
+00:00:09,333 --> 00:00:11,360
+On Google's own numbers it's close.
+
+6
+00:00:11,540 --> 00:00:14,560
+Argon wins one coding benchmark,
+
+7
+00:00:14,610 --> 00:00:17,840
+seventy-eight to seventy-four, and loses the terminal
+
+8
+00:00:17,896 --> 00:00:21,360
+benchmark, fifty-seven to sixty-six.
+
+9
+00:00:21,456 --> 00:00:23,120
+Then a developer ran both on a
+
+10
+00:00:23,152 --> 00:00:24,080
+real codebase.
+
+11
+00:00:24,260 --> 00:00:28,080
+Argon passed more runs, sixteen to thirteen,
+
+12
+00:00:28,120 --> 00:00:30,720
+but wrote almost three times the tokens,
+
+13
+00:00:30,773 --> 00:00:32,880
+so it cost a quarter more, even
+
+14
+00:00:32,907 --> 00:00:34,080
+at the intro price.
+
+15
+00:00:34,613 --> 00:00:36,720
+On December first the price doubles to
+
+16
+00:00:36,760 --> 00:00:39,280
+match Opus, and that same test comes
+
+17
+00:00:39,320 --> 00:00:40,720
+out about two and a half times
+
+18
+00:00:40,752 --> 00:00:41,600
+more expensive.
+
+19
+00:00:42,267 --> 00:00:44,320
+It's also about twice as slow per
+
+20
+00:00:44,400 --> 00:00:46,640
+run, and one reply that was just
+
+21
+00:00:46,660 --> 00:00:49,520
+the word okay took thirty-seven seconds.
+
+22
+00:00:50,213 --> 00:00:52,080
+If you live in Claude Code, you
+
+23
+00:00:52,120 --> 00:00:53,600
+can still try it this month through
+
+24
+00:00:53,640 --> 00:00:54,640
+a local proxy.
+
+25
+00:00:54,860 --> 00:00:57,520
+Set one flag to switch prompt caching
+
+26
+00:00:57,600 --> 00:01:00,200
+off, or every request fails.
+
+27
+00:01:00,608 --> 00:01:02,080
+Test it on your own tasks while
+
+28
+00:01:02,133 --> 00:01:04,400
+it's cheap, and compare the final bill.
+
+29
+00:01:04,528 --> 00:01:06,560
+That's the number that flipped.
+
+30
+00:01:06,640 --> 00:01:09,360
+Full setup, link in the description.

@@ -249,6 +249,162 @@ Theo BREAKING-style cold open. Pulsing tag pill → headline → source/date lin
 
 ---
 
+# Motion + explainer scenes (2026-11 upgrade)
+
+Built for the `rules-vs-llm-dictation-cleanup` pilot. All of these take **scene-relative times in seconds** (`at`, `checkAt`, `dotAt`...) so animations land on the spoken word. Read word times from `public/voiceover/<CompId>/captions.json`; scene 1 times are word time + the 0.5s audio offset. Motion uses the spring presets in `lib/motion.ts` (`snappy`, `gentle`, `bouncy`) via `useSpringAt(at, preset)`.
+
+Scene backgrounds stay **transparent**: the composition renders `Backdrop` once and wraps each scene in `SceneShell`, then cuts with `TransitionSeries` (see `compositions/RulesVsLlmDictation.tsx` for the centred-cut duration math that keeps VO sync).
+
+## SceneShell.tsx (`Backdrop` + `SceneShell`)
+
+Not scenes. `Backdrop`: persistent layer (drifting accent glows, slow dot grid, film grain, vignette); props `accent`, `secondary`. `SceneShell`: per-scene slow camera push (`push`, default 0.035). Grain is high-entropy, so renders are ~5 Mbps (a 73s short is ~49 MB).
+
+**First used in:** `rules-vs-llm-dictation-cleanup`
+
+## Versus.tsx
+
+Two contender cards slide in from opposite sides with a floating VS badge.
+
+| Prop | Type | Notes |
+|---|---|---|
+| `left`, `right` | `{ label, sub?, color, at }` | Cards. |
+| `vsAt` | `number?` | VS badge pop. |
+| `kicker` | `{ text, at }?` | Mono pill above the cards. |
+| `winner` | `{ side, at, stamp? }?` | Winner grows + glows + stamp; loser dims. |
+| `rows` | `{ label, winner, at, checkAt? }[]?` | Scoreboard rows; a check draws on the winner's side. |
+
+**Variants:** *Hook* (`winner` + `kicker`) and *Scoreboard* (`rows`, compact cards).
+
+**First used in:** `rules-vs-llm-dictation-cleanup`
+
+## DiffReveal.tsx
+
+Raw text appears word by word in sync with the VO, dropped words strike through in red, then the cleaned result settles in with fixes underlined. Use for before/after of any text: transcripts, prompts, config lines, commit messages.
+
+| Prop | Type | Notes |
+|---|---|---|
+| `tokens` | `{ text, at, drop? }[]` | Raw words with spoken times. |
+| `strikeAt` / `strikeStaggerSeconds` | `number` | Strike timing for `drop` tokens. |
+| `result` | `{ text, fix? }[]` | Cleaned text; `fix` segments are highlighted. |
+| `resultAt` | `number` | When the result card enters. |
+| `rawLabel`, `resultLabel`, `fontSize` | | Defaults "what you said" / "what you meant", 60. |
+
+**First used in:** `rules-vs-llm-dictation-cleanup`
+
+## FlowDiagram.tsx
+
+Nodes pop in, arrows draw, dots travel along edges, untaken paths dim. Use for any "how it works": pipelines, forks, decision gates, request routing.
+
+| Prop | Type | Notes |
+|---|---|---|
+| `nodes` | `FlowNode[]` | `{ id, x, y, w, h, label, sub?, color?, shape?: "box" \| "diamond", at, dimAt?, glowAt?, mono? }`. Positions are scene pixels (1080 × 1520 on Shorts). |
+| `edges` | `FlowEdge[]` | `{ from, to, at, drawSeconds?, color?, label?, dotAt?, dotSeconds?, dimAt? }`. |
+| `title` | `{ text, at }?` | Headline at the top. |
+
+**Variants:** *Fork* (one source, two paths, one sink) and *Gate* (diamond decision, one path dims).
+
+**First used in:** `rules-vs-llm-dictation-cleanup`
+
+## MetricMorph.tsx
+
+Dot grid (one dot per item) waves in, a counter lights dots as it runs, a caption lands, then a big payoff replaces the counter. Use for "N of M" findings.
+
+| Prop | Type | Notes |
+|---|---|---|
+| `total`, `highlight` | `number` | Grid size and lit count. |
+| `gridAt`, `countFrom`, `countTo`, `totalLabelAt` | `number` | Timing. |
+| `header`, `caption`, `payoff` | `{ text, at }?` | Text beats. |
+| `highlightColor`, `columns`, `seed` | | Defaults accent, 13, "metric". |
+
+**First used in:** `rules-vs-llm-dictation-cleanup`
+
+## ComparisonSplit: `stacked` variant (added)
+
+`layout: "stacked"` stacks the cards vertically for 9:16. `delays` syncs reveals to the VO. `side.example` adds a mono example line with one marked span (`markStyle: "missing"` dashed gap, `"wrong"` red strike + `note`). Defaults unchanged, so older videos render the same.
+
+**First used in:** `rules-vs-llm-dictation-cleanup`
+
+---
+
+# Video kit: themes, backdrops, transitions (`src/kit/`)
+
+The kit lets every video have its own look while sharing one set of scenes. Scenes read colours and fonts from `useTheme()` / `useFonts()`. Outside a `ThemeProvider` the theme is `ember`, which matches the legacy `COLORS`, so older compositions render unchanged. Theme colours are 6-digit hex because scenes append 2-digit alpha suffixes.
+
+**Live preview:** the `LibraryShowcase` composition (silent, 16 panels) shows every theme, backdrop and scene below.
+
+## Themes (`kit/theme.tsx`)
+
+| Theme | Backdrop | Cut | Look |
+|---|---|---|---|
+| `ember` | glow-dots | slide-left | Orange on near-black. Legacy default. |
+| `aurora` | aurora | blur | Teal and violet ribbons. |
+| `blueprint` | blueprint | wipe | Sky and amber on a drafting grid, Space Grotesk. |
+| `terminal` | scanlines | glitch | Phosphor green and rose, JetBrains Mono headlines. |
+| `paper` | paper | whip | Light mode, Instrument Serif headlines, red and blue ink. |
+| `synth` | synth | zoom | Pink and cyan on a moving horizon grid, Space Grotesk. |
+| `mesh` | mesh | blur | Indigo and rose gradient mesh. |
+
+Helpers: `surface(theme, tint?)` returns the card style for the theme; `useFonts()` returns `{ sans, mono, display }`.
+
+## Backdrops (`kit/backgrounds.tsx`)
+
+`<Backdrop variant accent secondary grain />`, variants `glow-dots`, `aurora`, `blueprint`, `scanlines`, `paper`, `synth`, `mesh`, `particles`. Every variant moves slowly, has film grain (reseeded every 2 frames) and a vignette. Omit `variant` to use the theme's.
+
+## Transitions (`kit/transitions.tsx`)
+
+`presentationFor(name, { width, height })` covers `slide-left|right|up|down`, `wipe`, `flip`, `clock`, `iris`, `fade` (built-in) and `zoom`, `whip`, `blur`, `glitch` (custom). `transitionSfx(name)` picks the matching sound.
+
+## VideoShell (`kit/VideoShell.tsx`)
+
+The whole Short skeleton in one component: theme, backdrop, centred cuts, transition SFX, VO audio, captions (active word in the theme accent) and thumbnail hold. A composition becomes a list of segments:
+
+```tsx
+const SEGMENTS: Segment[] = [
+  { id: "1-hook", scene: 0, render: () => <KineticHook ... /> },
+  { id: "2b", scene: 1, from: 3.8, render: () => <RadialHub ... />, sfx: [[2.6, "mouse-click", 0.3]] },
+];
+<VideoShell theme="terminal" segments={SEGMENTS} audioSrc=... captions=... {...props} />
+```
+
+`scene` is the VO scene index; `from` starts the segment that many seconds into it. A segment runs until the next one starts, so it can span several VO scenes (a bridged line, for example). Times inside `render` and `sfx` are seconds from the segment's own start. Optional per segment: `transition` (override the theme cut), `push` (camera push). Cuts are centred on the boundary, so the total length matches the audio.
+
+## Primitives
+
+| Component | File | Use |
+|---|---|---|
+| `KineticText` | `kit/text.tsx` | Headline with `mode` `rise`, `mask`, `blur`, `pop`, `scramble` or `type`; `emphasis` words in the accent, `markerAt` highlighter swipe. |
+| `CountUp` | `kit/text.tsx` | Number that counts to `to` with prefix, suffix, decimals. |
+| `Icon` | `kit/fx.tsx` | Any lucide icon by name. |
+| `Camera` | `kit/fx.tsx` | Keyframed pan/zoom: `keys: { at, x, y, scale }[]` centres scene point x,y. |
+| `Spotlight`, `Annotate` | `kit/fx.tsx` | Dim everything but a box; hand-drawn circle, underline, strike or arrow. Put them inside `Camera` when zooming. |
+| `Cursor` | `kit/fx.tsx` | Mouse pointer moving through `keys`, with click ripples. |
+| `Window`, `Pill`, `Punch`, `useShake` | `kit/fx.tsx` | macOS window chrome, mono pill, scale punch, shake on a beat. |
+
+---
+
+# Kit scenes (2026-11)
+
+All take segment-relative seconds. Each one takes an optional `title: { text, at, emphasis? }` unless noted.
+
+| Scene | What it shows | Key props | First used in |
+|---|---|---|---|
+| `KineticHook` | Big stacked lines, optional icon and kicker pill, punch on the payoff | `lines: { text, at, size?, emphasis?, color?, font? }[]`, `kicker`, `icon`, `markerAt`, `punchAt`, `mode`, `align` | `macos-full-disk-access-ai-coding-agents` |
+| `TerminalDemo` | Terminal window, commands type on, output lands; layout is reserved so nothing shifts | `lines: { kind: cmd\|out\|comment, text, at, tone?, typeSeconds? }[]`, `highlight: { line, at, until?, color? }`, `heading`, `caption`, `fontSize` | `macos-full-disk-access-ai-coding-agents` |
+| `SettingsToggles` | macOS settings pane with app rows, toggles that flip, red flags, optional cursor | `header`, `rows: { name, icon, iconColor, on, at, flipAt?, flagAt?, note? }[]`, `cursor`, `caption` | `macos-full-disk-access-ai-coding-agents` |
+| `RadialHub` | Centre node with spokes; nodes pop in, then light up or get blocked | `center: { label, sub, icon, at }`, `nodes: { label, icon, color, at, litAt?, blockedAt? }[]` (up to 6 fit) | `macos-full-disk-access-ai-coding-agents` |
+| `FileTree` | Folder tree with lock/key icons, tags that land per row, optional scan line | `rows: { name, depth, kind, at, tone, tag? }[]`, `scan: { at, perRow, label }` | `macos-full-disk-access-ai-coding-agents` |
+| `AlertCard` | Warning card with glow and detail lines | `icon`, `kicker`, `title`, `body`, `at`, `color`, `details` | `macos-full-disk-access-ai-coding-agents` |
+| `StepList` | Numbered steps on a rail; each one checks off at `doneAt` | `steps: { text, sub?, at, icon?, status?, doneAt? }[]` | `macos-full-disk-access-ai-coding-agents` |
+| `EndCard` | Closing lines, optional big number, "link in the description" CTA | `lines`, `big: { text, at, color?, size? }`, `ctaAt`, `ctaLabel` | both 2026-11 samples |
+| `BarRace` | Grouped horizontal bars that grow, winner tag per group, source note | `groups: { label, at, winnerAt?, tag?, bars: { label, value, color, highlight? }[] }[]`, `min`, `max`, `unit`, `decimals`, `source` | `gemini-4-argon-agentic-coding-guide` |
+| `StatCards` | Counting stat cards in 1 or 2 columns, optional progress ring | `cards: { value, prefix?, suffix?, decimals?, label, sub?, color?, at, icon?, ring? }[]`, `columns` | `gemini-4-argon-agentic-coding-guide` |
+| `Timeline` | Vertical dated events with a "now" marker | `events: { label, title, sub?, at, color?, icon? }[]`, `now: { index, at, label }` | `gemini-4-argon-agentic-coding-guide` |
+| `ChatThread` | User and AI bubbles, typing dots, a wait timer that counts up | `messages: { from, text, at, typing?, timerTo? }[]`, `aiName`, `aiColor` | `gemini-4-argon-agentic-coding-guide` |
+
+Migrated to the theme (now restyle per video): `Versus`, `DiffReveal`, `FlowDiagram`, `MetricMorph` (`highlightColor` now optional).
+
+---
+
 # Long-form decision tree (`format: "long"`)
 
 For 8–10 min long-form videos, walk top-down for each beat:
@@ -304,4 +460,5 @@ After creating, add a top-level section to this catalog with purpose + props + v
 
 Date-stamped log of changes that affect every existing video (theme, captions, fonts, build pipeline). Per-scene additions belong in the scene's own section above, not here.
 
-- *(none yet — log new entries as `YYYY-MM-DD — what changed — why`)*
+- 2026-11-02 — `CaptionStrip` display substitutions for "L L Ms"/"L L M" → LLMs/LLM — pronunciation aliases for the new LLM entries in `pronunciation.ts`. No effect on videos without those words.
+- 2026-11-02 — Video kit added (`src/kit/`). `SceneShell`/`Backdrop` moved there; `scenes/SceneShell.tsx` re-exports them. `CaptionStrip` gained optional `activeColor` (default unchanged). Default theme `ember` equals the old `COLORS`, so existing videos render the same.
