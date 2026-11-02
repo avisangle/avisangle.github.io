@@ -1,0 +1,79 @@
+1
+00:00:00,000 --> 00:00:02,480
+If you pay for ChatGPT, it's about
+
+2
+00:00:02,507 --> 00:00:04,120
+to work like a phone data plan.
+
+3
+00:00:04,352 --> 00:00:06,960
+From December, paid plans get one shared
+
+4
+00:00:07,008 --> 00:00:10,400
+allowance for ChatGPT and its coding tool,
+
+5
+00:00:10,460 --> 00:00:13,440
+Codex, counted in tokens, which are small
+
+6
+00:00:13,497 --> 00:00:14,680
+chunks of words.
+
+7
+00:00:15,000 --> 00:00:17,640
+Quick chats in Instant mode don't count.
+
+8
+00:00:17,730 --> 00:00:19,920
+The slow thinking mode and long tasks
+
+9
+00:00:20,000 --> 00:00:22,240
+do, and they use it up faster,
+
+10
+00:00:22,280 --> 00:00:24,160
+the way video eats your data.
+
+11
+00:00:24,560 --> 00:00:26,880
+OpenAI hasn't said how big the allowance
+
+12
+00:00:26,960 --> 00:00:27,200
+is.
+
+13
+00:00:27,360 --> 00:00:28,960
+Run out, and you can wait for
+
+14
+00:00:29,000 --> 00:00:31,520
+a reset, upgrade, or buy more.
+
+15
+00:00:32,137 --> 00:00:33,360
+Mostly quick questions?
+
+16
+00:00:33,500 --> 00:00:34,960
+You'll barely notice.
+
+17
+00:00:35,120 --> 00:00:36,800
+If it does real work for you
+
+18
+00:00:36,853 --> 00:00:40,000
+every day, check Settings, then Usage,
+
+19
+00:00:40,053 --> 00:00:42,320
+in December, like you'd check your data.
+
+20
+00:00:42,450 --> 00:00:44,480
+Sources in the description.

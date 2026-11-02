@@ -1,0 +1,842 @@
+[
+  {
+    "text": " If",
+    "startMs": 0,
+    "endMs": 80,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " you",
+    "startMs": 120,
+    "endMs": 240,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " pay",
+    "startMs": 300,
+    "endMs": 480,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " for",
+    "startMs": 520,
+    "endMs": 640,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " ChatGPT,",
+    "startMs": 720,
+    "endMs": 2000,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " it's",
+    "startMs": 2053,
+    "endMs": 2320,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " about",
+    "startMs": 2347,
+    "endMs": 2480,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " to",
+    "startMs": 2507,
+    "endMs": 2560,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " work",
+    "startMs": 2608,
+    "endMs": 2800,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " like",
+    "startMs": 2832,
+    "endMs": 2960,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 3000,
+    "endMs": 3040,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " phone",
+    "startMs": 3080,
+    "endMs": 3280,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " data",
+    "startMs": 3328,
+    "endMs": 3520,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " plan.",
+    "startMs": 3600,
+    "endMs": 4120,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " ...",
+    "startMs": 4170,
+    "endMs": 4320,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " From",
+    "startMs": 4352,
+    "endMs": 4480,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " December,",
+    "startMs": 4533,
+    "endMs": 5440,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " paid",
+    "startMs": 5504,
+    "endMs": 5760,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " plans",
+    "startMs": 5827,
+    "endMs": 6160,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " get",
+    "startMs": 6220,
+    "endMs": 6400,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " one",
+    "startMs": 6460,
+    "endMs": 6640,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " shared",
+    "startMs": 6686,
+    "endMs": 6960,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " allowance",
+    "startMs": 7008,
+    "endMs": 7440,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " for",
+    "startMs": 7460,
+    "endMs": 7520,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " ChatGPT",
+    "startMs": 7600,
+    "endMs": 8560,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " and",
+    "startMs": 8700,
+    "endMs": 9120,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " its",
+    "startMs": 9180,
+    "endMs": 9360,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " coding",
+    "startMs": 9406,
+    "endMs": 9680,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " tool,",
+    "startMs": 9760,
+    "endMs": 10400,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Codex,",
+    "startMs": 10460,
+    "endMs": 11360,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " counted",
+    "startMs": 11400,
+    "endMs": 11680,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " in",
+    "startMs": 11733,
+    "endMs": 11840,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " tokens,",
+    "startMs": 11920,
+    "endMs": 12800,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " which",
+    "startMs": 12827,
+    "endMs": 12960,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " are",
+    "startMs": 13020,
+    "endMs": 13200,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " small",
+    "startMs": 13240,
+    "endMs": 13440,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " chunks",
+    "startMs": 13497,
+    "endMs": 13840,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " of",
+    "startMs": 13867,
+    "endMs": 13920,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " words.",
+    "startMs": 14000,
+    "endMs": 14680,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " ...",
+    "startMs": 14750,
+    "endMs": 14960,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Quick",
+    "startMs": 15000,
+    "endMs": 15200,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " chats",
+    "startMs": 15280,
+    "endMs": 15680,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " in",
+    "startMs": 15707,
+    "endMs": 15760,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Instant",
+    "startMs": 15820,
+    "endMs": 16240,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " mode",
+    "startMs": 16288,
+    "endMs": 16480,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " don't",
+    "startMs": 16540,
+    "endMs": 16880,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " count.",
+    "startMs": 16947,
+    "endMs": 17640,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " The",
+    "startMs": 17730,
+    "endMs": 18000,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " slow",
+    "startMs": 18064,
+    "endMs": 18320,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " thinking",
+    "startMs": 18364,
+    "endMs": 18720,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " mode",
+    "startMs": 18784,
+    "endMs": 19040,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " and",
+    "startMs": 19080,
+    "endMs": 19200,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " long",
+    "startMs": 19248,
+    "endMs": 19440,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " tasks",
+    "startMs": 19520,
+    "endMs": 19920,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " do,",
+    "startMs": 20000,
+    "endMs": 20560,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " and",
+    "startMs": 20600,
+    "endMs": 20720,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " they",
+    "startMs": 20736,
+    "endMs": 20800,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " use",
+    "startMs": 20880,
+    "endMs": 21120,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " it",
+    "startMs": 21147,
+    "endMs": 21200,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " up",
+    "startMs": 21253,
+    "endMs": 21360,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " faster,",
+    "startMs": 21440,
+    "endMs": 22240,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 22280,
+    "endMs": 22400,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " way",
+    "startMs": 22440,
+    "endMs": 22560,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " video",
+    "startMs": 22627,
+    "endMs": 22960,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " eats",
+    "startMs": 23024,
+    "endMs": 23280,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " your",
+    "startMs": 23312,
+    "endMs": 23440,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " data.",
+    "startMs": 23520,
+    "endMs": 24160,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " ...",
+    "startMs": 24240,
+    "endMs": 24480,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " OpenAI",
+    "startMs": 24560,
+    "endMs": 25200,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " hasn't",
+    "startMs": 25264,
+    "endMs": 25600,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " said",
+    "startMs": 25648,
+    "endMs": 25840,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " how",
+    "startMs": 25900,
+    "endMs": 26080,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " big",
+    "startMs": 26120,
+    "endMs": 26240,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 26280,
+    "endMs": 26400,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " allowance",
+    "startMs": 26448,
+    "endMs": 26880,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " is.",
+    "startMs": 26960,
+    "endMs": 27200,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Run",
+    "startMs": 27360,
+    "endMs": 27840,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " out,",
+    "startMs": 27900,
+    "endMs": 28160,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " and",
+    "startMs": 28200,
+    "endMs": 28320,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " you",
+    "startMs": 28360,
+    "endMs": 28480,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " can",
+    "startMs": 28520,
+    "endMs": 28640,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " wait",
+    "startMs": 28672,
+    "endMs": 28800,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " for",
+    "startMs": 28840,
+    "endMs": 28960,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 29000,
+    "endMs": 29040,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " reset,",
+    "startMs": 29133,
+    "endMs": 30000,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " upgrade,",
+    "startMs": 30060,
+    "endMs": 30640,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " or",
+    "startMs": 30693,
+    "endMs": 30800,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " buy",
+    "startMs": 30860,
+    "endMs": 31040,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " more.",
+    "startMs": 31104,
+    "endMs": 31520,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " ...",
+    "startMs": 31660,
+    "endMs": 32080,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Mostly",
+    "startMs": 32137,
+    "endMs": 32480,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " quick",
+    "startMs": 32520,
+    "endMs": 32720,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " questions?",
+    "startMs": 32776,
+    "endMs": 33360,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " You'll",
+    "startMs": 33500,
+    "endMs": 34000,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " barely",
+    "startMs": 34046,
+    "endMs": 34320,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " notice.",
+    "startMs": 34389,
+    "endMs": 34960,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " If",
+    "startMs": 35120,
+    "endMs": 35440,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " it",
+    "startMs": 35467,
+    "endMs": 35520,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " does",
+    "startMs": 35584,
+    "endMs": 35840,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " real",
+    "startMs": 35920,
+    "endMs": 36240,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " work",
+    "startMs": 36288,
+    "endMs": 36480,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " for",
+    "startMs": 36520,
+    "endMs": 36640,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " you",
+    "startMs": 36680,
+    "endMs": 36800,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " every",
+    "startMs": 36853,
+    "endMs": 37120,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " day,",
+    "startMs": 37200,
+    "endMs": 37840,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " check",
+    "startMs": 37880,
+    "endMs": 38080,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Settings,",
+    "startMs": 38142,
+    "endMs": 38960,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " then",
+    "startMs": 39008,
+    "endMs": 39200,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Usage,",
+    "startMs": 39293,
+    "endMs": 40000,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " in",
+    "startMs": 40053,
+    "endMs": 40160,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " December,",
+    "startMs": 40213,
+    "endMs": 41120,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " like",
+    "startMs": 41168,
+    "endMs": 41360,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " you'd",
+    "startMs": 41380,
+    "endMs": 41520,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " check",
+    "startMs": 41560,
+    "endMs": 41760,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " your",
+    "startMs": 41776,
+    "endMs": 41840,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " data.",
+    "startMs": 41920,
+    "endMs": 42320,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Sources",
+    "startMs": 42450,
+    "endMs": 43360,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " in",
+    "startMs": 43440,
+    "endMs": 43600,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 43620,
+    "endMs": 43680,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " description.",
+    "startMs": 43727,
+    "endMs": 44480,
+    "timestampMs": null,
+    "confidence": null
+  }
+]

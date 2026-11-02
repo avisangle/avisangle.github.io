@@ -1,0 +1,10 @@
+{
+  "compositionId": "NewsChatgptAllowance",
+  "scenes": [
+    { "id": "scene-1-hook", "text": "If you pay for ChatGPT, it's about to work like a phone data plan." },
+    { "id": "scene-2-what", "text": "From December, paid plans get one shared allowance for ChatGPT and its coding tool, Codex, counted in tokens, which are small chunks of words." },
+    { "id": "scene-3-counts", "text": "Quick chats in Instant mode don't count. The slow thinking mode and long tasks do, and they use it up faster, the way video eats your data." },
+    { "id": "scene-4-unknown", "text": "OpenAI hasn't said how big the allowance is. Run out, and you can wait for a reset, upgrade, or buy more." },
+    { "id": "scene-5-outro", "text": "Mostly quick questions? You'll barely notice. If it does real work for you every day, check Settings, then Usage, in December, like you'd check your data. Sources in the description." }
+  ]
+}

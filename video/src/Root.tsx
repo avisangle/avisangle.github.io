@@ -44,6 +44,14 @@ import {
 } from "./compositions/MacosFullDiskAccess";
 import { Gemini4Argon, Gemini4ArgonProps } from "./compositions/Gemini4Argon";
 import {
+  NewsChatgptAllowance,
+  NewsChatgptAllowanceProps,
+} from "./compositions/NewsChatgptAllowance";
+import {
+  NewsGoogleAiModeAds,
+  NewsGoogleAiModeAdsProps,
+} from "./compositions/NewsGoogleAiModeAds";
+import {
   LIBRARY_SHOWCASE_FRAMES,
   LibraryShowcase,
 } from "./compositions/LibraryShowcase";
@@ -69,6 +77,8 @@ import gemini35FlashScenes from "../public/voiceover/Gemini35Flash/scenes.json";
 import rulesVsLlmDictationScenes from "../public/voiceover/RulesVsLlmDictation/scenes.json";
 import macosFdaScenes from "../public/voiceover/MacosFullDiskAccess/scenes.json";
 import gemini4ArgonScenes from "../public/voiceover/Gemini4Argon/scenes.json";
+import newsChatgptAllowanceScenes from "../public/voiceover/NewsChatgptAllowance/scenes.json";
+import newsGoogleAiModeAdsScenes from "../public/voiceover/NewsGoogleAiModeAds/scenes.json";
 
 // Legacy export — kept so existing compositions that import { WIDTH, HEIGHT }
 // from "../Root" (if any) continue to resolve to the Shorts canvas.
@@ -360,6 +370,39 @@ export const RemotionRoot: React.FC = () => {
           } satisfies Gemini4ArgonProps
         }
         calculateMetadata={buildCalcMetadata<Gemini4ArgonProps>(gemini4ArgonScenes)}
+      />
+      <Composition
+        id="NewsChatgptAllowance"
+        component={NewsChatgptAllowance}
+        durationInFrames={1400}
+        fps={FPS}
+        width={WIDTH}
+        height={HEIGHT}
+        defaultProps={
+          {
+            sceneDurations: [],
+            audioOffsetFrames: 0,
+            thumbnailSrc: "thumbnails/news-chatgpt-usage-allowance.png",
+          } satisfies NewsChatgptAllowanceProps
+        }
+        calculateMetadata={buildCalcMetadata<NewsChatgptAllowanceProps>(newsChatgptAllowanceScenes)}
+      />
+      <Composition
+        id="NewsGoogleAiModeAds"
+        component={NewsGoogleAiModeAds}
+        durationInFrames={1600}
+        fps={FPS}
+        width={WIDTH}
+        height={HEIGHT}
+        defaultProps={
+          {
+            sceneDurations: [],
+            audioOffsetFrames: 0,
+            thumbnailSrc: "thumbnails/news-google-ai-mode-ads-paper.png",
+            theme: "paper",
+          } satisfies NewsGoogleAiModeAdsProps
+        }
+        calculateMetadata={buildCalcMetadata<NewsGoogleAiModeAdsProps>(newsGoogleAiModeAdsScenes)}
       />
       <Composition
         id="LibraryShowcase"

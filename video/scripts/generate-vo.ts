@@ -1,5 +1,5 @@
 /**
- * Generate a single master VO MP3 via ElevenLabs (v3 + with-timestamps),
+ * Generate a single master VO MP3 via ElevenLabs (v4 + with-timestamps),
  * then derive per-scene boundaries from the character-level alignment data.
  *
  * Why single-pass:
@@ -9,12 +9,13 @@
  *
  * Run: npm run vo                 (uses the inline SCENES below)
  *      npm run vo -- <slug>       (reads posts/<slug>/vo.json:
- *                                  { compositionId, scenes: Scene[] })
+ *                                  { compositionId, model?, stability?, scenes: Scene[] })
  *
  * Env (loaded from video/.env):
  *   ELEVENLABS_API_KEY    — required
  *   ELEVENLABS_VOICE_ID   — defaults to Brian
- *   ELEVENLABS_MODEL_ID   — defaults to eleven_v3
+ *   ELEVENLABS_MODEL_ID   — defaults to eleven_v4
+ * vo.json `model` / `stability` override the env model and the 0.75 stability.
  */
 
 import { config as loadEnv } from "dotenv";
@@ -106,14 +107,19 @@ if (voFile && !existsSync(voFile)) {
   process.exit(1);
 }
 const voSpec = voFile
-  ? (JSON.parse(readFileSync(voFile, "utf8")) as { compositionId: string; scenes: Scene[] })
+  ? (JSON.parse(readFileSync(voFile, "utf8")) as {
+      compositionId: string;
+      model?: string;
+      stability?: number;
+      scenes: Scene[];
+    })
   : null;
 const COMPOSITION_ID = voSpec?.compositionId ?? INLINE_COMPOSITION_ID;
 const SCENES: ReadonlyArray<Scene> = voSpec?.scenes ?? INLINE_SCENES;
 
 const apiKey = process.env.ELEVENLABS_API_KEY;
 const voiceId = process.env.ELEVENLABS_VOICE_ID ?? "nPczCjzI2devNBz1zQrb";
-const modelId = process.env.ELEVENLABS_MODEL_ID ?? "eleven_v3";
+const modelId = voSpec?.model ?? process.env.ELEVENLABS_MODEL_ID ?? "eleven_v4";
 
 if (!apiKey) {
   console.error("ELEVENLABS_API_KEY is not set in video/.env");
@@ -121,7 +127,7 @@ if (!apiKey) {
 }
 
 const VOICE_SETTINGS = {
-  stability: 0.75,
+  stability: voSpec?.stability ?? 0.75,
   similarity_boost: 0.75,
   style: 0.0,
   use_speaker_boost: true,

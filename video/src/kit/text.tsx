@@ -172,8 +172,8 @@ export const KineticText: React.FC<KineticTextProps> = ({
                 style={{
                   position: "absolute",
                   left: -fontSize * 0.06,
-                  bottom: fontSize * 0.08,
-                  height: fontSize * 0.42,
+                  top: "8%",
+                  bottom: "4%",
                   width: `calc(${marker * 100}% + ${marker * fontSize * 0.12}px)`,
                   background: `${accent}55`,
                   borderRadius: 6,

@@ -461,4 +461,5 @@ After creating, add a top-level section to this catalog with purpose + props + v
 Date-stamped log of changes that affect every existing video (theme, captions, fonts, build pipeline). Per-scene additions belong in the scene's own section above, not here.
 
 - 2026-11-02 — `CaptionStrip` display substitutions for "L L Ms"/"L L M" → LLMs/LLM — pronunciation aliases for the new LLM entries in `pronunciation.ts`. No effect on videos without those words.
+- 2026-11-02 — `KineticText` emphasis marker (`markerAt`) now covers the full word height instead of the lower 42%. The half-height bar cut through tall serif fonts (`paper` theme). Affects every video using `markerAt` on re-render.
 - 2026-11-02 — Video kit added (`src/kit/`). `SceneShell`/`Backdrop` moved there; `scenes/SceneShell.tsx` re-exports them. `CaptionStrip` gained optional `activeColor` (default unchanged). Default theme `ember` equals the old `COLORS`, so existing videos render the same.

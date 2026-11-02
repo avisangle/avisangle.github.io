@@ -1,0 +1,12 @@
+{
+  "compositionId": "NewsGoogleAiModeAds",
+  "model": "eleven_v4",
+  "stability": 0.5,
+  "scenes": [
+    { "id": "1-hook", "text": "Heads up. Google's AI chat now shows ads. And that just spread to ten more countries." },
+    { "id": "2-where", "text": "It's called AI Mode, the tab where you ask Google something and it chats back. Since last week, ads can pop up right inside the answer, in India, Canada, Australia, Nigeria and six more. The UK, Brazil and Mexico get them later this year." },
+    { "id": "3-label", "text": "They come with a small Sponsored label. And Google hasn't said anything about a way to switch them off." },
+    { "id": "4-clicks", "text": "Now here's the bit that got me. Google says people already click the sponsored products about as often as the regular ones. Great for Google. Less great if you missed the label." },
+    { "id": "5-you", "text": "So if you shop with AI Mode, think of it like a shop assistant who's paid by some of the brands. Still handy. Just check for that Sponsored tag before you buy. Sources are in the description." }
+  ]
+}

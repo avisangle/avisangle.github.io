@@ -1,0 +1,66 @@
+{
+  "compositionId": "NewsGoogleAiModeAds",
+  "voiceId": "nPczCjzI2devNBz1zQrb",
+  "modelId": "eleven_v4",
+  "voiceSettings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "use_speaker_boost": true
+  },
+  "masterFile": "master.mp3",
+  "fps": 30,
+  "audioOffsetFrames": 15,
+  "sceneSeparators": {
+    "default": " ... ",
+    "bridge": " "
+  },
+  "audioDurationSeconds": 51.04,
+  "scenes": [
+    {
+      "id": "1-hook",
+      "text": "Heads up. Google's AI chat now shows ads. And that just spread to ten more countries.",
+      "spokenText": "Heads up. Google's AI chat now shows ads. And that just spread to ten more countries.",
+      "startSeconds": 0,
+      "durationSeconds": 6.56,
+      "bridge": false,
+      "precedingSeparator": ""
+    },
+    {
+      "id": "2-where",
+      "text": "It's called AI Mode, the tab where you ask Google something and it chats back. Since last week, ads can pop up right inside the answer, in India, Canada, Australia, Nigeria and six more. The UK, Brazil and Mexico get them later this year.",
+      "spokenText": "It's called AI Mode, the tab where you ask Google something and it chats back. Since last week, ads can pop up right inside the answer, in India, Canada, Australia, Nigeria and six more. The UK, Brazil and Mexico get them later this year.",
+      "startSeconds": 6.56,
+      "durationSeconds": 17.080000000000002,
+      "bridge": false,
+      "precedingSeparator": " ... "
+    },
+    {
+      "id": "3-label",
+      "text": "They come with a small Sponsored label. And Google hasn't said anything about a way to switch them off.",
+      "spokenText": "They come with a small Sponsored label. And Google hasn't said anything about a way to switch them off.",
+      "startSeconds": 23.64,
+      "durationSeconds": 5.960000000000001,
+      "bridge": false,
+      "precedingSeparator": " ... "
+    },
+    {
+      "id": "4-clicks",
+      "text": "Now here's the bit that got me. Google says people already click the sponsored products about as often as the regular ones. Great for Google. Less great if you missed the label.",
+      "spokenText": "Now here's the bit that got me. Google says people already click the sponsored products about as often as the regular ones. Great for Google. Less great if you missed the label.",
+      "startSeconds": 29.6,
+      "durationSeconds": 10.479999999999997,
+      "bridge": false,
+      "precedingSeparator": " ... "
+    },
+    {
+      "id": "5-you",
+      "text": "So if you shop with AI Mode, think of it like a shop assistant who's paid by some of the brands. Still handy. Just check for that Sponsored tag before you buy. Sources are in the description.",
+      "spokenText": "So if you shop with AI Mode, think of it like a shop assistant who's paid by some of the brands. Still handy. Just check for that Sponsored tag before you buy. Sources are in the description.",
+      "startSeconds": 40.08,
+      "durationSeconds": 10.96,
+      "bridge": false,
+      "precedingSeparator": " ... "
+    }
+  ]
+}
