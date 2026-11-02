@@ -79,6 +79,9 @@ import macosFdaScenes from "../public/voiceover/MacosFullDiskAccess/scenes.json"
 import gemini4ArgonScenes from "../public/voiceover/Gemini4Argon/scenes.json";
 import newsChatgptAllowanceScenes from "../public/voiceover/NewsChatgptAllowance/scenes.json";
 import newsGoogleAiModeAdsScenes from "../public/voiceover/NewsGoogleAiModeAds/scenes.json";
+import newsGoogleAiModeAdsCaptions from "../public/voiceover/NewsGoogleAiModeAds/captions.json";
+import newsGoogleAiModeAdsSpec from "../posts/news-google-ai-mode-ads/spec.json";
+import { NewsShort, type NewsShortProps, type NewsSpec } from "./compositions/NewsShort";
 
 // Legacy export — kept so existing compositions that import { WIDTH, HEIGHT }
 // from "../Root" (if any) continue to resolve to the Shorts canvas.
@@ -403,6 +406,27 @@ export const RemotionRoot: React.FC = () => {
           } satisfies NewsGoogleAiModeAdsProps
         }
         calculateMetadata={buildCalcMetadata<NewsGoogleAiModeAdsProps>(newsGoogleAiModeAdsScenes)}
+      />
+      {/* Data-driven news Shorts: `npm run news:render -- <slug>` passes props for any slug. */}
+      <Composition
+        id="NewsShort"
+        component={NewsShort}
+        durationInFrames={1600}
+        fps={FPS}
+        width={WIDTH}
+        height={HEIGHT}
+        defaultProps={
+          {
+            voiceDir: "voiceover/NewsGoogleAiModeAds",
+            spec: newsGoogleAiModeAdsSpec as NewsSpec,
+            scenesData: newsGoogleAiModeAdsScenes,
+            captions: newsGoogleAiModeAdsCaptions,
+            sceneDurations: [],
+            audioOffsetFrames: 0,
+            thumbnailSrc: "thumbnails/news-google-ai-mode-ads-paper.png",
+          } satisfies NewsShortProps
+        }
+        calculateMetadata={(o) => buildCalcMetadata<NewsShortProps>(o.props.scenesData)(o)}
       />
       <Composition
         id="LibraryShowcase"

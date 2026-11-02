@@ -354,6 +354,40 @@ Helpers: `surface(theme, tint?)` returns the card style for the theme; `useFonts
 
 `presentationFor(name, { width, height })` covers `slide-left|right|up|down`, `wipe`, `flip`, `clock`, `iris`, `fade` (built-in) and `zoom`, `whip`, `blur`, `glitch` (custom). `transitionSfx(name)` picks the matching sound.
 
+## ChipCloud.tsx
+
+Groups of pill chips that pop in on cue: countries, plans, apps, models.
+
+| Prop | Type | Notes |
+|---|---|---|
+| `title` | `{ text, at, emphasis? }` | Headline. |
+| `groups` | `{ label?, items: { text, at }[], muted?, big?, color? }[]` | `muted` = dashed grey ("later", "not yet"); `big` = how many leading chips render large (default all); chips alternate accent/secondary unless `color` is set. |
+
+**First used in:** `news-google-ai-mode-ads` (via `NewsShort`)
+
+## AnswerCard.tsx
+
+An AI assistant's answer: question bubble, answer card with placeholder lines, list items. One item can be tagged ("Sponsored", "New", "Wrong") and zoomed.
+
+| Prop | Type | Notes |
+|---|---|---|
+| `title` | `{ text, at, emphasis? }?` | Headline above. |
+| `query` | `{ text, at }` | User bubble. |
+| `source` | `{ label, icon? }` | Assistant name on the card ("AI Mode", "ChatGPT"). |
+| `answerAt` | `number` | Card slides in. |
+| `lines` | `number?` | Grey placeholder lines, default 2. |
+| `items` | `{ name, sub?, icon, at, tag?: { text, at, color? } }[]` | Rows; `tag` pops a pill and tints the row (default theme yellow). |
+| `focus` | `{ index, at }?` | Zoom + pulse one row. |
+| `caption` | `{ text, at, emphasis? }?` | Line under the card. |
+
+Pass `at: -1` everywhere to start a scene with the card already on screen (callback beats).
+
+**First used in:** `news-google-ai-mode-ads` (via `NewsShort`)
+
+## NewsShort (`compositions/NewsShort.tsx` + `kit/cues.ts`)
+
+One composition for every news Short. The video is `posts/<slug>/spec.json`: `{ theme?, backdrop?, segments: [{ id, scene, from?, visual, props, sfx?, transition?, push? }] }`. `visual` names a scene from the registry in `NewsShort.tsx` (unknown names throw). Time fields (`at`, `*At`, `until`, `from`, sfx seconds) accept word cues: `"@word"`, `"@word#2"` (2nd hit in that VO scene), `"@word+0.3"`. Any `"$<colorKey>"` string becomes that theme colour. A cue word missing from the scene throws and lists the scene's words. Render with `npm run news:render -- <slug> --stills|--final`.
+
 ## VideoShell (`kit/VideoShell.tsx`)
 
 The whole Short skeleton in one component: theme, backdrop, centred cuts, transition SFX, VO audio, captions (active word in the theme accent) and thumbnail hold. A composition becomes a list of segments:

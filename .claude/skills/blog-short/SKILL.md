@@ -110,9 +110,9 @@ Set: first make `video/posts/<slug>/youtube.json` safe to upload unattended. `pr
    git add src/app/blog/<slug>/page.tsx src/app/sitemap.ts
    git commit -m "feat: embed YouTube video + VideoObject schema for <slug>
 
-   Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
-   Claude-Session: https://claude.ai/code/session_019H7rj3TJNYCPFtHoLkiKEr"
+   <attribution lines>"
    ```
+   `<attribution lines>` are the commit attribution lines this run's session is given (Co-Authored-By, and Claude-Session when present). Never copy another session's URL.
 5. `git switch <starting branch>`. Do not push and do not open a PR: the user pushes on the day the video goes public.
 
 ## 8. Report

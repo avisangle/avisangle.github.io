@@ -41,7 +41,8 @@
     "yt:auth": "tsx scripts/youtube-auth.ts",
     "yt:upload": "tsx scripts/youtube-upload.ts",
     "yt:playlists": "tsx scripts/youtube-playlists.ts",
-    "captions:srt": "tsx scripts/captions-to-srt.ts"
+    "captions:srt": "tsx scripts/captions-to-srt.ts",
+    "news:render": "tsx scripts/news-render.ts"
   },
   "sideEffects": [
     "*.css"

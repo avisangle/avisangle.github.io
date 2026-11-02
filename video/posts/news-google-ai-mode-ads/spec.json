@@ -1,0 +1,132 @@
+{
+  "theme": "paper",
+  "segments": [
+    {
+      "id": "1-hook", "scene": 0, "visual": "KineticHook",
+      "props": {
+        "mode": "pop",
+        "icon": { "name": "Search", "at": 0.3 },
+        "kicker": { "text": "Google Search", "at": 0.5, "icon": "Megaphone" },
+        "lines": [
+          { "text": "Google's AI chat", "at": "@google's", "size": 96 },
+          { "text": "now shows ads.", "at": "@now", "size": 96, "emphasis": ["ads."] },
+          { "text": "In 10 more countries.", "at": "@ten", "size": 64 }
+        ],
+        "markerAt": "@ads", "punchAt": "@ads"
+      },
+      "sfx": [["@ads", "switch", 0.4]]
+    },
+    {
+      "id": "2a-what", "scene": 1, "visual": "AnswerCard",
+      "props": {
+        "title": { "text": "It's called AI Mode", "at": "@called", "emphasis": ["AI", "Mode"] },
+        "query": { "text": "best running shoes under $100?", "at": "@ask" },
+        "source": { "label": "AI Mode", "icon": "Sparkles" },
+        "answerAt": "@chats",
+        "items": [
+          { "name": "TrailFlex Runner", "sub": "$89", "icon": "Footprints", "at": "@back" },
+          { "name": "Swift Road 3", "sub": "$95", "icon": "Footprints", "at": "@back+0.25", "tag": { "text": "Sponsored", "at": "@ads" } },
+          { "name": "Daily Pace", "sub": "$72", "icon": "Footprints", "at": "@back+0.5" }
+        ]
+      },
+      "sfx": [["@ads", "ding", 0.2]]
+    },
+    {
+      "id": "2b-countries", "scene": 1, "from": "@in-0.3", "visual": "ChipCloud",
+      "props": {
+        "title": { "text": "Now in 10 more countries", "at": 0.1, "emphasis": ["10"] },
+        "groups": [
+          {
+            "big": 4,
+            "items": [
+              { "text": "India", "at": "@india" },
+              { "text": "Canada", "at": "@canada" },
+              { "text": "Australia", "at": "@australia" },
+              { "text": "Nigeria", "at": "@nigeria" },
+              { "text": "Kenya", "at": "@six" },
+              { "text": "Malaysia", "at": "@six+0.1" },
+              { "text": "New Zealand", "at": "@six+0.2" },
+              { "text": "Pakistan", "at": "@six+0.3" },
+              { "text": "Philippines", "at": "@six+0.4" },
+              { "text": "Singapore", "at": "@six+0.5" }
+            ]
+          },
+          {
+            "label": { "text": "Later this year", "at": "@uk-0.3" },
+            "muted": true,
+            "items": [
+              { "text": "UK", "at": "@uk" },
+              { "text": "Brazil", "at": "@brazil" },
+              { "text": "Mexico", "at": "@mexico" }
+            ]
+          }
+        ]
+      },
+      "sfx": [["@six", "mouse-click", 0.25]]
+    },
+    {
+      "id": "3-label", "scene": 2, "visual": "AnswerCard",
+      "props": {
+        "title": { "text": "Look for the label", "at": 0.1, "emphasis": ["label"] },
+        "query": { "text": "best running shoes under $100?", "at": -1 },
+        "source": { "label": "AI Mode", "icon": "Sparkles" },
+        "answerAt": -1,
+        "items": [
+          { "name": "TrailFlex Runner", "sub": "$89", "icon": "Footprints", "at": -1 },
+          { "name": "Swift Road 3", "sub": "$95", "icon": "Footprints", "at": -1, "tag": { "text": "Sponsored", "at": -1 } },
+          { "name": "Daily Pace", "sub": "$72", "icon": "Footprints", "at": -1 }
+        ],
+        "focus": { "index": 1, "at": "@sponsored" },
+        "caption": { "text": "Off switch? Google hasn't mentioned one.", "at": "@google", "emphasis": ["hasn't"] }
+      },
+      "sfx": [["@sponsored", "mouse-click", 0.3]]
+    },
+    {
+      "id": "4a-clicks", "scene": 3, "visual": "Versus",
+      "props": {
+        "kicker": { "text": "Clicked about the same", "at": "@google" },
+        "left": { "label": "Ads", "sub": "clicks", "color": "$yellow", "at": "@sponsored" },
+        "right": { "label": "Regular", "sub": "clicks", "color": "$accent", "at": "@regular" },
+        "vsAt": "@about"
+      },
+      "sfx": [["@about", "switch", 0.35]]
+    },
+    {
+      "id": "4b-great", "scene": 3, "from": "@great-0.3", "visual": "KineticHook",
+      "props": {
+        "mode": "pop",
+        "lines": [
+          { "text": "Great for Google.", "at": "@great", "size": 88, "emphasis": ["Google."] },
+          { "text": "Less great if you missed the label.", "at": "@less", "size": 72, "emphasis": ["missed"] }
+        ]
+      }
+    },
+    {
+      "id": "5a-you", "scene": 4, "visual": "KineticHook",
+      "props": {
+        "mode": "pop",
+        "icon": { "name": "Store", "at": 0.1 },
+        "lines": [
+          { "text": "Shopping with AI Mode?", "at": 0.2, "size": 80 },
+          { "text": "Think: a shop assistant", "at": "@think", "size": 80 },
+          { "text": "paid by some brands.", "at": "@paid", "size": 80, "emphasis": ["paid"] }
+        ]
+      }
+    },
+    {
+      "id": "5b-end", "scene": 4, "from": "@still-0.3", "visual": "EndCard",
+      "props": {
+        "mode": "pop",
+        "big": { "text": "Sponsored?", "at": "@sponsored", "size": 120, "color": "$yellow" },
+        "lines": [
+          { "text": "Still handy.", "at": "@still" },
+          { "text": "Check before you buy.", "at": "@just", "emphasis": ["before"] }
+        ],
+        "ctaAt": "@sources",
+        "ctaLabel": "sources in description",
+        "url": ""
+      },
+      "sfx": [["@sponsored", "switch", 0.4]]
+    }
+  ]
+}
