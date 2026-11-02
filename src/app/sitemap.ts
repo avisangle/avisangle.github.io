@@ -9,7 +9,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const blogPosts = [
     {
       slug: 'gemini-4-argon-agentic-coding-guide',
-      lastModified: '2026-10-20',
+      lastModified: '2026-11-02',
     },
     {
       slug: 'macos-full-disk-access-ai-coding-agents',

@@ -16,6 +16,9 @@ const HEADLINE = "Gemini 4 Argon for Agentic Coding: When It Beats Opus 5.5"
 const DESCRIPTION =
   "Gemini 4 Argon for agentic coding: $2/$10 until Nov 30, then Opus 5.5 pricing. Where it beats Opus, where it loses, and how to run it from Claude Code."
 const PUBLISHED = "2026-10-20"
+const MODIFIED = "2026-11-02"
+const VIDEO_ID = "B2UcCgqCADU"
+const VIDEO_TITLE = "Gemini 4 Argon Is Half the Price of Opus. It Still Cost More."
 
 export const metadata: Metadata = {
   // 39 chars: the layout template adds 17, so the rendered title is 56
@@ -130,7 +133,7 @@ const techArticleSchema = JSON.stringify({
   },
   publisher: { "@type": "Person", name: "Avinash Sangle", url: "https://avinashsangle.com" },
   datePublished: PUBLISHED,
-  dateModified: PUBLISHED,
+  dateModified: MODIFIED,
   mainEntityOfPage: { "@type": "WebPage", "@id": POST_URL },
   keywords:
     "Gemini 4 Argon, agentic coding, Claude Opus 5.5, Claude Code, LiteLLM, thinking_level, Gemini API pricing",
@@ -246,6 +249,20 @@ function Ext({ href, children }: { href: string; children: React.ReactNode }) {
   )
 }
 
+const videoSchema = JSON.stringify({
+  "@context": "https://schema.org",
+  "@type": "VideoObject",
+  name: VIDEO_TITLE,
+  description:
+    "Gemini 4 Argon is half the per-token price of Opus until Nov 30, yet a real coding test cost 26% more. Benchmarks, the Dec 1 price rise and Claude Code setup.",
+  thumbnailUrl: [`https://i.ytimg.com/vi/${VIDEO_ID}/maxresdefault.jpg`],
+  uploadDate: "2026-11-02",
+  duration: "PT1M12S",
+  contentUrl: `https://www.youtube.com/watch?v=${VIDEO_ID}`,
+  embedUrl: `https://www.youtube.com/embed/${VIDEO_ID}`,
+  publisher: { "@type": "Person", name: "Avinash Sangle", url: "https://avinashsangle.com" },
+})
+
 const toc = [
   ["what-is-argon", "What is Gemini 4 Argon?"],
   ["benchmarks", "Gemini 4 Argon coding benchmarks vs Claude Opus 5.5"],
@@ -338,6 +355,7 @@ export default function Gemini4ArgonAgenticCodingGuidePage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: breadcrumbSchema }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: faqSchema }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: howToSchema }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: videoSchema }} />
 
       <div className="container-project py-12">
         <Breadcrumb
@@ -378,6 +396,20 @@ export default function Gemini4ArgonAgenticCodingGuidePage() {
             )}
           </div>
         </header>
+
+        {/* Video summary (YouTube Short, 9:16) */}
+        <div className="mx-auto mb-12 w-full max-w-md">
+          <div className="aspect-[9/16] overflow-hidden rounded-2xl border border-border">
+            <iframe
+              className="h-full w-full"
+              src={`https://www.youtube.com/embed/${VIDEO_ID}`}
+              title={VIDEO_TITLE}
+              loading="lazy"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowFullScreen
+            />
+          </div>
+        </div>
 
         {/* Direct answer + TL;DR */}
         <section className="mb-12">
