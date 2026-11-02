@@ -13,16 +13,10 @@ Built with Remotion, voiced over, rendered to MP4 for YouTube Shorts.
 
 ```
 video/
+├── kit -> ../../video-kit/src         # shared scene kit (symlink; see below)
 ├── src/
-│   ├── compositions/                  # one per blog post
-│   │   └── ClaudeCodeCostTracking.tsx
-│   ├── scenes/                        # reusable scene templates
-│   │   ├── TitleCard.tsx
-│   │   ├── BulletReveal.tsx
-│   │   ├── CodeBlock.tsx
-│   │   ├── CostChart.tsx
-│   │   └── Outro.tsx
-│   ├── lib/theme.ts                   # colors, easing, fonts, fps
+│   ├── compositions/                  # one per video
+│   ├── lib/pronunciation.ts           # this channel's TTS aliases
 │   └── Root.tsx                       # composition registry
 ├── posts/                             # per-post script + assets
 │   └── claude-code-cost-tracking/
@@ -31,6 +25,16 @@ video/
 │       └── assets/                    # custom images per post
 └── public/                            # static files referenced by staticFile()
 ```
+
+## Shared kit
+
+Scenes, themes, motion helpers and the `NewsShort` spec renderer live in `~/AI/video-kit` (its own git repo, also used by `~/AI/ai-news-hindi`). This project reaches it through the `video/kit` symlink:
+
+- imports use `@kit/...` (`@kit/scenes/KineticHook`, `@kit/lib/theme`);
+- `tsconfig.json` maps `@kit/*` to `./kit/*` with `preserveSymlinks`, so the kit's bare imports type-check against this project's `node_modules`;
+- `remotion.config.ts` aliases `@kit` and sets `resolve.modules` to this project's `node_modules` (the kit has none).
+
+Clone `video-kit` next to `github_bio` (`~/AI/video-kit`) before installing or rendering on a new machine. Kit changes are guarded by `npx tsx ~/AI/video-kit/scripts/still-diff.ts` (see the kit README).
 
 ## Commands
 

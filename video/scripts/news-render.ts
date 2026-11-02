@@ -13,8 +13,8 @@
 import { execFileSync } from "node:child_process";
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
-import { cueToVoSeconds, isCue, voToSegmentSeconds } from "../src/kit/cues";
-import type { NewsSpec } from "../src/compositions/NewsShort";
+import { cueToVoSeconds, isCue, voToSegmentSeconds } from "@kit/kit/cues";
+import type { NewsSpec } from "@kit/compositions/NewsShort";
 
 const FPS = 30;
 const TAIL = 18;

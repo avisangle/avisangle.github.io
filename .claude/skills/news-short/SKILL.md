@@ -22,7 +22,7 @@ Headless runs need Bash, Edit, Write, Read, WebSearch and WebFetch pre-approved.
    Resume: claude -p "/news-short --from <step> <slug>"
    ```
    Then append the progress line (step 11) and end. Do not improvise around the failure.
-3. No new scene files and no edits to `video/src/scenes/*` or `CATALOG.md`. Visuals come from the NewsShort registry only. If no visual fits a beat, use KineticHook and list it under "Needs you".
+3. No new scene files and no edits to `video/kit/scenes/*` or `CATALOG.md`. Visuals come from `kit/registry.ts` only. If no visual fits a beat, use KineticHook and list it under "Needs you".
 4. `npm run vo` spends ElevenLabs credits: run it at most once per run (plus at most one re-voice in step 5).
 5. Never commit or push. Leave every file uncommitted for the user to review.
 
@@ -87,7 +87,7 @@ Gate, max 2 fix rounds:
 
 ## 5. Spec (`posts/<slug>/spec.json`)
 
-Read `src/scenes/CATALOG.md` (NewsShort, ChipCloud, AnswerCard, and the props tables of the registry scenes) and the reference spec `posts/news-google-ai-mode-ads/spec.json`.
+Read `kit/scenes/CATALOG.md` (NewsShort, ChipCloud, AnswerCard, and the props tables of the registry scenes) and the reference spec `posts/news-google-ai-mode-ads/spec.json`.
 
 ```json
 { "theme": "paper", "segments": [
@@ -96,7 +96,7 @@ Read `src/scenes/CATALOG.md` (NewsShort, ChipCloud, AnswerCard, and the props ta
 ] }
 ```
 
-- Registry (`visual`): AlertCard, AnswerCard, BarRace, ChatThread, ChipCloud, DiffReveal, EndCard, FlowDiagram, KineticHook, MetricMorph, RadialHub, SettingsToggles, StatCards, StepList, Timeline, Versus.
+- `visual` must be a key of `REGISTRY` in `kit/registry.ts`. Each entry says what the scene is for and when to use it; read them all before choosing.
 - Time fields take word cues from that VO scene: `"@word"`, `"@word#2"`, `"@word+0.3"`. Use cues, not hand-computed seconds. To see the words per scene:
   ```bash
   python3 -c "import json;d=json.load(open('public/voiceover/<slug>/scenes.json'));c=json.load(open('public/voiceover/<slug>/captions.json'))

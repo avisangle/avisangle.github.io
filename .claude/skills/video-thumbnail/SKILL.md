@@ -71,7 +71,7 @@ For v1, the bare-frame approach works for tech audiences. Don't over-engineer th
 
 ## 5. The thumbnail will be burned into the video
 
-`/video-render` reads `public/thumbnails/<slug>.png` and burns it as the first 0.5s of the rendered MP4 (controlled by `THUMBNAIL_HOLD_FRAMES` in `lib/theme.ts`). After upload, the YouTube mobile Studio app's frame picker can scrub to that opening frame and use it as the thumbnail — no laptop→mobile image transfer needed.
+`/video-render` reads `public/thumbnails/<slug>.png` and burns it as the first 0.5s of the rendered MP4 (controlled by `THUMBNAIL_HOLD_FRAMES` in `video/kit/lib/theme.ts`). After upload, the YouTube mobile Studio app's frame picker can scrub to that opening frame and use it as the thumbnail — no laptop→mobile image transfer needed.
 
 If the user has phone-verified their channel and wants to upload the PNG directly from desktop instead, the file is still at `public/thumbnails/<slug>.png` for manual upload.
 

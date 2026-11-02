@@ -63,7 +63,7 @@ import {
   SHORT_HEIGHT,
   SHORT_WIDTH,
   THUMBNAIL_HOLD_FRAMES,
-} from "./lib/theme";
+} from "@kit/lib/theme";
 import costTrackingScenes from "../public/voiceover/ClaudeCodeCostTracking/scenes.json";
 import managedAgentsScenes from "../public/voiceover/ClaudeManagedAgents/scenes.json";
 import managedAgentsOutcomesScenes from "../public/voiceover/ClaudeManagedAgentsOutcomes/scenes.json";
@@ -81,7 +81,7 @@ import newsChatgptAllowanceScenes from "../public/voiceover/NewsChatgptAllowance
 import newsGoogleAiModeAdsScenes from "../public/voiceover/NewsGoogleAiModeAds/scenes.json";
 import newsGoogleAiModeAdsCaptions from "../public/voiceover/NewsGoogleAiModeAds/captions.json";
 import newsGoogleAiModeAdsSpec from "../posts/news-google-ai-mode-ads/spec.json";
-import { NewsShort, type NewsShortProps, type NewsSpec } from "./compositions/NewsShort";
+import { NewsShort, type NewsShortProps, type NewsSpec } from "@kit/compositions/NewsShort";
 
 // Legacy export — kept so existing compositions that import { WIDTH, HEIGHT }
 // from "../Root" (if any) continue to resolve to the Shorts canvas.
@@ -92,7 +92,8 @@ const HEIGHT = SHORT_HEIGHT;
 // at the composition cut. 18 frames at 30fps = 600ms.
 const TAIL_PADDING_FRAMES = 18;
 
-export type VideoFormat = "short" | "long";
+import type { VideoFormat } from "@kit/lib/theme";
+export type { VideoFormat };
 
 type SceneEntry = { id: string; durationSeconds: number };
 type ScenesFile = {

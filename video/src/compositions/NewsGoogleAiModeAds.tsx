@@ -1,12 +1,12 @@
 import type { Caption } from "@remotion/captions";
 import { AbsoluteFill, interpolate, useCurrentFrame, useVideoConfig } from "remotion";
-import { VideoShell, type Segment } from "../kit/VideoShell";
-import { surface, useTheme, type ThemeName } from "../kit/theme";
-import { KineticText } from "../kit/text";
-import { Icon, type IconName } from "../kit/fx";
-import { useSpringAt } from "../lib/motion";
-import { KineticHook } from "../scenes/KineticHook";
-import { EndCard } from "../scenes/EndCard";
+import { VideoShell, type Segment } from "@kit/kit/VideoShell";
+import { surface, useTheme, type ThemeName } from "@kit/kit/theme";
+import { KineticText } from "@kit/kit/text";
+import { Icon, type IconName } from "@kit/kit/fx";
+import { useSpringAt } from "@kit/lib/motion";
+import { KineticHook } from "@kit/scenes/KineticHook";
+import { EndCard } from "@kit/scenes/EndCard";
 import captionsData from "../../public/voiceover/NewsGoogleAiModeAds/captions.json";
 import scenesData from "../../public/voiceover/NewsGoogleAiModeAds/scenes.json";
 

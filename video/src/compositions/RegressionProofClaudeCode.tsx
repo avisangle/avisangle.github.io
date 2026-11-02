@@ -10,12 +10,12 @@ import {
 } from "remotion";
 import { Audio } from "@remotion/media";
 import type { Caption } from "@remotion/captions";
-import { TitleCard } from "../scenes/TitleCard";
-import { CodeBlock } from "../scenes/CodeBlock";
-import { Outro } from "../scenes/Outro";
-import { CaptionStrip } from "../scenes/CaptionStrip";
-import { ThumbnailHold } from "../scenes/ThumbnailHold";
-import { COLORS, FONTS, SAFE_AREA_BOTTOM } from "../lib/theme";
+import { TitleCard } from "@kit/scenes/TitleCard";
+import { CodeBlock } from "@kit/scenes/CodeBlock";
+import { Outro } from "@kit/scenes/Outro";
+import { CaptionStrip } from "@kit/scenes/CaptionStrip";
+import { ThumbnailHold } from "@kit/scenes/ThumbnailHold";
+import { COLORS, FONTS, SAFE_AREA_BOTTOM } from "@kit/lib/theme";
 import captionsData from "../../public/voiceover/RegressionProofClaudeCode/captions.json";
 import scenesData from "../../public/voiceover/RegressionProofClaudeCode/scenes.json";
 

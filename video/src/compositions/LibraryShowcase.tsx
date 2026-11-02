@@ -1,25 +1,25 @@
 import { AbsoluteFill, Easing } from "remotion";
 import { TransitionSeries, linearTiming } from "@remotion/transitions";
-import { SAFE_AREA_BOTTOM } from "../lib/theme";
-import { Backdrop } from "../kit/backgrounds";
-import { SceneShell } from "../kit/SceneShell";
-import { THEMES, ThemeProvider, useTheme, type BackdropVariant, type ThemeName, type TransitionName } from "../kit/theme";
-import { presentationFor } from "../kit/transitions";
-import { Annotate, Camera, Spotlight } from "../kit/fx";
-import { KineticHook } from "../scenes/KineticHook";
-import { TerminalDemo } from "../scenes/TerminalDemo";
-import { ChatThread } from "../scenes/ChatThread";
-import { StatCards } from "../scenes/StatCards";
-import { BarRace } from "../scenes/BarRace";
-import { StepList } from "../scenes/StepList";
-import { Timeline } from "../scenes/Timeline";
-import { SettingsToggles } from "../scenes/SettingsToggles";
-import { FileTree } from "../scenes/FileTree";
-import { AlertCard } from "../scenes/AlertCard";
-import { RadialHub } from "../scenes/RadialHub";
-import { EndCard } from "../scenes/EndCard";
-import { Versus } from "../scenes/Versus";
-import { FlowDiagram } from "../scenes/FlowDiagram";
+import { SAFE_AREA_BOTTOM } from "@kit/lib/theme";
+import { Backdrop } from "@kit/kit/backgrounds";
+import { SceneShell } from "@kit/kit/SceneShell";
+import { THEMES, ThemeProvider, useTheme, type BackdropVariant, type ThemeName, type TransitionName } from "@kit/kit/theme";
+import { presentationFor } from "@kit/kit/transitions";
+import { Annotate, Camera, Spotlight } from "@kit/kit/fx";
+import { KineticHook } from "@kit/scenes/KineticHook";
+import { TerminalDemo } from "@kit/scenes/TerminalDemo";
+import { ChatThread } from "@kit/scenes/ChatThread";
+import { StatCards } from "@kit/scenes/StatCards";
+import { BarRace } from "@kit/scenes/BarRace";
+import { StepList } from "@kit/scenes/StepList";
+import { Timeline } from "@kit/scenes/Timeline";
+import { SettingsToggles } from "@kit/scenes/SettingsToggles";
+import { FileTree } from "@kit/scenes/FileTree";
+import { AlertCard } from "@kit/scenes/AlertCard";
+import { RadialHub } from "@kit/scenes/RadialHub";
+import { EndCard } from "@kit/scenes/EndCard";
+import { Versus } from "@kit/scenes/Versus";
+import { FlowDiagram } from "@kit/scenes/FlowDiagram";
 
 /**
  * Silent reel of every kit scene across themes, backdrops and cuts.

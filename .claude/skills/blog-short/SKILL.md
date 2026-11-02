@@ -31,7 +31,7 @@ These override anything a chained skill says about asking, showing, confirming o
    Resume: claude -p "/blog-short <slug> --from <step>"
    ```
    For a failure at `embed`, the resume line also carries the video ID: `--from embed <video-id>`. Then switch back to the starting branch if you left it, append the progress line (step 8) and end. Do not improvise a way around the failure.
-3. Never extend the scene library: no edits to `video/src/scenes/*.tsx` or `video/src/scenes/CATALOG.md`. If a beat has no good fit, use the closest existing scene and variant and list it under "Needs you".
+3. Never extend the scene library: no edits to `video/kit/scenes/*.tsx` or `video/kit/scenes/CATALOG.md`. If a beat has no good fit, use the closest existing scene and variant and list it under "Needs you".
 4. Short only (`--short`). Skip `/video-hook-options` (its value is a human pick) and `/video-promote` (run it after the video is Public).
 
 | Skill | Its stop | Replaced by |

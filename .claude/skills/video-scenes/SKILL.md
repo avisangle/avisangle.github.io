@@ -12,19 +12,27 @@ After `/video-script` produces `script.md`. Wires up the Remotion composition fo
 # Preconditions
 
 - `video/posts/<slug>/script.md` exists with `[scene-N: type]` markers
-- Brand theme in `video/src/lib/theme.ts` is correct
-- Existing scene templates in `video/src/scenes/` (TitleCard, BulletReveal, CodeBlock, CostChart, Outro, CaptionStrip)
+- Brand theme in `video/kit/lib/theme.ts` is correct
+
+`video/kit` is a symlink to the shared kit repo `~/AI/video-kit/src`, which the Hindi channel (`~/AI/ai-news-hindi`) also renders from. A change there reaches both channels: keep defaults unchanged, commit in `~/AI/video-kit` (not github_bio), and before committing run the pixel guard from `video/`:
+
+```bash
+npx tsx ~/AI/video-kit/scripts/still-diff.ts snapshot before   # on the unchanged kit
+npx tsx ~/AI/video-kit/scripts/still-diff.ts snapshot after    # after your change
+npx tsx ~/AI/video-kit/scripts/still-diff.ts compare before after
+```
+- Existing scene templates in `video/kit/scenes/` (TitleCard, BulletReveal, CodeBlock, CostChart, Outro, CaptionStrip)
 
 # Core principle: reuse before extending
 
-**Default to reusing existing scenes with new props.** Editing files in `video/src/scenes/` is rare and deliberate. The library is documented in `video/src/scenes/CATALOG.md` — this is the source of truth for what exists, what variants each scene has, and what props they accept.
+**Default to reusing existing scenes with new props.** Editing files in `video/kit/scenes/` is rare and deliberate. The library is documented in `video/kit/scenes/CATALOG.md` — this is the source of truth for what exists, what variants each scene has, and what props they accept.
 
 For each beat in the script, walk the catalog's **Decision tree** top-down. Pick the first match:
 
 1. **Existing scene + existing variant via props alone?** → use it. All work happens in `compositions/<Slug>.tsx`. No `scenes/*.tsx` edits.
 2. **New variant of an existing scene?** → add it inside the existing file (e.g., a new `BulletItem.kind`).
 3. **Genuinely new visual primitive?** → new scene file. Bar is high: it must be reusable across ≥2 future videos. One-offs go inline in the composition.
-4. **All-video change (theme, caption look)?** → edit `lib/theme.ts` or `CaptionStrip.tsx`.
+4. **All-video change (theme, caption look)?** → edit `video/kit/lib/theme.ts` or `video/kit/scenes/CaptionStrip.tsx` (shared kit, see above).
 
 If you find yourself reaching for option 2 or 3, pause and ask the user before doing it.
 
@@ -32,7 +40,7 @@ If you find yourself reaching for option 2 or 3, pause and ask the user before d
 
 ## 1. Read the catalog
 
-Open `video/src/scenes/CATALOG.md` and skim every scene + variant. This is non-negotiable — without it you cannot make the reuse-vs-new call correctly.
+Open `video/kit/scenes/CATALOG.md` and skim every scene + variant. This is non-negotiable — without it you cannot make the reuse-vs-new call correctly.
 
 ## 2. Parse the script
 
@@ -66,7 +74,7 @@ Use `video/src/compositions/ClaudeCodeCostTracking.tsx` as the template. Create 
 If a beat needs a new variant or new scene, do it now in a small focused edit:
 
 - **New variant of existing scene** — add the discriminator value or new prop, keep all existing variants working with their current props (backward-compatible). Update the scene's section in `CATALOG.md`: add the variant under **Variants** with a one-line description and a "First used in" tag.
-- **New scene file** — add it to `video/src/scenes/<Name>.tsx`. Add a new top-level section to `CATALOG.md` with purpose, props table, variants, and "First used in".
+- **New scene file** — add it to `video/kit/scenes/<Name>.tsx`. Add a new top-level section to `CATALOG.md` with purpose, props table, variants, and "First used in".
 
 If you skipped this step, do not touch `scenes/*.tsx`.
 
@@ -147,6 +155,6 @@ If step 5 did not run, skip — but state explicitly: *"No catalog updates — r
 |---|---|
 | `video/src/compositions/<Slug>.tsx` | The Remotion composition (always) |
 | `video/src/Root.tsx` | Updated with new composition registration (always) |
-| `video/src/scenes/*.tsx` | **Only if** step 5 ran — new variant or new scene |
-| `video/src/scenes/CATALOG.md` | **Only if** step 5 ran — variants or scenes added |
+| `video/kit/scenes/*.tsx` | **Only if** step 5 ran — new variant or new scene |
+| `video/kit/scenes/CATALOG.md` | **Only if** step 5 ran — variants or scenes added |
 | `video/out/<slug>/frame-*.png` | Visual verification stills (always) |

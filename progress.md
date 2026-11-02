@@ -898,3 +898,4 @@ Scout side (separate repo): build_dashboard.py emits canonical→bio + nav (abso
 - 2026-11-02 english-news-channel: v4 made default (.env + generate-vo.ts); news on same channel, playlist 'AI News, Explained', paper theme (D-NEWS-01); spoken rulebook sent to ai-news-hindi session for Hindi version (uncommitted, branch english-news-demo)
 - 2026-11-02 content-pipeline-map: committed english-news-demo (afdf329); published explainer artifact https://claude.ai/artifact/TjiZ4v975Y9pw8shZfhXZm with one-click plan (not built)
 - 2026-11-02 news-short + blog-short skills: /news-short (NewsShort data-driven composition, word cues, news:render) validated on the Google demo; /blog-short from subagent; VIDEO_AUTO_UPLOAD=1 set (branch news-short)
+- 2026-11-02 shared-kit: moved scenes/kit/NewsShort to ~/AI/video-kit (3ae1205), video/ consumes via kit symlink; 168/170 frames identical + 2 tile-seam noise (branch shared-kit)

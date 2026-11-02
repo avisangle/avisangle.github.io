@@ -1,14 +1,14 @@
 import { AbsoluteFill, Sequence, Series, staticFile } from "remotion";
 import { Audio } from "@remotion/media";
 import type { Caption } from "@remotion/captions";
-import { TitleCard } from "../scenes/TitleCard";
-import { BulletReveal } from "../scenes/BulletReveal";
-import { CodeBlock } from "../scenes/CodeBlock";
-import { CostChart } from "../scenes/CostChart";
-import { Outro } from "../scenes/Outro";
-import { CaptionStrip } from "../scenes/CaptionStrip";
-import { ThumbnailHold } from "../scenes/ThumbnailHold";
-import { COLORS, SAFE_AREA_BOTTOM } from "../lib/theme";
+import { TitleCard } from "@kit/scenes/TitleCard";
+import { BulletReveal } from "@kit/scenes/BulletReveal";
+import { CodeBlock } from "@kit/scenes/CodeBlock";
+import { CostChart } from "@kit/scenes/CostChart";
+import { Outro } from "@kit/scenes/Outro";
+import { CaptionStrip } from "@kit/scenes/CaptionStrip";
+import { ThumbnailHold } from "@kit/scenes/ThumbnailHold";
+import { COLORS, SAFE_AREA_BOTTOM } from "@kit/lib/theme";
 import captionsData from "../../public/voiceover/ClaudeManagedAgentsOutcomes/captions.json";
 import scenesData from "../../public/voiceover/ClaudeManagedAgentsOutcomes/scenes.json";
 

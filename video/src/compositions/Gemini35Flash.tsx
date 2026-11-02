@@ -1,14 +1,14 @@
 import { AbsoluteFill, Sequence, Series, staticFile } from "remotion";
 import { Audio } from "@remotion/media";
 import type { Caption } from "@remotion/captions";
-import { TitleCard } from "../scenes/TitleCard";
-import { CostChart, ChartBar } from "../scenes/CostChart";
-import { ComparisonSplit } from "../scenes/ComparisonSplit";
-import { CodeBlock } from "../scenes/CodeBlock";
-import { Outro } from "../scenes/Outro";
-import { CaptionStrip } from "../scenes/CaptionStrip";
-import { ThumbnailHold } from "../scenes/ThumbnailHold";
-import { COLORS, SAFE_AREA_BOTTOM } from "../lib/theme";
+import { TitleCard } from "@kit/scenes/TitleCard";
+import { CostChart, ChartBar } from "@kit/scenes/CostChart";
+import { ComparisonSplit } from "@kit/scenes/ComparisonSplit";
+import { CodeBlock } from "@kit/scenes/CodeBlock";
+import { Outro } from "@kit/scenes/Outro";
+import { CaptionStrip } from "@kit/scenes/CaptionStrip";
+import { ThumbnailHold } from "@kit/scenes/ThumbnailHold";
+import { COLORS, SAFE_AREA_BOTTOM } from "@kit/lib/theme";
 import captionsData from "../../public/voiceover/Gemini35Flash/captions.json";
 import scenesData from "../../public/voiceover/Gemini35Flash/scenes.json";
 

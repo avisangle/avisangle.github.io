@@ -1,15 +1,15 @@
 import type { Caption } from "@remotion/captions";
 import { AbsoluteFill } from "remotion";
-import { VideoShell, type Segment } from "../kit/VideoShell";
-import { THEMES } from "../kit/theme";
-import { CountUp, KineticText } from "../kit/text";
-import { KineticHook } from "../scenes/KineticHook";
-import { BarRace } from "../scenes/BarRace";
-import { StatCards } from "../scenes/StatCards";
-import { Timeline } from "../scenes/Timeline";
-import { ChatThread } from "../scenes/ChatThread";
-import { TerminalDemo } from "../scenes/TerminalDemo";
-import { EndCard } from "../scenes/EndCard";
+import { VideoShell, type Segment } from "@kit/kit/VideoShell";
+import { THEMES } from "@kit/kit/theme";
+import { CountUp, KineticText } from "@kit/kit/text";
+import { KineticHook } from "@kit/scenes/KineticHook";
+import { BarRace } from "@kit/scenes/BarRace";
+import { StatCards } from "@kit/scenes/StatCards";
+import { Timeline } from "@kit/scenes/Timeline";
+import { ChatThread } from "@kit/scenes/ChatThread";
+import { TerminalDemo } from "@kit/scenes/TerminalDemo";
+import { EndCard } from "@kit/scenes/EndCard";
 import captionsData from "../../public/voiceover/Gemini4Argon/captions.json";
 import scenesData from "../../public/voiceover/Gemini4Argon/scenes.json";
 

@@ -1,13 +1,13 @@
 import type { Caption } from "@remotion/captions";
 import { AbsoluteFill, Easing, interpolate, useCurrentFrame, useVideoConfig } from "remotion";
-import { VideoShell, type Segment } from "../kit/VideoShell";
-import { surface, THEMES, useTheme } from "../kit/theme";
-import { KineticText } from "../kit/text";
-import { Icon, type IconName } from "../kit/fx";
-import { useSpringAt } from "../lib/motion";
-import { KineticHook } from "../scenes/KineticHook";
-import { AlertCard } from "../scenes/AlertCard";
-import { EndCard } from "../scenes/EndCard";
+import { VideoShell, type Segment } from "@kit/kit/VideoShell";
+import { surface, THEMES, useTheme } from "@kit/kit/theme";
+import { KineticText } from "@kit/kit/text";
+import { Icon, type IconName } from "@kit/kit/fx";
+import { useSpringAt } from "@kit/lib/motion";
+import { KineticHook } from "@kit/scenes/KineticHook";
+import { AlertCard } from "@kit/scenes/AlertCard";
+import { EndCard } from "@kit/scenes/EndCard";
 import captionsData from "../../public/voiceover/NewsChatgptAllowance/captions.json";
 import scenesData from "../../public/voiceover/NewsChatgptAllowance/scenes.json";
 

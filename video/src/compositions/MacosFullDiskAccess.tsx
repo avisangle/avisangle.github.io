@@ -1,14 +1,14 @@
 import type { Caption } from "@remotion/captions";
-import { VideoShell, type Segment } from "../kit/VideoShell";
-import { THEMES } from "../kit/theme";
-import { KineticHook } from "../scenes/KineticHook";
-import { SettingsToggles } from "../scenes/SettingsToggles";
-import { RadialHub } from "../scenes/RadialHub";
-import { TerminalDemo } from "../scenes/TerminalDemo";
-import { FileTree } from "../scenes/FileTree";
-import { AlertCard } from "../scenes/AlertCard";
-import { StepList } from "../scenes/StepList";
-import { EndCard } from "../scenes/EndCard";
+import { VideoShell, type Segment } from "@kit/kit/VideoShell";
+import { THEMES } from "@kit/kit/theme";
+import { KineticHook } from "@kit/scenes/KineticHook";
+import { SettingsToggles } from "@kit/scenes/SettingsToggles";
+import { RadialHub } from "@kit/scenes/RadialHub";
+import { TerminalDemo } from "@kit/scenes/TerminalDemo";
+import { FileTree } from "@kit/scenes/FileTree";
+import { AlertCard } from "@kit/scenes/AlertCard";
+import { StepList } from "@kit/scenes/StepList";
+import { EndCard } from "@kit/scenes/EndCard";
 import captionsData from "../../public/voiceover/MacosFullDiskAccess/captions.json";
 import scenesData from "../../public/voiceover/MacosFullDiskAccess/scenes.json";
 

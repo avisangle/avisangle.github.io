@@ -7,16 +7,16 @@ import {
 } from "remotion";
 import { Audio } from "@remotion/media";
 import type { Caption } from "@remotion/captions";
-import { ChapterCard } from "../scenes/ChapterCard";
-import { ComparisonSplit } from "../scenes/ComparisonSplit";
-import { DemoBlock } from "../scenes/DemoBlock";
-import { NewsPegHeadline } from "../scenes/NewsPegHeadline";
-import { Outro } from "../scenes/Outro";
-import { QuoteCard } from "../scenes/QuoteCard";
-import { RecapCard } from "../scenes/RecapCard";
-import { CaptionStrip } from "../scenes/CaptionStrip";
-import { ThumbnailHold } from "../scenes/ThumbnailHold";
-import { COLORS, LONG_SAFE_AREA_BOTTOM } from "../lib/theme";
+import { ChapterCard } from "@kit/scenes/ChapterCard";
+import { ComparisonSplit } from "@kit/scenes/ComparisonSplit";
+import { DemoBlock } from "@kit/scenes/DemoBlock";
+import { NewsPegHeadline } from "@kit/scenes/NewsPegHeadline";
+import { Outro } from "@kit/scenes/Outro";
+import { QuoteCard } from "@kit/scenes/QuoteCard";
+import { RecapCard } from "@kit/scenes/RecapCard";
+import { CaptionStrip } from "@kit/scenes/CaptionStrip";
+import { ThumbnailHold } from "@kit/scenes/ThumbnailHold";
+import { COLORS, LONG_SAFE_AREA_BOTTOM } from "@kit/lib/theme";
 import type { VideoFormat } from "../Root";
 import scenesData from "../../public/voiceover/RegressionProofLongForm/scenes.json";
 

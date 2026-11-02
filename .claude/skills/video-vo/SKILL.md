@@ -89,7 +89,7 @@ Sets `master.mp3` to a copy of `master.raw.mp3`. Useful for A/B testing.
 
 If the spoken output mispronounces tech terms:
 - Add an entry to `video/src/lib/pronunciation.ts` (alias substitution for v3)
-- Optionally add a reverse mapping in `video/src/scenes/CaptionStrip.tsx` `DISPLAY_SUBSTITUTIONS` so the caption shows the original term while the audio uses the phonetic version
+- Optionally add a reverse mapping in `video/kit/scenes/CaptionStrip.tsx` `DISPLAY_SUBSTITUTIONS` so the caption shows the original term while the audio uses the phonetic version
 - Re-run `npm run vo`
 
 ## 6. Suggest next
