@@ -892,3 +892,4 @@ Scout side (separate repo): build_dashboard.py emits canonical→bio + nav (abso
 - 2026-11-02 video rules-vs-llm-dictation-cleanup: uploaded to YouTube as Private with English captions, ID JkGK0YauN7s (uncommitted)
 - 2026-11-02 video-blog-embed rules-vs-llm-dictation-cleanup: Short JkGK0YauN7s embedded + VideoObject schema, sitemap/dateModified bumped, build passes (uncommitted; hold push until video is Public)
 - 2026-11-02 video kit: src/kit/ (7 themes, 8 backdrops, 13 transitions, VideoShell, motion primitives) + 12 new scenes + LibraryShowcase reel; sample shorts MacosFullDiskAccess (terminal) and Gemini4Argon (synth) rendered to video/out/, not uploaded (uncommitted)
+- 2026-11-02 video samples: MacosFullDiskAccess (yqvgss5b2ME) and Gemini4Argon (B2UcCgqCADU) uploaded Private with captions; embeds on branches embed-fda-short (d527121) / embed-gemini-short (39f60c0), research on channel-research (c54a848), nothing pushed
