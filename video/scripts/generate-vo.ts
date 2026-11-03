@@ -13,6 +13,7 @@
  *
  * Env (loaded from video/.env):
  *   ELEVENLABS_API_KEY    — required
+ *   ELEVENLABS_API_KEY_2  — optional fallback, tried when the first key is out of credits
  *   ELEVENLABS_VOICE_ID   — defaults to Brian
  *   ELEVENLABS_MODEL_ID   — defaults to eleven_v4
  * vo.json `model` / `stability` override the env model and the 0.75 stability.
@@ -117,11 +118,14 @@ const voSpec = voFile
 const COMPOSITION_ID = voSpec?.compositionId ?? INLINE_COMPOSITION_ID;
 const SCENES: ReadonlyArray<Scene> = voSpec?.scenes ?? INLINE_SCENES;
 
-const apiKey = process.env.ELEVENLABS_API_KEY;
+// Keys tried in order; the next one is used only when the current one is out of credits.
+const apiKeys = [process.env.ELEVENLABS_API_KEY, process.env.ELEVENLABS_API_KEY_2].filter(
+  (k): k is string => !!k,
+);
 const voiceId = process.env.ELEVENLABS_VOICE_ID ?? "nPczCjzI2devNBz1zQrb";
 const modelId = voSpec?.model ?? process.env.ELEVENLABS_MODEL_ID ?? "eleven_v4";
 
-if (!apiKey) {
+if (apiKeys.length === 0) {
   console.error("ELEVENLABS_API_KEY is not set in video/.env");
   process.exit(1);
 }
@@ -167,27 +171,33 @@ console.log(
 );
 
 (async () => {
-  const response = await fetch(
-    `https://api.elevenlabs.io/v1/text-to-speech/${voiceId}/with-timestamps`,
-    {
-      method: "POST",
-      headers: {
-        "xi-api-key": apiKey!,
-        "Content-Type": "application/json",
-        Accept: "application/json",
+  let response: Response | undefined;
+  for (const [i, apiKey] of apiKeys.entries()) {
+    response = await fetch(
+      `https://api.elevenlabs.io/v1/text-to-speech/${voiceId}/with-timestamps`,
+      {
+        method: "POST",
+        headers: {
+          "xi-api-key": apiKey,
+          "Content-Type": "application/json",
+          Accept: "application/json",
+        },
+        body: JSON.stringify({
+          text: fullScript,
+          model_id: modelId,
+          voice_settings: VOICE_SETTINGS,
+        }),
       },
-      body: JSON.stringify({
-        text: fullScript,
-        model_id: modelId,
-        voice_settings: VOICE_SETTINGS,
-      }),
-    },
-  );
-
-  if (!response.ok) {
+    );
+    if (response.ok) break;
     const errBody = await response.text();
+    if (errBody.includes("quota_exceeded") && i < apiKeys.length - 1) {
+      console.warn(`Key ${i + 1} is out of credits; trying key ${i + 2}.`);
+      continue;
+    }
     throw new Error(`ElevenLabs API ${response.status}: ${errBody}`);
   }
+  if (!response?.ok) throw new Error("No ElevenLabs key succeeded");
 
   const data = (await response.json()) as {
     audio_base64: string;
