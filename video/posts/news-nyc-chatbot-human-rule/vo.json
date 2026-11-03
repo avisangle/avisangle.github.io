@@ -1,0 +1,12 @@
+{
+  "compositionId": "NewsNycChatbotHuman",
+  "model": "eleven_v4",
+  "stability": 0.5,
+  "scenes": [
+    { "id": "1-hook", "text": "New York City wants every company chatbot to let you reach a real person." },
+    { "id": "2-rule", "text": "Last month, the city's consumer office proposed a rule. A business using a bot or a phone menu would have to tell you at the start. And give you an easy way to a human, like press zero, with a wait time." },
+    { "id": "3-banned", "text": "Menus that send you in circles would count as a deceptive practice. So would wrong or off-topic answers. And here's the bit I like. The company couldn't blame the AI. Fines would start at five hundred and twenty-five dollars." },
+    { "id": "4-where", "text": "It's only a proposal so far, and only for New York City. But California, Maine, New Jersey and Utah already have rules about bots telling you they're bots." },
+    { "id": "5-you", "text": "If you live in New York, you can send the city a comment before the hearing on November nineteenth. Sources are in the description." }
+  ]
+}

@@ -1,0 +1,103 @@
+1
+00:00:00,000 --> 00:00:02,560
+New York City wants every company chatbot
+
+2
+00:00:02,640 --> 00:00:04,160
+to let you reach a real person.
+
+3
+00:00:04,880 --> 00:00:07,520
+Last month, the city's consumer office proposed
+
+4
+00:00:07,573 --> 00:00:08,200
+a rule.
+
+5
+00:00:08,480 --> 00:00:10,080
+A business using a bot or a
+
+6
+00:00:10,160 --> 00:00:11,760
+phone menu would have to tell you
+
+7
+00:00:11,800 --> 00:00:12,640
+at the start.
+
+8
+00:00:12,880 --> 00:00:14,160
+And give you an easy way to
+
+9
+00:00:14,240 --> 00:00:16,453
+a human, like press zero, with a
+
+10
+00:00:16,480 --> 00:00:17,040
+wait time.
+
+11
+00:00:17,680 --> 00:00:19,440
+Menus that send you in circles would
+
+12
+00:00:19,560 --> 00:00:21,120
+count as a deceptive practice.
+
+13
+00:00:21,600 --> 00:00:23,960
+So would wrong or off-topic answers.
+
+14
+00:00:24,240 --> 00:00:25,440
+And here's the bit I like.
+
+15
+00:00:25,840 --> 00:00:27,760
+The company couldn't blame the AI.
+
+16
+00:00:28,240 --> 00:00:29,920
+Fines would start at five hundred and
+
+17
+00:00:30,000 --> 00:00:30,880
+twenty-five dollars.
+
+18
+00:00:31,547 --> 00:00:33,440
+It's only a proposal so far, and
+
+19
+00:00:33,520 --> 00:00:34,840
+only for New York City.
+
+20
+00:00:35,120 --> 00:00:38,240
+But California, Maine, New Jersey and Utah
+
+21
+00:00:38,480 --> 00:00:40,520
+already have rules about bots telling you
+
+22
+00:00:40,560 --> 00:00:41,440
+they're bots.
+
+23
+00:00:41,867 --> 00:00:43,120
+If you live in New York, you
+
+24
+00:00:43,200 --> 00:00:44,880
+can send the city a comment before
+
+25
+00:00:44,920 --> 00:00:46,960
+the hearing on November nineteenth.
+
+26
+00:00:47,040 --> 00:00:48,800
+Sources are in the description.

@@ -7,6 +7,8 @@ metadata:
 
 # When to use
 
+> **Visual direction:** `docs/decisions/D-STYLE-02-bespoke-visual-style.md` replaces assembling Shorts from kit scenes. This pipeline still renders the old look, so do not use it for a new English Short until it is rebuilt for that direction.
+
 The user wants a Short for a blog post that already exists, with no back-and-forth. For a custom topic, a long-form video or a hand-picked hook, run the individual `/video-*` skills instead.
 
 ```

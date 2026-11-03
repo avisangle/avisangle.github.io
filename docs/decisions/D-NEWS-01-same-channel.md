@@ -1,5 +1,5 @@
 # D-NEWS-01: English AI news runs on the existing channel
-**Status:** Accepted
+**Status:** Accepted; the `paper` theme and kit-scene visuals are superseded by D-STYLE-02
 **Date:** 2026-11-02
 **Issue:** none
 

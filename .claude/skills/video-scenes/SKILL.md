@@ -23,6 +23,8 @@ npx tsx ~/AI/video-kit/scripts/still-diff.ts compare before after
 ```
 - Existing scene templates in `video/kit/scenes/` (TitleCard, BulletReveal, CodeBlock, CostChart, Outro, CaptionStrip)
 
+> **Shorts:** `docs/decisions/D-STYLE-02-bespoke-visual-style.md` overrides this skill's reuse-first approach for Shorts. Build each one as a bespoke world in one of the three styles. The catalogue below is for inserts and long-form explainers.
+
 # Core principle: reuse before extending
 
 **Default to reusing existing scenes with new props.** Editing files in `video/kit/scenes/` is rare and deliberate. The library is documented in `video/kit/scenes/CATALOG.md` — this is the source of truth for what exists, what variants each scene has, and what props they accept.

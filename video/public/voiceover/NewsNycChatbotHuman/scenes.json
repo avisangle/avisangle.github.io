@@ -1,0 +1,66 @@
+{
+  "compositionId": "NewsNycChatbotHuman",
+  "voiceId": "nPczCjzI2devNBz1zQrb",
+  "modelId": "eleven_v4",
+  "voiceSettings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "use_speaker_boost": true
+  },
+  "masterFile": "master.mp3",
+  "fps": 30,
+  "audioOffsetFrames": 15,
+  "sceneSeparators": {
+    "default": " ... ",
+    "bridge": " "
+  },
+  "audioDurationSeconds": 48.8,
+  "scenes": [
+    {
+      "id": "1-hook",
+      "text": "New York City wants every company chatbot to let you reach a real person.",
+      "spokenText": "New York City wants every company chatbot to let you reach a real person.",
+      "startSeconds": 0,
+      "durationSeconds": 4.88,
+      "bridge": false,
+      "precedingSeparator": ""
+    },
+    {
+      "id": "2-rule",
+      "text": "Last month, the city's consumer office proposed a rule. A business using a bot or a phone menu would have to tell you at the start. And give you an easy way to a human, like press zero, with a wait time.",
+      "spokenText": "Last month, the city's consumer office proposed a rule. A business using a bot or a phone menu would have to tell you at the start. And give you an easy way to a human, like press zero, with a wait time.",
+      "startSeconds": 4.88,
+      "durationSeconds": 12.8,
+      "bridge": false,
+      "precedingSeparator": " ... "
+    },
+    {
+      "id": "3-banned",
+      "text": "Menus that send you in circles would count as a deceptive practice. So would wrong or off-topic answers. And here's the bit I like. The company couldn't blame the AI. Fines would start at five hundred and twenty-five dollars.",
+      "spokenText": "Menus that send you in circles would count as a deceptive practice. So would wrong or off-topic answers. And here's the bit I like. The company couldn't blame the AI. Fines would start at five hundred and twenty-five dollars.",
+      "startSeconds": 17.68,
+      "durationSeconds": 13.867,
+      "bridge": false,
+      "precedingSeparator": " ... "
+    },
+    {
+      "id": "4-where",
+      "text": "It's only a proposal so far, and only for New York City. But California, Maine, New Jersey and Utah already have rules about bots telling you they're bots.",
+      "spokenText": "It's only a proposal so far, and only for New York City. But California, Maine, New Jersey and Utah already have rules about bots telling you they're bots.",
+      "startSeconds": 31.547,
+      "durationSeconds": 10.319999999999997,
+      "bridge": false,
+      "precedingSeparator": " ... "
+    },
+    {
+      "id": "5-you",
+      "text": "If you live in New York, you can send the city a comment before the hearing on November nineteenth. Sources are in the description.",
+      "spokenText": "If you live in New York, you can send the city a comment before the hearing on November nineteenth. Sources are in the description.",
+      "startSeconds": 41.867,
+      "durationSeconds": 6.933,
+      "bridge": false,
+      "precedingSeparator": " ... "
+    }
+  ]
+}

@@ -1,5 +1,7 @@
 import "./index.css";
 import { CalculateMetadataFunction, Composition } from "remotion";
+import { NewsNycChatbotHuman, CUES as nycCues } from "./compositions/NewsNycChatbotHuman";
+import { framesFor } from "./bespoke/cues";
 import {
   ClaudeCodeCostTracking,
   ClaudeCodeCostTrackingProps,
@@ -445,6 +447,14 @@ export const RemotionRoot: React.FC = () => {
         id="LibraryShowcase"
         component={LibraryShowcase}
         durationInFrames={LIBRARY_SHOWCASE_FRAMES}
+        fps={FPS}
+        width={WIDTH}
+        height={HEIGHT}
+      />
+      <Composition
+        id="NewsNycChatbotHuman"
+        component={NewsNycChatbotHuman}
+        durationInFrames={framesFor(nycCues)}
         fps={FPS}
         width={WIDTH}
         height={HEIGHT}
