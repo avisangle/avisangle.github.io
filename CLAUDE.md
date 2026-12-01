@@ -6,6 +6,27 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 Personal portfolio website for Avinash Sangle (avinashsangle.com) - a Next.js 16 app with shadcn/ui components, deployed to Vercel. The site features project showcases, technical blog posts, and comprehensive SEO optimization.
 
+## Writing Rules - No AI Tells
+
+Applies to every piece of prose in this repo: blog posts, video scripts, social drafts, docs, PR
+bodies, and chat replies. Full ruleset with rationale and precedence: `.claude/writing-rules.md`.
+Read that file before writing or editing any long-form content.
+
+> Write like a person, not a model. Never use: negative parallelism ("it's not X, it's Y"),
+> rule-of-three lists or adjective triplets by default, false ranges ("from X to Y" where there's
+> no spectrum), significance inflation ("plays a vital role", "stands as a testament", "underscores
+> the importance", "marks a turning point"), or closing summaries that restate what you just said.
+> Drop the vocabulary tics: delve, tapestry, landscape, testament, pivotal, crucial, robust,
+> foster, underscore, intricate, seamless, leverage (as a verb), navigate (figurative), realm,
+> journey, ever-evolving, in today's fast-paced world. No bolded **Term:** definition lists, no
+> emoji in headers, no headers or bullets on content that's really a paragraph. Vary sentence
+> length: don't let every sentence land at the same rhythm. Use en dashes for numeric ranges
+> (1990–2000). State claims directly; don't hedge things that aren't uncertain. No sycophantic
+> openers ("Great question!") and no "I hope this helps" closers.
+
+**Em dash override:** published content (blog, video scripts, social drafts) must contain zero em
+dashes - use a comma, colon, parentheses, or hyphen. Internal docs and chat may use one rarely.
+
 ## Tech Stack
 
 - **Framework:** Next.js 16 (App Router), server-rendered on Vercel

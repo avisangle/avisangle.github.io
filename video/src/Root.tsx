@@ -1,6 +1,7 @@
 import "./index.css";
 import { CalculateMetadataFunction, Composition } from "remotion";
 import { NewsNycChatbotHuman, CUES as nycCues } from "./compositions/NewsNycChatbotHuman";
+import { NewsNetflixAiDiscover, CUES as newsNetflixAiDiscoverCues } from "./compositions/NewsNetflixAiDiscover";
 import { framesFor } from "./bespoke/cues";
 import {
   ClaudeCodeCostTracking,
@@ -455,6 +456,14 @@ export const RemotionRoot: React.FC = () => {
         id="NewsNycChatbotHuman"
         component={NewsNycChatbotHuman}
         durationInFrames={framesFor(nycCues)}
+        fps={FPS}
+        width={WIDTH}
+        height={HEIGHT}
+      />
+      <Composition
+        id="NewsNetflixAiDiscover"
+        component={NewsNetflixAiDiscover}
+        durationInFrames={framesFor(newsNetflixAiDiscoverCues)}
         fps={FPS}
         width={WIDTH}
         height={HEIGHT}

@@ -1,0 +1,13 @@
+{
+  "compositionId": "NewsNetflixAiDiscover",
+  "model": "eleven_v4",
+  "stability": 0.5,
+  "scenes": [
+    { "id": "1-hook", "text": "Netflix is testing a new tab that picks what to watch by your mood." },
+    { "id": "2-where", "text": "It's called AI Discover, and it's on the TV app. It sits in the top menu with a little New label." },
+    { "id": "3-themes", "text": "You pick a theme, like Scare Me, or Quick Watches when you're short on time. Each one plays a short clip. Not feeling it? Hit Something Different for a fresh set." },
+    { "id": "4-tune", "text": "Here's the bit I like. Every title has a button to tune it. Keep it, or tell Netflix not to show it again, and it remembers." },
+    { "id": "5-who", "text": "Right now it's a small group in the US, using Netflix in English on supported TVs. More get it over the coming weeks. Netflix calls it a test kitchen. Some ideas could move into the main app." },
+    { "id": "6-end", "text": "So if Discover shows up on your TV, pick a mood and see what it finds. Sources are in the description." }
+  ]
+}

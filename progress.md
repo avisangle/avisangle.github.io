@@ -899,3 +899,16 @@ Scout side (separate repo): build_dashboard.py emits canonical→bio + nav (abso
 - 2026-11-02 content-pipeline-map: committed english-news-demo (afdf329); published explainer artifact https://claude.ai/artifact/TjiZ4v975Y9pw8shZfhXZm with one-click plan (not built)
 - 2026-11-02 news-short + blog-short skills: /news-short (NewsShort data-driven composition, word cues, news:render) validated on the Google demo; /blog-short from subagent; VIDEO_AUTO_UPLOAD=1 set (branch news-short)
 - 2026-11-02 shared-kit: moved scenes/kit/NewsShort to ~/AI/video-kit (3ae1205), video/ consumes via kit symlink; 168/170 frames identical + 2 tile-seam noise (branch shared-kit)
+- 2026-11-02 scene-gallery: kit gallery + layout/contrast checks (video-kit 4294ffb), 3 scenes theme-aware (35b2934); review page https://claude.ai/artifact/QNJmehedetXe8tVrUXhDyZ seeded with my notes + rubric review (2 ship, 16 fix, 1 rework); Root.tsx/package.json gallery wiring uncommitted
+- 2026-11-02 new-scenes: SourceCard (+scripts/screenshot.ts), PriceTag, WorldMap (India-view geodata, crop guard) in video-kit; gallery 84 renders 0 issues; checker visibility + ink-overflow fixes; review page v2; kit changes uncommitted
+- 2026-11-02 scene-review-round2: fixed 16 kit scenes from gallery verdicts + caption-zone check, paper yellow, pop overshoot; gallery 84/84 clean (uncommitted in video-kit)
+- 2026-11-03 visual-direction: English channel adopts bespoke three-style look (D-STYLE-02); Versus rebuilt in kit, awaiting review (uncommitted)
+- 2026-11-03 news-nyc-chatbot-human-rule: hand-built paper-collage Short, preview rendered on estimated timing; voice blocked on ElevenLabs credits (uncommitted)
+- 2026-11-03 elevenlabs-fallback-key: ELEVENLABS_API_KEY_2 added to both .env files, generate-vo.ts falls back on quota_exceeded, Hindi session told; NYC Short voiced (48.8s) and retimed (uncommitted)
+- 2026-11-03 news-nyc-chatbot-human-rule + news-short rebuild: NYC Short uploaded private (ABKv0tHa6IM, new playlist AI News, Explained); /news-short rewritten for bespoke styles with automatic style pick (uncommitted)
+- 2026-11-03 us-state-map: US_STATES + projectUS added to video-kit (Census 2025, Albers USA), world.ts null-padded names fixed, /news-short map limits updated (uncommitted)
+- 2026-11-03 commits: video-kit bbd60a7 (US map, NUL fix); github_bio shared-kit 97526aa (VO key fallback), d659363 (bespoke direction, NYC Short, /news-short); Versus left uncommitted pending review
+- 2026-11-04 news-short news-netflix-ai-discover: built on stub timings, not voiced; both ElevenLabs keys out of credits (local)
+- 2026-11-07 PR #99 topic suggestion (DeepSeek Super-Agent Setup Guide): merged to main (1a61e50)
+- 2026-11-07 deepseek-super-agent-setup-guide: researched, written and published to /blog, IndexNow 200 (ff40151)
+- 2026-11-07 deepseek-super-agent-setup-guide: OG image + 6 social drafts (Reddit: r/ChatGPTCoding + r/ClaudeAI), sitemap resubmitted (3108c45)

@@ -59,6 +59,12 @@ Verified shorts (Fireship, AICodeKing, Theo, Claude Code Shorts playlist) write 
 
 ### Style — what to do AND what to avoid
 
+`.claude/writing-rules.md` applies to spoken VO too. The formatting rules there are irrelevant for
+audio, but the sentence-level ones are not: no negative parallelism ("it's not X, it's Y"), no
+rule-of-three lists, no false ranges ("from X to Y"), no significance inflation ("plays a vital
+role", "marks a turning point"), no vague attribution, no banned vocabulary. Read it alongside the
+list below.
+
 Do:
 - Conversational, not written prose
 - Active voice, contractions everywhere, fragments OK

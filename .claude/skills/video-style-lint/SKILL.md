@@ -26,6 +26,8 @@ This skill makes that diagnosis run **before** ship, not after. Pre-flight check
 
 For each pattern: a detection rule, the why, and a suggested rewrite. Apply to the spoken text only (everything between scene markers, ignoring `## Notes for /video-scenes` and other meta sections).
 
+The patterns below are video-specific and have coded detection rules. Separately, `.claude/writing-rules.md` bans a set of general AI tells that also apply to spoken VO (negative parallelism, rule-of-three lists, false ranges, significance inflation, vague attribution, banned vocabulary). Those have no automated detector yet: read the file and flag violations by judgement, reporting them under a `Writing-rules` heading in the report.
+
 ## 1. YouTuber-explainer hook structure
 
 **Detection:** scene-1's spoken text starts with one of these structural openers (case-insensitive, in the first ~80 chars):
