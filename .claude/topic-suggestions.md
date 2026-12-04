@@ -898,3 +898,32 @@ Searching "MAI Code 2 guide" and "MAI Code 2 tutorial getting started" returns a
 ### Suggested next step
 
 `/research-topic "mai-code-2-agentic-coding-guide"` to produce the full content brief with keyword strategy, FAQ candidates, and outline.
+
+---
+
+## 2026-12-04: Amazon Ergo Agentic Coding Guide - AWS's First Open-Weight Model for Long-Horizon Agent Work
+
+**Suggested slug:** `amazon-ergo-agentic-coding-guide`
+**Status:** pending research
+
+### Why this topic, why now
+
+Amazon released Ergo at AWS re:Invent on December 1, 2026 - its first internally developed open-weight model, a 1.1-trillion-parameter mixture-of-experts architecture (roughly 55 billion active parameters per token) with a 1-million-token context window, built specifically for software engineering and long-horizon agent workflows. Weights are on Hugging Face under a permissive commercial license. The model runs on Bedrock at $1/$3 per million tokens, or self-hosted via SGLang and vLLM. It works with Claude Code, Codex, OpenCode, and Kiro out of the box. Three days in, every article is a launch recap or benchmark table - no practitioner guide covers how to actually use Ergo as a coding agent, evaluate it against existing models on real tasks, or decide between Bedrock hosting and self-hosting on Trainium3. The blog has zero Amazon/AWS model content, and this fills a clear gap in the multi-provider agentic coding series.
+
+### Search demand evidence
+
+- [Amazon Unveils Ergo an Open Weights Model for Coding Agents](https://appdevelopermagazine.com/amazon-unveils-ergo-an-open-weights-model-for-coding-agents/) - App Developer Magazine, December 2, 2026. Covers the re:Invent launch, 1.1T parameter count, and coding agent positioning.
+- [Amazon releases Ergo, a free 1.1 trillion-parameter open-weight model](https://thenextweb.com/news/amazon-ergo-open-weight-model-trainium) - The Next Web, December 1, 2026. Reports the Hugging Face availability and free license.
+- [Amazon debuts open-weights AI model Ergo running at up to 2,200 tokens per second on Trainium chips](https://venturebeat.com/technology/amazon-debuts-open-weights-ai-model-ergo-running-at-up-to-2-200-tokens-per-second-on-its-trainium-chips) - VentureBeat, December 1, 2026. Details throughput on Trainium3 and self-reported benchmark results.
+- [Amazon releases open-weight AI model as potential China crackdown looms](https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html) - CNBC, December 1, 2026. Positions Ergo as Amazon's first open-weight foundation model.
+- [Amazon releases its first open-weight model, Ergo, to protect enterprise "exhaust"](https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/) - TechCrunch, December 1, 2026. Covers the data privacy angle: Bedrock doesn't store prompts or outputs.
+- [Amazon Ergo: Intelligence, Performance & Price Analysis](https://artificialanalysis.ai/models/amazon-ergo) - Artificial Analysis, December 2026. Independent performance and pricing analysis.
+- Qwen4-35B-A3B hit #1 on Hacker News the same day (December 4), showing strong developer appetite for new open-weight coding models this week.
+
+### Competition check
+
+Searching "Amazon Ergo coding agent guide" and "Amazon Ergo getting started tutorial" returns Amazon's official announcement page, AWS Bedrock docs with generic model setup steps, a Kiro changelog noting Ergo preview availability, and a dozen launch-recap articles from VentureBeat, TechCrunch, CNBC, The Next Web, and GeekWire. All cover the same ground: parameter counts, benchmark tables copied from Amazon's model card, and business commentary about Amazon entering the open-weight race. No article walks through the practitioner workflow: selecting Ergo vs Claude Opus 5.5 or DeepSeek V4 for different coding task types, configuring it in Claude Code or OpenCode as a backend model, self-hosting cost math (Trainium3 vs commodity GPU) vs Bedrock's $1/$3 per MTok, context window management for long-horizon agent sessions, or honest task-by-task evaluation showing where Ergo wins and where it still trails closed models. The blog's existing multi-provider guide series (DeepSeek V4 Flash, Gemini 3.5 Flash, Kimi K3, GLM 5.2, Qwen Code) and cost-tracking content (claude-code-cost-tracking) create a natural content cluster for readers evaluating open-weight alternatives.
+
+### Suggested next step
+
+`/research-topic "amazon-ergo-agentic-coding-guide"` to produce the full content brief with Context7-validated facts, keyword strategy, and outline.
