@@ -898,3 +898,30 @@ Searching "MAI Code 2 guide" and "MAI Code 2 tutorial getting started" returns a
 ### Suggested next step
 
 `/research-topic "mai-code-2-agentic-coding-guide"` to produce the full content brief with keyword strategy, FAQ candidates, and outline.
+
+---
+
+## 2026-12-07: Qwen4-35B-A3B Local Coding Agent Guide - Frontier-Class Agentic Coding on Consumer Hardware
+
+**Suggested slug:** `qwen4-35b-local-coding-agent-guide`
+**Status:** pending research
+
+### Why this topic, why now
+
+Alibaba's Qwen team released Qwen4-35B-A3B on December 4, 2026 under Apache 2.0 - a 35B-parameter mixture-of-experts model with only 3B active parameters and native 1M-token multimodal context. The model scores 61.8 on DeepSWE v1.1 (beating Qwen3.8-Flash-Next's 58.7) and runs on consumer hardware: a 64GB MacBook or a 24GB GPU at 4-bit quantization. The r/LocalLLaMA subreddit exploded around it - the Reddit AI trends tracker for December 5 shows Qwen4 posts dominating 8 of the top 15 trending positions, with the main Hugging Face release thread pulling roughly 4,400 upvotes. Developers are already testing uncensored variants and quantized builds via Unsloth. No practitioner-level setup guide exists yet for using Qwen4-35B-A3B as an agentic coding model locally, despite the model being three days old. The blog has covered every major open-weight coding model family (DeepSeek V4, GLM-5.2, Kimi K3, Gemma 4, Qwen Code CLI) but nothing on Qwen4 as a base model for local coding agents.
+
+### Search demand evidence
+
+- [Reddit AI Trends Report - December 5, 2026](https://github.com/liyedanpdx/reddit-ai-trends/blob/main/reports/latest_report_en.md) - r/LocalLLaMA dominates 8 of 15 top trending positions, primarily Qwen4 posts. Main release thread at ~4,400 upvotes.
+- [Alibaba Qwen releases open-weight Qwen4-35B-A3B under Apache-2.0](https://letsdatascience.com/news/alibaba-qwen-releases-open-weight-qwen4-35b-a3b-under-apache-dfa38350) - December 4, 2026. Covers the release with 35B total / 3B active params, 1M native context, BF16 and FP8 weights.
+- [Qwen4-35B-A3B: Alibaba's Open Qwen4 Model Beats Qwen3.8-Flash-Next on Agentic Coding](https://neurohive.io/en/news/qwen4-35b-a3b-open-model/) - Neurohive, December 2026. Reports 61.8 DeepSWE, beats Flash-Next on six of eight benchmarks including agentic coding.
+- [Alibaba's Qwen4-35B-A3B Runs Locally on 24 GB With 1M Token Context](https://alphasignal.ai/model/alibaba-s-qwen4-35b-a3b-runs-locally-on-24-gb-with-1m-token-context) - Alpha Signal, December 2026. Highlights the consumer hardware angle.
+- [The New Stack - Qwen4-35B-A3B coverage](https://thenewstack.io/?p=22845468) - December 2026. Notes community already discussing possible Qwen4-27B release; independent Artificial Analysis Intelligence Index score of 25.
+
+### Competition check
+
+Searching "Qwen4-35B-A3B setup guide" and "Qwen4 local coding agent" returns no practitioner guide. The closest results are DataCamp and KDnuggets tutorials for the older Qwen3.8-Flash-Next and Qwen3.8-27B models, plus a generic Atomic Chat "how to run Qwen 4 35B locally" post that covers basic Ollama commands without agentic coding setup. No existing content covers how to connect Qwen4-35B-A3B to coding agent harnesses (OpenCode, Cline, Claude Code via LiteLLM), which quantization to pick for different hardware tiers, real-world agentic coding performance vs vendor benchmarks, or cost-per-task math against API-based frontier models. The blog's existing guides for DeepSeek V4 Flash, GLM-5.2, and Kimi K3 create a natural series for readers comparing open-weight coding options.
+
+### Suggested next step
+
+`/research-topic "qwen4-35b-local-coding-agent-guide"` to produce the full content brief with keyword strategy, FAQ candidates, and outline.
