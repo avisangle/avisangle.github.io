@@ -898,3 +898,29 @@ Searching "MAI Code 2 guide" and "MAI Code 2 tutorial getting started" returns a
 ### Suggested next step
 
 `/research-topic "mai-code-2-agentic-coding-guide"` to produce the full content brief with keyword strategy, FAQ candidates, and outline.
+
+---
+
+## 2026-12-09: Local vs API Models for AI Coding Agents - When Running Locally Beats Your Subscription
+
+**Suggested slug:** `local-vs-api-models-ai-coding-agents`
+**Status:** pending research
+
+### Why this topic, why now
+
+Two independent posts hit the Hacker News front page within 48 hours (Dec 6-8, 2026) arguing that local open-weight models have crossed the "good enough" threshold for AI coding agents. Alec Potluri's essay reported dropping his Claude subscription after switching to Qwen3.8-27B and Inkling 2 Mini on a single 24GB GPU. A Klabbet developer compared Qwen4-35B-A3B running locally against GPT Terra 6.1 on the same feature task - the local model cost nothing and produced comparable code, though it took longer and needed more corrections. The blog has five individual local model setup guides (DeepSeek, Qwen Code, GLM-5.2, Gemma 4, Kimi K3) but no decision framework covering when local models actually beat API models for coding tasks, what hardware the crossover requires, or which task types still need frontier API models.
+
+### Search demand evidence
+
+- [Local models are good enough now](https://news.ycombinator.com/item?id=50783316) - ~640 points (news.ycombinator.com, posted 2026-12-06). Developer claims Qwen3.8-27B and Inkling 2 Mini on one 24GB card replace his Claude subscription for most work.
+- [Local LLM development is here?](https://news.ycombinator.com/front?day=2026-12-06) - ~337 points (klabbet.com via HN front page, posted 2026-12-07). Side-by-side test of Qwen4-35B-A3B local vs GPT Terra 6.1 on a frontend-and-backend feature; local model cost $0 but took 89 min vs 58 min and needed 10 corrections vs 4.
+- [Using Local Coding Agents](https://www.sebastianraschka.com/blog/2026/using-local-coding-agents.html) - Sebastian Raschka's Substack piece on local agent workflows, frequently cited in HN and Reddit discussions.
+- [Experiences with local models for coding](https://martinfowler.com/articles/exploring-gen-ai/local-models-for-coding-experiences.html) - Martin Fowler's team testing local models for coding tasks, noting quality depends heavily on task complexity and tool-calling ability.
+
+### Competition check
+
+Searching "local vs API AI coding agent" and "best local model for coding agent 2026" returns individual model guides (Hashnode's "best local LLM for coding" roundup, DEV Community setup posts), Martin Fowler's experience report, and vendor comparison pages. None provides a decision framework with hardware requirements per model tier, cost-per-task breakpoints comparing local inference to API pricing, task-type matrices showing where local models match frontier APIs and where they fall short, or guidance on which open-weight models (Qwen4-35B-A3B, Devstral 2, Muse Glimmer 30B) to pick for which workloads. The blog's five existing local model guides and cost-tracking content create a natural hub for a crossover analysis that links them together.
+
+### Suggested next step
+
+`/research-topic "local-vs-api-models-ai-coding-agents"` to produce the full content brief with hardware specs, cost breakpoints, task-type benchmarks, and outline.
