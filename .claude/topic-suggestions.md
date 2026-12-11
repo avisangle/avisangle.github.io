@@ -898,3 +898,31 @@ Searching "MAI Code 2 guide" and "MAI Code 2 tutorial getting started" returns a
 ### Suggested next step
 
 `/research-topic "mai-code-2-agentic-coding-guide"` to produce the full content brief with keyword strategy, FAQ candidates, and outline.
+
+---
+
+## 2026-12-11: Mistral Vibe Agent Coding Guide - Europe's Open-Source CLI Coding Agent for Large Codebases
+
+**Suggested slug:** `mistral-vibe-agent-coding-guide`
+**Status:** pending research
+
+### Why this topic, why now
+
+Mistral launched Vibe Agent on December 5, 2026 - a major update that positions Mistral Vibe as a full coding agent built for large, complex repositories. The HN launch post hit 323 points and 119 comments within 10 hours, with developers debating whether Vibe's open-source CLI (Apache 2.0), European data residency, and $14.99/mo Pro pricing make it a viable alternative to Claude Code and Codex for daily coding work. Vibe Agent runs on Devstral 2 and Mistral Large 4, supports MCP servers, and ships with a trust-folder security model and programmatic batch mode. The blog covers AI coding agents from Anthropic, OpenAI, Google, DeepSeek, Qwen, Kimi, and GLM but has zero Mistral content - the biggest remaining provider gap in the site's coverage.
+
+### Search demand evidence
+
+- [Mistral Vibe Agent announcement](https://mistral.ai/news/vibe-agent/) - Official launch post, December 5, 2026. Describes architecture-level reasoning across entire codebases, trust folders, and unified work+code agent.
+- [Mistral Vibe coding agent targets large codebases](https://emergent.sh/news/mistral-vibe-coding-agent-targets-large) - Emergent News, December 6, 2026. Reports 323 HN points and 119 comments within about 10 hours of launch.
+- [Hacker News discussion thread](https://news.ycombinator.com/item?id=50775673) - Active front-page thread (posted December 5, 2026). Developers discussing free tier limits, CLI workflow compared to Claude Code, and MCP server compatibility.
+- [Mistral Vibe Coding Agent Review: Big Repo Test](https://www.kunalganglani.com/blog/mistral-vibe-coding-agent-review) - Kunal Ganglani, December 2026. First hands-on review testing Vibe against a large repository. Reports strengths on architecture reasoning but notes infinite loop issues on certain file operations.
+- [Mistral Vibe CLI vs Claude Code vs Codex Day 3](https://findskill.ai/blog/mistral-vibe-vs-claude-code-vs-codex-day-3/) - FindSkill.ai, December 2026. Early three-way comparison, feature-table format without deep practitioner analysis.
+- [Mistral Vibe vs Claude Code comparison](https://terminaltrove.com/compare/ai-coding-agents/claude-code-vs-mistral-vibe/) - Terminal Trove, 2026. Feature matrix noting Claude Code leads on model quality and review workflows, while Vibe is cheaper per token and open source end to end.
+
+### Competition check
+
+Searching "Mistral Vibe CLI guide" and "Mistral Vibe vs Claude Code" returns Mistral's official docs (quickstart and CLI reference), one Kunal Ganglani hands-on review, a FindSkill.ai feature-table comparison, Terminal Trove's auto-generated comparison page, a DEV Community walkthrough of the December 2025 Devstral 2 launch, and a DataCamp Vibe 2.0 overview from January 2026. The existing reviews are either day-one first impressions with known issues (infinite loops on file operations) or feature-table comparisons without real task results. No guide is written from a Claude Code practitioner's perspective: how to install and configure the CLI alongside your existing Claude Code setup, which coding tasks Vibe handles better (the large-codebase architecture reasoning angle), where it falls short (tool-calling reliability, model quality on complex refactors), how MCP server compatibility actually works across both agents, the trust-folder security model vs Claude Code's permission system, or honest cost-per-task math comparing the $14.99/mo Pro plan against Claude Code's per-token billing. The blog's existing coding agent guides (qwen-code-getting-started, deepseek-super-agent-setup-guide, gemini-cli-to-antigravity-cli-guide) follow exactly this pattern and have proven the demand for practitioner-level alternative evaluations.
+
+### Suggested next step
+
+`/research-topic "mistral-vibe-agent-coding-guide"` to produce the full content brief with keyword strategy, FAQ candidates, and outline.
