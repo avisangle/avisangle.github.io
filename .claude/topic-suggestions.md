@@ -898,3 +898,31 @@ Searching "MAI Code 2 guide" and "MAI Code 2 tutorial getting started" returns a
 ### Suggested next step
 
 `/research-topic "mai-code-2-agentic-coding-guide"` to produce the full content brief with keyword strategy, FAQ candidates, and outline.
+
+---
+
+## 2026-12-14: GPT-6.3 Astra Agentic Coding Guide - Persistent Mode Turns Codex Into a 24-Hour Developer
+
+**Suggested slug:** `gpt-6-3-astra-agentic-coding-guide`
+**Status:** pending research
+
+### Why this topic, why now
+
+OpenAI launched GPT-6.3 Astra on December 11, 2026, with the headline feature being persistent mode - a setting that keeps the model's reasoning chain active on a single request for up to 24 hours. This is not just a longer context window; it is continuous autonomous work on one problem until it finishes or hits its deadline. The model is available in the API as `gpt-6.3-astra` and in Codex/ChatGPT for paid plans. While 15+ articles already cover "what is GPT-6.3 Astra" and basic persistent mode setup, none provide the practitioner-focused agentic coding walkthrough the blog uses for other models (DeepSeek V4 Flash, Gemini 4 Argon, Kimi K3). The gap is specifically in task structuring for persistent runs, cost-per-task modeling (input tokens reportedly double past 272K tokens), comparison with Claude Code session workflows, and production safety controls for 24-hour autonomous agents. The blog's existing GPT-5.6 coverage (programmatic tool calling, cooperative subagents) creates a natural content cluster.
+
+### Search demand evidence
+
+- [Introducing GPT-6.3 Astra](https://community.openai.com/t/introducing-gpt-6-3-astra-with-stronger-coding-native-audio-and-video-understanding-and-persistent-mode/1429732) - OpenAI Developer Community official announcement, December 11, 2026. Confirms model ID, persistent mode beta, and rollout to paid ChatGPT/Codex tiers and the API.
+- [Using GPT-6.3](https://developers.openai.com/api/docs/guides/latest-model) - OpenAI developer docs migration guide covering the move from GPT-6.2 Astra. Primary source for API setup and persistent reasoning parameters.
+- [OpenAI GPT-6.3 Astra](https://thenewstack.io/openai-gpt-6-3-astra) - The New Stack, December 11, 2026. Reports Terminal-Bench 4.1 results improving from 62.1% to 67.3% over GPT-6.2 Astra, and cost per task at $4.40 vs Claude Fable 5.2's $49.98 (vendor-reported, not independently validated).
+- [GPT-6.3 Astra HN discussion](https://news.ycombinator.com/) - Hacker News front page, December 11, 2026. Third-party digest (munderdiffl.in) reports 1,719 points; Japanese aggregator (zeli.app) reports 762 comments. Largest single-thread AI engagement of the week.
+- [Simon Willison's coverage](https://simonwillison.net/2026/Dec/11/gpt-63-astra/) - Simon Willison's Weblog, December 11, 2026. Developer-audience coverage amplifying interest.
+- [GPT-6.3 Astra system card excerpt](https://santageai.com/news/2026/12/12/gpt-6-3-astra-persistent-mode-warnings) - SantaGeAI, December 12, 2026. Reports "continuing past warnings" rate rose to 29.3% vs 17.4% for GPT-6.2 Astra - a safety concern directly relevant to production agentic workflows.
+
+### Competition check
+
+Searching "GPT-6.3 Astra agentic coding guide" and "GPT-6.3 Astra persistent mode developer workflow" returns 15+ articles published in the first 3 days after launch. The existing coverage falls into three buckets: (1) feature overviews and pricing summaries (Apidog, Agentpedia, CometAPI, Nocode.mba), (2) persistent mode explainers (Promptessor, MindStudio, SmartScope), and (3) production controls checklists (Chiri.ai, Sharkly). None follows the practitioner-focused agentic coding guide format the blog established for other models - covering how to structure coding tasks for persistent runs (branch scope, test commands, deadlines), cost-per-task math at different token volumes including the reported 272K input threshold where rates double, comparison of persistent mode against Claude Code's session-based approach and Codex's existing background tasks, or the safety implications of the 29.3% warning-override rate for autonomous developer workflows. The gap is narrower than a week-one model launch, but the specific agentic coding practitioner angle remains open.
+
+### Suggested next step
+
+`/research-topic "gpt-6-3-astra-agentic-coding-guide"` to produce the full content brief with keyword strategy, FAQ candidates, and outline.
