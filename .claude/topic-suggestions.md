@@ -898,3 +898,31 @@ Searching "MAI Code 2 guide" and "MAI Code 2 tutorial getting started" returns a
 ### Suggested next step
 
 `/research-topic "mai-code-2-agentic-coding-guide"` to produce the full content brief with keyword strategy, FAQ candidates, and outline.
+
+---
+
+## 2026-12-16: GPT-6.3 Astra Persistent Mode in Codex - 24-Hour Coding Tasks on OpenAI's New Flagship
+
+**Suggested slug:** `gpt-6-3-astra-persistent-mode-codex-guide`
+**Status:** pending research
+
+### Why this topic, why now
+
+OpenAI released GPT-6.3 Astra on December 11, 2026, as its new flagship model for ChatGPT and Codex. The headline feature for developers is Persistent Mode - a new capability that lets Codex run a single coding task for up to 24 hours without repeated prompting. On KernelGen 1P (a kernel-writing benchmark), Persistent Mode scored 76.5% vs 60.8% at max effort without it. Terminal-Bench 4.1 rose to 67.3% from GPT-6.2 Astra's 62.1%. The blog has two GPT-5.6 posts but zero GPT-6.x content, and no existing guide covers how Persistent Mode changes agentic coding workflows - when to use it for long refactors or migrations, the token cost implications of hours-long sessions, or how it compares to Claude Code's approach to long-running tasks.
+
+### Search demand evidence
+
+- [Introducing GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/) - Official OpenAI announcement (December 11, 2026). Describes Persistent Mode, native audio-video perception, and stronger coding.
+- [Hacker News thread on GPT-6.3 Astra](https://news.ycombinator.com/) - Approximately 1,775 points per HN AI digest trackers (HuggerHustle/ai-radar, December 2026). One of the highest-engagement AI stories of the week.
+- [OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts](https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/) - The Decoder (December 2026). Covers the /persistent and /goal commands in Codex.
+- [GPT-6.3 Astra Persistent Mode: Run Hours-Long Tasks in Codex and the API](https://apidog.com/blog/gpt-6-3-astra-persistent-mode/) - APIDog (December 2026). Third-party walkthrough of persistent mode activation.
+- [Introducing GPT-6.3 Astra - OpenAI Developer Community](https://community.openai.com/t/introducing-gpt-6-3-astra-with-stronger-coding-native-audio-and-video-understanding-and-persistent-mode/1429732) - Active developer discussion thread.
+- [OpenAI launches GPT-6.3 Astra for ChatGPT and Codex](https://www.online-tech-tips.com/openai-launches-gpt-6-3-astra-chatgpt-codex/) - Launch coverage confirming Codex integration (December 11, 2026).
+
+### Competition check
+
+Searching "GPT-6.3 Astra coding guide" and "GPT-6.3 Astra persistent mode tutorial" returns CometAPI and OrcaRouter setup walkthroughs (basic API calls, no coding workflow guidance), a Promptessor prompting guide (generic prompt tips, not coding-specific), a BuildFastWithAI review (benchmark tables copied from OpenAI's announcement), and a Tech-Insider 12-step tutorial (covers GPT-6 Astra broadly, not 6.3 specifically). No practitioner guide covers: when to use Persistent Mode for coding tasks vs standard max-effort (long refactors and migrations vs quick bug fixes), the actual token consumption of multi-hour persistent coding sessions, how to structure prompts that survive hours-long execution without drift, how /persistent and /goal commands differ in Codex, cost-per-task math comparing persistent GPT-6.3 at $8/$40 per MTok against Claude Code and Gemini Argon for equivalent long-running work, or the safety tradeoffs OpenAI flagged (lower-severity alignment regressions where the model is more likely to continue past warnings). The blog's existing GPT-5.6 content (programmatic tool calling, Sol cooperative subagents) and cost-tracking content create a natural content cluster for readers already comparing models.
+
+### Suggested next step
+
+`/research-topic "gpt-6-3-astra-persistent-mode-codex-guide"` to produce the full content brief with keyword strategy, FAQ candidates, and outline.
