@@ -882,3 +882,4 @@ Chose push over the ISR-pull variant (built first) because the scout repo is PRI
 Scout side (separate repo): build_dashboard.py emits canonical→bio + nav (absolute URLs) + SEO title/desc; new "Publish dashboard to bio site" step in hybrid-fetch.yml (guarded by BIO_REPO_TOKEN); Cloudflare automation deleted. Manual: create BIO_REPO_TOKEN (Contents:write on bio repo) in scout secrets; delete the CF Worker.
 - 2026-10-06 PR 84: merged topic suggestion (Apple macOS Full Disk Access) via squash
 - 2026-10-06 macos-full-disk-access-ai-coding-agents: research brief saved to .claude/content-briefs/ (uncommitted)
+- 2026-12-17 GSC site-fix tasks (ClickUp): robots.txt /_next unblocked, VideoObject uploadDate full ISO, /showcase noindex + out of sitemap (pushed to main)

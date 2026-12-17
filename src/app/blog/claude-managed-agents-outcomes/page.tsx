@@ -161,7 +161,7 @@ const videoObjectSchema = JSON.stringify({
   thumbnailUrl: [
     "https://i.ytimg.com/vi/MTBcpXQxwfE/maxresdefault.jpg",
   ],
-  uploadDate: "2026-05-13",
+  uploadDate: "2026-05-13T00:00:00+05:30",
   duration: "PT57S",
   contentUrl: "https://www.youtube.com/watch?v=MTBcpXQxwfE",
   embedUrl: "https://www.youtube.com/embed/MTBcpXQxwfE",

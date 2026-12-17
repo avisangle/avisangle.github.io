@@ -274,7 +274,7 @@ const videoObjectSchema = JSON.stringify({
   description:
     "Deploy a Claude managed agent with the ant CLI in 10 minutes — brew install, YAML config, $0.08-per-session-hour pricing, and the one-line ant beta:agents create command.",
   thumbnailUrl: ["https://i.ytimg.com/vi/7Dc0yt980h8/maxresdefault.jpg"],
-  uploadDate: "2026-05-02",
+  uploadDate: "2026-05-02T00:00:00+05:30",
   duration: "PT1M2S",
   contentUrl: "https://www.youtube.com/watch?v=7Dc0yt980h8",
   embedUrl: "https://www.youtube.com/embed/7Dc0yt980h8",

@@ -228,7 +228,7 @@ const videoObjectSchema = JSON.stringify({
   description:
     "How to regression-proof Claude Code: pin the CLI to v2.1.117, lock effortLevel and a model allowlist in settings.json, and add a Python stop hook with golden prompts.",
   thumbnailUrl: ["https://i.ytimg.com/vi/RmSUaclDbrM/maxresdefault.jpg"],
-  uploadDate: "2026-04-28",
+  uploadDate: "2026-04-28T00:00:00+05:30",
   duration: "PT1M1S",
   contentUrl: "https://www.youtube.com/watch?v=RmSUaclDbrM",
   embedUrl: "https://www.youtube.com/embed/RmSUaclDbrM",

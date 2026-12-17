@@ -300,7 +300,7 @@ const videoSchema = JSON.stringify({
   description:
     "When to route an agent task from Claude Code to Gemini 3.5 Flash: about a third the cost, 83.6% on MCP tool calling beating Opus 4.7, and the thinking_level trap.",
   thumbnailUrl: ["https://i.ytimg.com/vi/qVz1f8LXbYE/maxresdefault.jpg"],
-  uploadDate: "2026-05-27",
+  uploadDate: "2026-05-27T00:00:00+05:30",
   duration: "PT1M5S",
   contentUrl: "https://www.youtube.com/watch?v=qVz1f8LXbYE",
   embedUrl: "https://www.youtube.com/embed/qVz1f8LXbYE",

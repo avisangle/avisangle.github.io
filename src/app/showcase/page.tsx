@@ -15,6 +15,7 @@ import { TabsShowcase } from "@/components/showcases/tabs-showcase"
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://avinashsangle.com/showcase" },
+  robots: { index: false, follow: true },
   title: "UI Component Showcase | Avinash Sangle",
   description: "Complete showcase of all UI components used in the portfolio including the new carousel component",
 }
