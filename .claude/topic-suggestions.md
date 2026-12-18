@@ -898,3 +898,30 @@ Searching "MAI Code 2 guide" and "MAI Code 2 tutorial getting started" returns a
 ### Suggested next step
 
 `/research-topic "mai-code-2-agentic-coding-guide"` to produce the full content brief with keyword strategy, FAQ candidates, and outline.
+
+---
+
+## 2026-12-18: Mistral 5 Flash Agentic Coding Guide - Europe's First Open-Weight MoE Built for Coding Agents
+
+**Suggested slug:** `mistral-5-flash-agentic-coding-guide`
+**Status:** pending research
+
+### Why this topic, why now
+
+Mistral released Mistral 5 Flash and Mistral 5 Nano as open-weight previews on December 17, 2026 - its first models purpose-built for coding and agentic workflows. Flash is a 422B-parameter mixture-of-experts model with 24B active parameters and a 1M-token context window, targeting the same agentic coding niche that DeepSeek V4.1 Flash and GLM-5.3 Flash occupy. It ships under the Mistral 5 Ecosystem Open-Weight License (free below $1B revenue). The blog covers agentic coding guides for DeepSeek, Gemini, GPT, GLM, Qwen, and Kimi K3 but has zero Mistral content - this is the first Mistral model worth a standalone guide. The model is a preview (not final), so a guide published now would rank early for queries that will grow as the model stabilizes.
+
+### Search demand evidence
+
+- [Mistral 5. Nano and Flash](https://mistral.ai/news/mistral-5/) - Official Mistral AI announcement, December 17, 2026. Reports Flash scored 77% on Mistral's internal PR benchmark (200 merged pull requests) vs 60% for Mistral Large 4, and won 68% of Surge AI comparisons against Kimi K3.1 and 64% against DeepSeek-Flash-4.1-1214.
+- [mistralai/NemoChonk-Flash-422B-A24B-Preview](https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview) - HuggingFace model card. Lists Artificial Analysis Coding Agent Index v2.1 score of 43.1 (Mistral Vibe harness) vs 49.0 for DeepSeek V4.1 Flash in its own harness. Confirms 422.1B total parameters, 24.1B active, 1M context.
+- [Mistral 5 Flash and Nano Tested: Do the New Open Models Hold Up?](https://www.mindstudio.ai/blog/mistral-5-flash-nano-tested) - MindStudio independent test, December 2026. Six-task KingBench 4 run placed Flash 20th of 25 models and Nano 24th - a small sample but an early independent data point.
+- [Mistral 5 Nano and Flash: Open-Weight Coding Models for Game Developers](https://ai-game.dev/blog/mistral-5-nano-flash-open-weight-coding-models) - AI Game Dev, December 2026. Notes Mistral chose which benchmark results to publish and no fully independent tests were available on release day.
+- [Mistral AI 5 Nano and Flash: 95B cyber efficiency, coding gaps, and the $1B license](https://dev.to/axrisi/mistral-ai-5-nano-and-flash-95b-cyber-efficiency-coding-gaps-and-the-1b-license-4ggm) - DEV Community, December 2026. Developer analysis covering the license terms, hardware requirements (8xH100 / 4xH200 / 2xB200 for Flash), and coding gaps.
+
+### Competition check
+
+Searching "Mistral 5 Flash guide" and "Mistral 5 Flash coding setup" returns mostly the official announcement, the HuggingFace model card, a few benchmark comparison pages, and surface-level news coverage. No practitioner guide covers how to set up Mistral 5 Flash for agentic coding tasks, what the real-world coding performance looks like beyond Mistral's cherry-picked benchmarks, how the MoE architecture (24B active out of 422B) affects latency and hardware requirements for self-hosting, honest comparisons against DeepSeek V4.1 Flash and GLM-5.3 Flash on the same tasks, or what the $1B-revenue license threshold means for startup and enterprise adoption. The blog's existing open-weight model guides (DeepSeek V4 Flash, DeepSeek V4.1 Flash, GLM-5.2, Qwen Code, Kimi K3) create a direct content cluster for this topic.
+
+### Suggested next step
+
+`/research-topic "mistral-5-flash-agentic-coding-guide"` to produce the full content brief with keyword strategy, FAQ candidates, and outline.
