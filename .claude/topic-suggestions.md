@@ -898,3 +898,32 @@ Searching "MAI Code 2 guide" and "MAI Code 2 tutorial getting started" returns a
 ### Suggested next step
 
 `/research-topic "mai-code-2-agentic-coding-guide"` to produce the full content brief with keyword strategy, FAQ candidates, and outline.
+
+---
+
+## 2026-12-21: Nemotron 3.5 Decision + NeMo Switchyard Guide - Open-Weight Agent Routing Without a Cloud API
+
+**Suggested slug:** `nemotron-decision-nemo-switchyard-agent-routing-guide`
+**Status:** pending research
+
+### Why this topic, why now
+
+NVIDIA shipped Nemotron 3.5 Decision on December 15, 2026 - an open 8B dense model that returns option probabilities instead of text, purpose-built for the routing and classification decisions inside agent workflows. It pairs with NeMo Switchyard, NVIDIA's open-source routing library that plugs Decision (or any classifier) into an agent loop to route requests across models per-turn. Five weeks after Google launched the Gemini Decisions API (a cloud-only, closed endpoint for the same job), NVIDIA dropped the self-hostable, open-weight alternative. For developers building multi-model agent systems who want routing they can inspect, fine-tune, and run on their own hardware, this is the first credible open stack.
+
+### Search demand evidence
+
+- [NVIDIA Nemotron 3.5 Decision 8B model card](https://build.nvidia.com/nvidia/nemotron-3.5-decision-8b/modelcard) - Official NVIDIA model card (December 15, 2026). Documents the structured decision input format, dual accuracy/speed modes, 128K context window, and up to 512 questions per request.
+- [NVIDIA Releases Nemotron 3.5 Decision, an Open 8B Model for AI Agents](https://www.marktechpost.com/2026/12/16/nvidia-nemotron-3-5-decision-open-8b-model/) - MarkTechPost (December 16, 2026). Covers the architecture, benchmark claims, and ServiceNow integration.
+- [NVIDIA's Nemotron 3.5 Decision Turns Agent Choices Into Probabilities at 98ms](https://alphasignal.ai/news/nvidia-s-nemotron-3-5-decision-turns-agent-choices-into-probabilities-at-98ms) - AlphaSignal (December 2026). Reports 98ms median latency and a score of 66 on the Artificial Analysis Decision Index.
+- [Route AI Agent Workloads Across Models with NVIDIA NeMo Switchyard](https://developer.nvidia.com/blog/route-ai-agent-workloads-across-models-with-nvidia-nemo-switchyard) - NVIDIA Developer Blog. Describes Switchyard's stage router, escalation routing, and how it integrates with Decision models.
+- [Switchyard: NVIDIA's Open Source Routing Library](https://www.kdnuggets.com/?p=210080) - KDnuggets (December 2026). Third-party coverage of Switchyard's architecture and use cases.
+- [NVIDIA Nemotron 3.5 Decision review](https://www.buildfastwithai.com/blogs/nvidia-nemotron-3-5-decision-review) - Build Fast with AI (December 2026). Benchmarks, hardware requirements, deployment costs, and comparison with Gemini Decision 2.
+- [NeMo Switchyard Getting Started](https://docs.nvidia.com/nemo/switchyard/get-started/getting-started) - Official NVIDIA docs. Quickstart for CLI install and embedding the Rust core library.
+
+### Competition check
+
+Searching "Nemotron 3.5 Decision guide" and "NeMo Switchyard agent routing tutorial" returns NVIDIA's own model card, the developer blog post, and a handful of news articles (MarkTechPost, AlphaSignal, New Stack, eWeek). Build Fast with AI published a review with benchmarks and local VRAM numbers. MindStudio posted a local-run write-up. None of these cover the practitioner workflow end to end: how to wire Nemotron Decision into an existing agent loop for tool selection and model routing, how NeMo Switchyard's stage router uses tool-result signals to skip classifier calls on most turns, cost-per-decision math comparing self-hosted Nemotron Decision against the Gemini Decisions API and against "just use a cheap LLM for routing," fine-tuning Decision on your own routing dataset, or the practical limits (dense 8B model at ~17GB BF16, 128K context, text-only question instructions). The blog's existing model routing content (claude-code-fable-5-model-routing) and the previously suggested Gemini Decisions API guide create a natural content cluster - this post would cover the open-weight, self-hosted side of the same decision-model category.
+
+### Suggested next step
+
+`/research-topic "nemotron-decision-nemo-switchyard-agent-routing-guide"` to produce the full content brief with keyword strategy, FAQ candidates, and outline.
