@@ -898,3 +898,31 @@ Searching "MAI Code 2 guide" and "MAI Code 2 tutorial getting started" returns a
 ### Suggested next step
 
 `/research-topic "mai-code-2-agentic-coding-guide"` to produce the full content brief with keyword strategy, FAQ candidates, and outline.
+
+---
+
+## 2026-12-23: Amazon Ergo Agentic Coding Guide - AWS's First Open-Weight Model for AI Coding Agents
+
+**Suggested slug:** `amazon-ergo-agentic-coding-guide`
+**Status:** pending research
+
+### Why this topic, why now
+
+Amazon released Ergo on December 1, 2026, at AWS re:Invent - its first internally developed open-weight model, built specifically for software engineering and agentic workflows. It is a 1.1-trillion-parameter mixture-of-experts model (55B active per token) with a 1M-token context window and $1/$3 per MTok pricing on Bedrock. This fills a gap in the blog's model coverage: posts exist for DeepSeek, Gemini, Qwen, Kimi, GLM, GPT, and MAI Code, but nothing from Amazon. With weights on Hugging Face and a permissive commercial license, Ergo sits at the intersection of open-weight local deployment and managed cloud hosting - a pattern developers are actively evaluating.
+
+### Search demand evidence
+
+- [Amazon releases its first open-weight model, Ergo, to protect enterprise 'exhaust'](https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/) - TechCrunch, December 1, 2026. Lead coverage of the re:Invent announcement.
+- [Amazon Releases Ergo, a 1.1T-Parameter Open-Weight Agentic Model](https://www.infoq.com/news/2026/12/amazon-ergo/) - InfoQ, December 2026. Developer-focused coverage highlighting the agentic design and benchmark claims.
+- [Ergo Turbocharges U.S. Open Models](https://www.deeplearning.ai/the-batch/ergo-turbocharges-u-s-open-models/) - DeepLearning.AI "The Batch". Coverage framing Ergo as the new leader among US open-weight models.
+- [Amazon debuts open-weights AI model Ergo running at up to 2,200 tokens per second on its Trainium chips](https://venturebeat.com/ai/amazon-debuts-open-weights-ai-model-ergo-running-at-up-to-2-200-tokens-per-second-on-its-trainium-chips/) - VentureBeat, December 2026. Reports throughput claims tied to the Trainium3SR hardware announcement.
+- Hacker News threads (item IDs 50719484, 50722694) - active discussion on licensing, local viability, and architecture. Commenters noted the license restricts disabling refusals and that local inference hits only 6-7 tok/s on high-end GPUs.
+- [Amazon Ergo - AWS AI Service Cards](https://docs.aws.amazon.com/ai/responsible-ai/amazon-ergo/overview.html) - Official AWS documentation and model card.
+
+### Competition check
+
+Searching "Amazon Ergo agentic coding guide" and "Amazon Ergo setup tutorial" returns thin results: an AWS builder.aws post covering basic Bedrock setup, orcarouter.ai and layer3labs.io how-to pages that walk through API key creation, a secondtalent.com post on routing Ergo through Claude Code via LiteLLM, and a compute-market.com hardware requirements rundown. None provide a practitioner's guide covering which agentic coding tasks Ergo actually wins on vs Kimi K3.1 Pro (which still leads on public benchmarks like DeepSWE at 77.9 vs 74.2), honest cost-per-task math against Claude Opus and GPT-6.3 Astra, the inference profile gotcha (must use global.amazon.ergo-1.0, not the base model ID), or the license's refusal-disabling restriction. The blog's existing model comparison and cost-tracking content creates a natural cluster for this.
+
+### Suggested next step
+
+`/research-topic "amazon-ergo-agentic-coding-guide"` to produce the full content brief with keyword strategy, FAQ candidates, and outline.
