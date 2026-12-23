@@ -883,3 +883,4 @@ Scout side (separate repo): build_dashboard.py emits canonical→bio + nav (abso
 - 2026-10-06 PR 84: merged topic suggestion (Apple macOS Full Disk Access) via squash
 - 2026-10-06 macos-full-disk-access-ai-coding-agents: research brief saved to .claude/content-briefs/ (uncommitted)
 - 2026-12-17 GSC site-fix tasks (ClickUp): robots.txt /_next unblocked, VideoObject uploadDate full ISO, /showcase noindex + out of sitemap (pushed to main)
+- 2026-12-24 amazon-ergo-agentic-coding-guide: written from docs (no hands-on run) and published to /blog

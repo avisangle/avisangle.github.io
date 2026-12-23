@@ -491,3 +491,6 @@
 - metadata.title 41 chars (rendered 58); description 153; OG/H1 61.
 - No live API calls (no Gemini key; Google docs hosts blocked in the session). Facts from Google's launch post as reported in search results and secondary coverage; the post says so and labels OpenAI/Jev figures as reported. Corrected the "50x cheaper" claim from topic PR #103 to Google's ~5x with worked cost math.
 - Updated src/data/posts.ts, blog index (featured + grid + JSON-LD), sitemap.ts, public/llms.txt.
+
+## 2026-12-24
+- Published blog post: "Amazon Ergo in Claude Code: Bedrock Setup, Costs and Limits" at /blog/amazon-ergo-agentic-coding-guide

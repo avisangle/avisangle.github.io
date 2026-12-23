@@ -57,6 +57,13 @@ export default function BlogPage() {
             blogPost: [
               {
                 "@type": "BlogPosting",
+                headline: "Amazon Ergo in Claude Code: Bedrock Setup, Costs and Limits",
+                url: "https://avinashsangle.com/blog/amazon-ergo-agentic-coding-guide",
+                datePublished: "2026-12-24",
+                author: { "@type": "Person", name: "Avinash Sangle" },
+              },
+              {
+                "@type": "BlogPosting",
                 headline: "Gemini Decisions API: Cheap, Calibrated Routing for AI Agents",
                 url: "https://avinashsangle.com/blog/gemini-decisions-api-agent-routing-guide",
                 datePublished: "2026-11-17",
@@ -351,22 +358,22 @@ export default function BlogPage() {
           <h2 className="section-title mb-8">Featured Article</h2>
           <Card className="p-6">
             <div className="grid md:grid-cols-[1fr_2fr] gap-8 items-center">
-              <CategoryIcon icon="GitFork" size="xl" className="mx-auto" />
+              <CategoryIcon icon="Cloud" size="xl" className="mx-auto" />
               <div>
                 <p className="text-accent font-semibold mb-2">AI DEVELOPMENT</p>
-                <h3 className="text-2xl font-bold mb-4">Gemini Decisions API: Cheap, Calibrated Routing for AI Agents</h3>
+                <h3 className="text-2xl font-bold mb-4">Amazon Ergo in Claude Code: Bedrock Setup, Costs and Limits</h3>
                 <p className="text-muted-foreground mb-4 leading-relaxed">
-                  Google&apos;s new decision model answers yes/no, choice and rubric questions with
-                  a probability and no output tokens. How to put it in an agent&apos;s router slot,
-                  set confidence bands, and what a decision really costs.
+                  Amazon&apos;s open-weight coding model runs in Claude Code through OpenRouter or a
+                  LiteLLM proxy. How to pin that proxy, what a session costs against Claude when the
+                  cache misses, and where the benchmarks fall short.
                 </p>
                 <div className="flex gap-4 items-center flex-wrap text-muted-foreground text-sm mb-4">
-                  <span className="flex items-center gap-1"><CategoryIcon icon="Calendar" size="sm" /> Nov 17, 2026</span>
+                  <span className="flex items-center gap-1"><CategoryIcon icon="Calendar" size="sm" /> Dec 24, 2026</span>
                   <span>•</span>
                   <span className="flex items-center gap-1"><CategoryIcon icon="Clock" size="sm" /> 11 min read</span>
                 </div>
                 <Button asChild>
-                  <Link href="/blog/gemini-decisions-api-agent-routing-guide">Read Article →</Link>
+                  <Link href="/blog/amazon-ergo-agentic-coding-guide">Read Article →</Link>
                 </Button>
               </div>
             </div>
@@ -379,6 +386,26 @@ export default function BlogPage() {
         <div className="container-project">
           <h2 className="section-title mb-8">All Articles</h2>
           <div className="grid-2">
+            <Card className="card-hover">
+              <CardHeader>
+                <CategoryIcon icon="Cloud" size="lg" animation="pulse" />
+                <CardTitle>Amazon Ergo in Claude Code: Bedrock Setup, Costs and Limits</CardTitle>
+              </CardHeader>
+              <CardContent>
+                <p className="text-muted-foreground mb-4">
+                  Set up Amazon Ergo with a pinned LiteLLM proxy or OpenRouter, and work out whether
+                  it beats Sonnet 5.6 on cost once prompt caching is counted.
+                </p>
+                <div className="flex gap-4 items-center flex-wrap text-muted-foreground text-sm mb-4">
+                  <span className="flex items-center gap-1"><CategoryIcon icon="Calendar" size="sm" /> Dec 24, 2026</span>
+                  <span>•</span>
+                  <span>11 min read</span>
+                </div>
+                <Link href="/blog/amazon-ergo-agentic-coding-guide" className="project-link">
+                  Read Article →
+                </Link>
+              </CardContent>
+            </Card>
             <Card className="card-hover">
               <CardHeader>
                 <CategoryIcon icon="GitFork" size="lg" animation="pulse" />

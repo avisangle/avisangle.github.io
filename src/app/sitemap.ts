@@ -8,6 +8,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // Blog posts with metadata
   const blogPosts = [
     {
+      slug: 'amazon-ergo-agentic-coding-guide',
+      lastModified: '2026-12-24',
+    },
+    {
       slug: 'gemini-decisions-api-agent-routing-guide',
       lastModified: '2026-11-17',
     },

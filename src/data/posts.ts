@@ -98,6 +98,15 @@ export const topics: Topic[] = [
 
 export const posts: Post[] = [
   {
+    slug: 'amazon-ergo-agentic-coding-guide',
+    title: 'Amazon Ergo in Claude Code: Bedrock Setup, Costs and Limits',
+    description:
+      'Use Amazon Ergo in Claude Code via Bedrock or OpenRouter: a pinned LiteLLM setup, real cost math against Claude, benchmark caveats and license limits.',
+    datePublished: '2026-12-24',
+    topics: ['coding-agents', 'claude-code'],
+    readTime: '11 min read',
+  },
+  {
     slug: 'gemini-decisions-api-agent-routing-guide',
     title: 'Gemini Decisions API: Cheap, Calibrated Routing for AI Agents',
     description:
