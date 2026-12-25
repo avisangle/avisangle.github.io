@@ -926,3 +926,30 @@ Searching "Amazon Ergo agentic coding guide" and "Amazon Ergo setup tutorial" re
 ### Suggested next step
 
 `/research-topic "amazon-ergo-agentic-coding-guide"` to produce the full content brief with keyword strategy, FAQ candidates, and outline.
+
+---
+
+## 2026-12-25: Gemini Helium Agentic Coding Guide - Google's Sub-Agent Model for Parallel AI Workflows
+
+**Suggested slug:** `gemini-helium-agentic-coding-guide`
+**Status:** pending research
+
+### Why this topic, why now
+
+Google DeepMind launched Gemini Helium on December 18, 2026, positioning it as the default model behind the Gemini agent and a purpose-built sub-agent for parallel AI workflows. It matches Hydrogen's intelligence score while using 40% fewer output tokens, which Google claims cuts coding costs by up to 30%. The model exposes five thinking levels (minimal through xhigh) and is explicitly designed for fleet-of-subagents patterns where a larger model like Gemini Neon plans and multiple Helium instances execute in parallel.
+
+### Search demand evidence
+
+- [Gemini Helium matches Hydrogen's top intelligence score while using 40% fewer output tokens](https://zeli.app/story/50953587.md) - 636 points, 523 comments (Hacker News, posted 2026-12-18)
+- [Google Adds Gemini Helium to Its Model Lineup](https://zeli.app/story/50953462.md) - 87 points, 20 comments (Hacker News, posted 2026-12-18)
+- [Google launches Gemini Helium](https://9to5google.com/2026/12/18/gemini-helium/) - 9to5Google launch coverage
+- [25 Gemini Helium subagents playtested a game for Gemini Neon to fix](https://cryptobriefing.com/gemini-helium-subagents-antigravity-game-qa/) - Multi-agent case study from Google
+- Multiple third-party pricing/benchmark articles already published within the first week (apidog.com, emergent.sh, codingpass.ai, neurohive.io) - signals high developer interest
+
+### Competition check
+
+Searching "Gemini Helium agentic coding guide" and "Gemini Helium setup tutorial" returns pricing listicles (apidog.com, emergent.sh), benchmark comparison tables (hwbusters.com), and brief news write-ups (thenewstack.io, devops.com). None provide a practitioner's guide covering how to set up Helium via the Gemini API and Antigravity CLI, when to use each of the five thinking levels for different coding tasks, the parallel subagent pattern (Neon plans, Helium fleet executes), honest cost-per-task math against Claude Sonnet 5.5 and GPT-6.3 Astra, or the Terminal-Bench gap where Sonnet 5.5 still leads. The blog's existing Gemini 4 Argon guide, Gemini Decisions API guide, and cost-tracking content create a strong content cluster for this.
+
+### Suggested next step
+
+`/research-topic "gemini-helium-agentic-coding-guide"` to produce the full content brief with keyword strategy, FAQ candidates, and outline.
