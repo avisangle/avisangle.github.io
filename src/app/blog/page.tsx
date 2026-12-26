@@ -480,8 +480,8 @@ export default function BlogPage() {
               </CardHeader>
               <CardContent>
                 <p className="text-muted-foreground mb-4">
-                  $2/$10 until November 30, then Opus 5.5 pricing. Benchmarks, a thinking_level
-                  cost test, and the DISABLE_PROMPT_CACHING fix for Claude Code via LiteLLM.
+                  Now retired: requests route to Gemini 4 Carbon. October benchmarks, a thinking_level
+                  cost test, and the Claude Code setup updated for Carbon.
                 </p>
                 <div className="flex gap-4 items-center flex-wrap text-muted-foreground text-sm mb-4">
                   <span className="flex items-center gap-1"><CategoryIcon icon="Calendar" size="sm" /> Oct 20, 2026</span>

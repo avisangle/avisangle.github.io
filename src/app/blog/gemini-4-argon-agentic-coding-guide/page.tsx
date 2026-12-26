@@ -14,8 +14,12 @@ const POST_URL = `https://avinashsangle.com/blog/${SLUG}`
 const OG_IMAGE = `https://avinashsangle.com/og-${SLUG}.png`
 const HEADLINE = "Gemini 4 Argon for Agentic Coding: When It Beats Opus 5.5"
 const DESCRIPTION =
-  "Gemini 4 Argon for agentic coding: $2/$10 until Nov 30, then Opus 5.5 pricing. Where it beats Opus, where it loses, and how to run it from Claude Code."
+  "Gemini 4 Argon is retired: API calls now route to Carbon at $4/$20. My October tests against Opus 5.5, what to use instead, and the Claude Code setup."
 const PUBLISHED = "2026-10-20"
+const UPDATED = "2026-12-26"
+const DEPRECATIONS = "https://aistudio.google.com/docs/deprecations"
+const CARBON_MIGRATION =
+  "https://aistudio.google.com/docs/whats-new-gemini-4-carbon#migrate-from-gemini-4-argon"
 
 export const metadata: Metadata = {
   // 39 chars: the layout template adds 17, so the rendered title is 56
@@ -31,7 +35,8 @@ export const metadata: Metadata = {
     "gemini 4 argon litellm",
     "gemini 4 argon agentic coding",
     "gemini-4-argon explicit caching",
-    "gemini 4 argon price increase december",
+    "gemini 4 argon deprecated",
+    "gemini 4 argon vs carbon",
     "claude code non-anthropic model",
   ],
   authors: [{ name: "Avinash Sangle", url: "https://avinashsangle.com" }],
@@ -44,7 +49,7 @@ export const metadata: Metadata = {
     siteName: "Avinash Sangle",
     type: "article",
     publishedTime: "2026-10-20T00:00:00.000Z",
-    modifiedTime: "2026-10-20T00:00:00.000Z",
+    modifiedTime: `${UPDATED}T00:00:00.000Z`,
     authors: ["Avinash Sangle"],
     images: [{ url: OG_IMAGE, width: 1200, height: 630, alt: HEADLINE }],
   },
@@ -71,20 +76,20 @@ export const metadata: Metadata = {
 
 const faqs = [
   {
-    q: "Is Gemini 4 Argon better than Claude Opus 5.5 for coding?",
-    a: "It depends on the task. Google's model card puts Argon ahead on DeepSWE v1.1 (77.9% vs 74.2%) and long-context reads, and behind on Terminal-Bench 4.0 (57.4% vs 66.4%) and FrontierSWE v2. One independent real-repo test had Argon passing more runs than Opus while costing more per fix.",
+    q: "Was Gemini 4 Argon better than Claude Opus 5.5 for coding?",
+    a: "It depended on the task, and Argon is now retired. Google's model card put Argon ahead on DeepSWE v1.1 (77.9% vs 74.2%) and long-context reads, and behind on Terminal-Bench 4.0 (57.4% vs 66.4%) and FrontierSWE v2. One independent real-repo test had Argon passing more runs than Opus while costing more per fix.",
   },
   {
-    q: "How much does Gemini 4 Argon cost, and what changes on December 1, 2026?",
-    a: "Through November 30, 2026 the Gemini API charges $2 per million input tokens and $10 per million output tokens, thinking included. From December 1 it is $4 and $20, which is the same per-token price as Claude Opus 5.5. Cached input is $0.10, rising to $0.20. There is no free tier.",
+    q: "Is Gemini 4 Argon still available?",
+    a: "No. Google has deprecated it and removed it from AI Studio. Since December 15, 2026, API requests to gemini-4-argon from existing projects go to gemini-4-carbon at Carbon's rates, $4 per million input tokens and $20 per million output. New projects can't call it. Google suggests gemini-4-carbon, or gemini-4-neon for faster responses.",
   },
   {
-    q: "What thinking levels does Gemini 4 Argon support?",
-    a: "Low, medium and high, with medium as the default. Argon has no minimal level: I sent thinkingLevel minimal and got a 400 saying the level is not supported for this model. The older thinkingBudget field still returned a normal 200 response in my test, but Google recommends thinking_level instead.",
+    q: "What thinking levels did Gemini 4 Argon support?",
+    a: "Low, medium and high, with medium as the default. Its replacement, Gemini 4 Carbon, has the same three levels and the same default. Neither offers minimal: when I sent it to Argon in October, the API returned a 400. Google says Carbon spends more thinking tokens per turn than Argon on complex tasks.",
   },
   {
-    q: "Can I use Gemini 4 Argon inside Claude Code?",
-    a: "Yes, through a gateway that speaks the Anthropic Messages API, such as LiteLLM or OpenRouter. I ran Claude Code 2.1.303 through a local LiteLLM proxy and it fixed a bug in six turns. You must set DISABLE_PROMPT_CACHING=1, or Argon rejects the request because it does not support explicit caching.",
+    q: "Can I use Gemini 4 Carbon inside Claude Code?",
+    a: "It should work through the gateway setup in this post, because the only required change is the model ID. I tested that setup with Argon in October and haven't rerun it with Carbon. Keep DISABLE_PROMPT_CACHING=1, since Google's documentation says Carbon doesn't support explicit caching either.",
   },
   {
     q: "Does Gemini 4 Argon have an Anthropic-compatible endpoint?",
@@ -92,15 +97,15 @@ const faqs = [
   },
   {
     q: "Why does Claude Code fail with 'Explicit caching is not supported for models/gemini-4-argon'?",
-    a: "Claude Code marks its system prompt and history with Anthropic cache_control breakpoints. LiteLLM translates those into Gemini explicit caching, which Argon rejects. Set DISABLE_PROMPT_CACHING=1 before launching claude. Argon's implicit caching still works: in my run 83,880 input tokens were served from cache without any explicit markers.",
+    a: "Claude Code marks its system prompt and history with Anthropic cache_control breakpoints. LiteLLM translates those into Gemini explicit caching, which Argon rejected and Carbon doesn't support either. Set DISABLE_PROMPT_CACHING=1 before launching claude. Implicit caching still works: in my October run 83,880 input tokens came from cache without explicit markers.",
   },
   {
-    q: "Who can use Gemini 4 Argon in Google Antigravity?",
-    a: "Sources disagree. Google's October 13 launch post lists Antigravity access for AI Ultra subscribers. The Antigravity blog says Pro and Ultra subscribers plus eligible Gemini Enterprise plans. One developer reported a Workspace account being refused. The Gemini API itself is open to any paid-tier key.",
+    q: "Can I still use Gemini 4 Argon in Google Antigravity?",
+    a: "Only on enterprise plans. When I checked on December 26, 2026, Google's Antigravity model table listed Argon for Enterprise and marked it unavailable on Free, Plus, Pro and Ultra. Gemini Carbon and Gemini Neon are listed for paid Pro and Ultra plans, so those are the ones to pick there.",
   },
   {
-    q: "When should I keep using Claude Opus 5.5 instead of Gemini 4 Argon?",
-    a: "Keep Opus for terminal-heavy agent loops, screenshot-to-UI work, and anything latency-sensitive. Opus leads Terminal-Bench 4.0 by nine points, scored higher on screenshot-to-HTML in paddo.dev's test, and finished runs roughly twice as fast. After December 1 Argon also loses its per-token price advantage.",
+    q: "How did Claude Opus 5.5 compare with Gemini 4 Argon?",
+    a: "Opus 5.5 was stronger at terminal-heavy agent loops and screenshot-to-UI work, and faster. It led Terminal-Bench 4.0 by nine points and finished runs roughly twice as fast in paddo.dev's test. Argon passed more of that test's runs. These results don't transfer to Gemini 4 Carbon, which is a different model.",
   },
 ]
 
@@ -130,7 +135,7 @@ const techArticleSchema = JSON.stringify({
   },
   publisher: { "@type": "Person", name: "Avinash Sangle", url: "https://avinashsangle.com" },
   datePublished: PUBLISHED,
-  dateModified: PUBLISHED,
+  dateModified: UPDATED,
   mainEntityOfPage: { "@type": "WebPage", "@id": POST_URL },
   keywords:
     "Gemini 4 Argon, agentic coding, Claude Opus 5.5, Claude Code, LiteLLM, thinking_level, Gemini API pricing",
@@ -161,9 +166,9 @@ const faqSchema = JSON.stringify({
 const howToSchema = JSON.stringify({
   "@context": "https://schema.org",
   "@type": "HowTo",
-  name: "How to run Gemini 4 Argon inside Claude Code with LiteLLM",
+  name: "How to run Gemini 4 Carbon inside Claude Code with LiteLLM",
   description:
-    "Put a LiteLLM proxy in front of the Gemini API, point Claude Code at it, and turn off Anthropic-style prompt caching so Argon accepts the requests.",
+    "Put a LiteLLM proxy in front of the Gemini API, point Claude Code at it, and turn off Anthropic-style prompt caching, which Gemini 4 Carbon doesn't support.",
   totalTime: "PT15M",
   step: [
     {
@@ -176,8 +181,8 @@ const howToSchema = JSON.stringify({
     {
       "@type": "HowToStep",
       position: 2,
-      name: "Add Argon to the LiteLLM config",
-      text: "Create litellm.yaml with a model_list entry named gemini-4-argon that uses model gemini/gemini-4-argon and your GEMINI_API_KEY.",
+      name: "Add Carbon to the LiteLLM config",
+      text: "Create litellm.yaml with a model_list entry named gemini-4-carbon that uses model gemini/gemini-4-carbon and your GEMINI_API_KEY.",
       url: `${POST_URL}#claude-code-setup`,
     },
     {
@@ -191,14 +196,14 @@ const howToSchema = JSON.stringify({
       "@type": "HowToStep",
       position: 4,
       name: "Point Claude Code at the proxy",
-      text: "Export ANTHROPIC_BASE_URL=http://localhost:4000, ANTHROPIC_AUTH_TOKEN set to the master key, an empty ANTHROPIC_API_KEY, and set every model slot to gemini-4-argon.",
+      text: "Export ANTHROPIC_BASE_URL=http://localhost:4000, ANTHROPIC_AUTH_TOKEN set to the master key, an empty ANTHROPIC_API_KEY, and set every model slot to gemini-4-carbon.",
       url: `${POST_URL}#claude-code-setup`,
     },
     {
       "@type": "HowToStep",
       position: 5,
       name: "Disable explicit prompt caching",
-      text: "Export DISABLE_PROMPT_CACHING=1 so Claude Code stops sending cache_control markers that Argon rejects, then launch claude.",
+      text: "Export DISABLE_PROMPT_CACHING=1 so Claude Code stops sending cache_control markers that become unsupported explicit caching, then launch claude.",
       url: `${POST_URL}#claude-code-setup`,
     },
   ],
@@ -249,11 +254,11 @@ function Ext({ href, children }: { href: string; children: React.ReactNode }) {
 const toc = [
   ["what-is-argon", "What is Gemini 4 Argon?"],
   ["benchmarks", "Gemini 4 Argon coding benchmarks vs Claude Opus 5.5"],
-  ["pricing", "Gemini 4 Argon pricing and the November 30 price cliff"],
+  ["pricing", "Gemini 4 Argon pricing, before and after retirement"],
   ["thinking-level", "How to set thinking_level for coding"],
-  ["claude-code-setup", "How to run Gemini 4 Argon inside Claude Code"],
+  ["claude-code-setup", "How to run Gemini 4 Carbon inside Claude Code"],
   ["antigravity", "Argon in Antigravity vs Claude Code"],
-  ["routing", "When to route coding work to Argon vs Opus 5.5"],
+  ["routing", "Where Argon beat Opus 5.5, and what to use now"],
   ["faq", "FAQ"],
 ]
 
@@ -283,7 +288,7 @@ from google.genai import types
 client = genai.Client()  # reads GEMINI_API_KEY
 
 response = client.models.generate_content(
-    model="gemini-4-argon",
+    model="gemini-4-carbon",
     contents="Refactor this function to remove the N+1 query: ...",
     config=types.GenerateContentConfig(
         max_output_tokens=65536,
@@ -295,9 +300,9 @@ print(response.text)
 print(response.usage_metadata)  # check thoughts_token_count before raising the level`
 
 const litellmYaml = `model_list:
-  - model_name: gemini-4-argon
+  - model_name: gemini-4-carbon
     litellm_params:
-      model: gemini/gemini-4-argon
+      model: gemini/gemini-4-carbon
       api_key: os.environ/GEMINI_API_KEY`
 
 const litellmStart = `python3 -m venv .venv && source .venv/bin/activate
@@ -311,14 +316,14 @@ const claudeEnv = `export ANTHROPIC_BASE_URL="http://localhost:4000"
 export ANTHROPIC_AUTH_TOKEN="$LITELLM_MASTER_KEY"
 export ANTHROPIC_API_KEY=""
 
-# Every slot, including background calls, goes to Argon
-export ANTHROPIC_MODEL="gemini-4-argon"
-export ANTHROPIC_DEFAULT_OPUS_MODEL="gemini-4-argon"
-export ANTHROPIC_DEFAULT_SONNET_MODEL="gemini-4-argon"
-export ANTHROPIC_DEFAULT_HAIKU_MODEL="gemini-4-argon"
-export CLAUDE_CODE_SUBAGENT_MODEL="gemini-4-argon"
+# Every slot, including background calls, goes to Carbon
+export ANTHROPIC_MODEL="gemini-4-carbon"
+export ANTHROPIC_DEFAULT_OPUS_MODEL="gemini-4-carbon"
+export ANTHROPIC_DEFAULT_SONNET_MODEL="gemini-4-carbon"
+export ANTHROPIC_DEFAULT_HAIKU_MODEL="gemini-4-carbon"
+export CLAUDE_CODE_SUBAGENT_MODEL="gemini-4-carbon"
 
-# Without this, Argon rejects every request (see below)
+# Without this, requests fail on explicit caching (see below)
 export DISABLE_PROMPT_CACHING=1
 
 claude`
@@ -353,9 +358,8 @@ export default function Gemini4ArgonAgenticCodingGuidePage() {
           <Badge className="mb-4">AI Development</Badge>
           <h1 className="text-4xl font-bold mb-4 leading-tight">{HEADLINE}</h1>
           <p className="text-xl text-muted-foreground mb-6 leading-relaxed">
-            Google&apos;s new frontier model is half the price of Claude Opus 5.5 for six more
-            weeks. I ran it through the Gemini API and through Claude Code to see what that price
-            buys, where it breaks, and what changes on December 1.
+            Google retired this model two months after launch. My October tests through the Gemini API
+            and Claude Code are kept below as a record, with the setup updated for its replacement.
           </p>
           <div className="flex gap-4 items-center flex-wrap text-muted-foreground text-sm">
             <span className="flex items-center gap-1">
@@ -366,7 +370,7 @@ export default function Gemini4ArgonAgenticCodingGuidePage() {
               <CategoryIcon icon="Clock" size="sm" /> 11 min read
             </span>
             <span>-</span>
-            <span>Last updated: {PUBLISHED}</span>
+            <span>Last updated: {UPDATED}</span>
           </div>
           <div className="flex gap-2 mt-4 flex-wrap">
             {["Gemini 4 Argon", "Agentic Coding", "Claude Code", "Claude Opus 5.5", "LiteLLM", "AI Cost"].map(
@@ -382,11 +386,31 @@ export default function Gemini4ArgonAgenticCodingGuidePage() {
         {/* Direct answer + TL;DR */}
         <section className="mb-12">
           <p className="text-lg leading-relaxed mb-6">
-            Gemini 4 Argon is Google&apos;s frontier model, generally available since October 13,
-            2026. For agentic coding it leads on long-horizon tasks (77.9% DeepSWE v1.1) but trails
-            Claude Opus 5.5 on terminal work (57.4% vs 66.4% Terminal-Bench 4.0). It costs $2/$10
-            per million tokens until November 30, then $4/$20, which matches Opus 5.5.
+            Gemini 4 Argon was Google&apos;s frontier model for agentic coding from October 13, 2026. It&apos;s now
+            retired: since December 15, API calls to <code>gemini-4-argon</code> run on Gemini 4 Carbon at $4/$20 per
+            million tokens. Argon led Claude Opus 5.5 on long tasks (77.9% vs 74.2% DeepSWE v1.1) and trailed it on
+            terminal work.
           </p>
+
+          <Card className="card-accent-left mb-6">
+            <CardHeader>
+              <CardTitle className="flex items-center gap-2">
+                <CategoryIcon icon="TriangleAlert" size="sm" />
+                Update, December 26, 2026: Argon is retired
+              </CardTitle>
+            </CardHeader>
+            <CardContent>
+              <p className="text-lg leading-relaxed">
+                Change <code>gemini-4-argon</code> to <code>gemini-4-carbon</code>, or to{" "}
+                <code>gemini-4-neon</code> for faster responses. Existing projects are already routed to
+                Carbon, and new projects can&apos;t call Argon (
+                <Ext href={DEPRECATIONS}>Google&apos;s deprecations page</Ext>). Google says Carbon spends
+                more thinking tokens per turn on complex tasks, so your bill can rise at the same
+                rates (<Ext href={CARBON_MIGRATION}>migration notes</Ext>). Every score and
+                measurement below is for Argon. Don&apos;t assume Carbon matches them.
+              </p>
+            </CardContent>
+          </Card>
 
           <Card className="card-accent-left">
             <CardHeader>
@@ -398,22 +422,23 @@ export default function Gemini4ArgonAgenticCodingGuidePage() {
             <CardContent>
               <ul className="skill-list text-lg leading-relaxed">
                 <li>
-                  Argon is half Opus 5.5&apos;s per-token price until November 30. From December 1
-                  it costs exactly the same.
+                  Argon cost $2/$10 until November 30 and $4/$20 from December 1. Carbon, which now
+                  answers those requests, is also $4/$20.
                 </li>
                 <li>
-                  It writes a lot more output. In the one public real-repo test, Argon produced
+                  It wrote a lot more output than Opus. In the one public real-repo test, Argon produced
                   2.8x Opus&apos;s output tokens and cost 1.26x more even at the intro price, while
                   passing more runs (16 of 20 vs 13).
                 </li>
                 <li>
-                  <code>thinking_level</code> is the cost lever: low, medium or high, default medium,
+                  <code>thinking_level</code> was the cost lever: low, medium or high, default medium,
                   and no <code>minimal</code>. On my test task, high cost roughly 7-8x more than low
                   for the same passing result.
                 </li>
                 <li>
-                  It runs inside Claude Code through LiteLLM, but only with{" "}
-                  <code>DISABLE_PROMPT_CACHING=1</code>. Without it every request fails with a 400.
+                  It ran inside Claude Code through LiteLLM, but only with{" "}
+                  <code>DISABLE_PROMPT_CACHING=1</code>. Google&apos;s docs say Carbon
+                  doesn&apos;t support explicit caching either.
                 </li>
               </ul>
             </CardContent>
@@ -451,14 +476,14 @@ export default function Gemini4ArgonAgenticCodingGuidePage() {
           </h2>
 
           <p className="text-lg leading-relaxed mb-6">
-            Gemini 4 Argon is Google DeepMind&apos;s top model, with the API ID{" "}
-            <code>gemini-4-argon</code>. Google moved it from limited preview to general
-            availability on October 13, 2026, across the Gemini API, AI Studio, the Antigravity
-            desktop app and CLI, the Gemini app, and Gemini Enterprise (
+            Gemini 4 Argon was Google DeepMind&apos;s top model at launch, with the API ID{" "}
+            <code>gemini-4-argon</code>. Google moved it from limited preview to general availability on
+            October 13, 2026, across the Gemini API, AI Studio, the Antigravity desktop app and CLI, the Gemini
+            app, and Gemini Enterprise (
             <Ext href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon/">
-              Google&apos;s launch post
+            Google&apos;s launch post
             </Ext>
-            ).
+            ). The details in this section describe Argon as it launched.
           </p>
 
           <p className="text-lg leading-relaxed mb-6">
@@ -514,10 +539,10 @@ export default function Gemini4ArgonAgenticCodingGuidePage() {
           <p className="text-lg leading-relaxed mb-6">
             The nine-point Terminal-Bench gap is the one I&apos;d weigh most. That benchmark is
             closest to what Claude Code does all day: run a command, read the output, decide the
-            next command. Argon is effectively tied with Fable 5.1 there. The GraphWalks gap
-            points the other way. At 256k to 1M tokens, Argon keeps its footing (84.2%) while Opus
-            drops to 66.8%, so for &quot;read this whole service and tell me where X happens&quot;
-            Argon has a real edge.
+            next command. Argon was effectively tied with Fable 5.1 there. The GraphWalks gap
+            points the other way. At 256k to 1M tokens, Argon kept its footing (84.2%) while Opus
+            dropped to 66.8%, so for &quot;read this whole service and tell me where X happens&quot;
+            Argon had a real edge.
           </p>
 
           <p className="text-lg leading-relaxed mb-6">
@@ -563,18 +588,19 @@ export default function Gemini4ArgonAgenticCodingGuidePage() {
         <section id="pricing" className="mb-16">
           <h2 className="text-3xl font-bold mb-6 flex items-center gap-3">
             <CategoryIcon icon="CalendarClock" size="md" />
-            Gemini 4 Argon pricing and the November 30 price cliff
+            Gemini 4 Argon pricing, before and after retirement
           </h2>
 
           <p className="text-lg leading-relaxed mb-6">
-            Argon costs $2 per million input tokens and $10 per million output tokens through
-            November 30, 2026, then doubles. Output includes thinking tokens. There is no free tier
-            and no explicit caching, only implicit caching on prompts of 4,096 tokens or more (
+            Argon launched at $2 per million input tokens and $10 per million output tokens, then doubled on
+            December 1, 2026. Two weeks later Google began routing its requests to Gemini 4 Carbon, which charges
+            the same $4 and $20. Output includes thinking tokens. Carbon has no free tier and no explicit caching,
+            only implicit caching on prompts of 4,096 tokens or more (
             <Ext href="https://ai.google.dev/gemini-api/docs/pricing">Gemini API pricing</Ext>).
           </p>
 
           <DataTable
-            head={["Per 1M tokens", "Through Nov 30", "From Dec 1"]}
+            head={["Per 1M tokens", "Argon through Nov 30", "Argon from Dec 1, and Carbon now"]}
             rows={[
               ["Input", "$2.00", "$4.00"],
               ["Output (incl. thinking)", "$10.00", "$20.00"],
@@ -584,32 +610,26 @@ export default function Gemini4ArgonAgenticCodingGuidePage() {
           />
 
           <p className="text-lg leading-relaxed mb-6">
-            Now put the Anthropic list next to it (
-            <Ext href="https://claude.com/pricing">Claude pricing</Ext>). Opus 5.5 is $4/$20.
-            Sonnet 5.5 is $2/$10. Fable 5.1 is $10/$50, and third-party trackers list GPT-6 Astra
-            at the same $10/$50 (I couldn&apos;t load OpenAI&apos;s own page to confirm). Most
-            launch coverage repeats &quot;half the price of Opus.&quot; That&apos;s true for six
-            weeks. On December 1 Argon lands at exactly Opus 5.5&apos;s per-token price, and
-            during the intro window it costs the same as Sonnet 5.5.
+            In October I compared that with the Anthropic list (
+            <Ext href="https://claude.com/pricing">Claude pricing</Ext>). Opus 5.5 was $4/$20, Sonnet 5.5
+            $2/$10 and Fable 5.1 $10/$50. Launch coverage repeated &quot;half the price of Opus,&quot; which held for
+            about six weeks. From December 1, Argon matched Opus 5.5&apos;s per-token price exactly.
           </p>
 
           <p className="text-lg leading-relaxed mb-6">
-            The per-token price was never the whole story anyway, because Argon writes more. In
+            The per-token price was never the whole story, because Argon wrote more. In
             the paddo.dev runs above, Argon cost 1.26x Opus at the intro price, and the author
-            estimates about $115 for the same 20 runs after the increase, roughly 2.5x Opus. The
+            estimated about $115 for the same 20 runs after the increase, roughly 2.5x Opus. The
             DEV roundup cites around 62,000 output tokens per task for Argon against 27,000 for
-            Astra. If output volume drives your bill, the cliff makes Argon more expensive per fix
-            than Opus, not equal.
+            Astra. At equal token prices, that made Argon more expensive per fix than Opus.
           </p>
 
           <Card className="card-accent-left mb-6">
             <CardContent className="pt-6">
               <p className="text-lg leading-relaxed">
-                What I&apos;d do with the six weeks: run your own tasks on Argon now while
-                they&apos;re cheap, record pass rate and output tokens per task, and multiply the
-                output by $20/M. If it still beats Opus on pass rate for a task type, keep routing
-                that type to Argon in December. If it only won on price, it stops winning on
-                December 1.
+                If you kept Argon in a pipeline, re-measure it now. Your requests are running on Carbon, so
+                record pass rate and output tokens per task again and multiply the output by $20/M. Results
+                you collected on Argon before December 15 describe a model you can no longer call.
               </p>
             </CardContent>
           </Card>
@@ -623,32 +643,31 @@ export default function Gemini4ArgonAgenticCodingGuidePage() {
           </h2>
 
           <p className="text-lg leading-relaxed mb-6">
-            Argon takes <code>thinking_level</code> set to <code>low</code>, <code>medium</code>{" "}
-            or <code>high</code>, and the default is medium. Google&apos;s advice is to evaluate
-            all three with a high <code>max_output_tokens</code> and pick the lowest level that
-            clears your quality bar. Since thinking is billed as output, that choice is most of
-            your cost control.
+            Argon took <code>thinking_level</code> set to <code>low</code>, <code>medium</code>{" "}
+            or <code>high</code>, with medium as the default, and Carbon works the same way. Google&apos;s advice is
+            to evaluate all three with a high <code>max_output_tokens</code> and pick the lowest level that clears
+            your quality bar. Since thinking is billed as output, that choice is most of your cost control.
           </p>
 
           <p className="text-lg leading-relaxed mb-6">
-            Two details trip people coming from Gemini 3.5 Flash. First, Argon has no{" "}
-            <code>minimal</code> level. I sent one straight to the API to check:
+            Two details tripped people coming from Gemini 3.5 Flash. First, Argon had no{" "}
+            <code>minimal</code> level. I sent one straight to the API in October to check:
           </p>
 
           <CodeBlock language="bash" filename="terminal" code={probeCode} />
           <CodeBlock language="json" filename="response (HTTP 400)" code={probeOutput} />
 
           <p className="text-lg leading-relaxed mt-6 mb-6">
-            Second, the old numeric <code>thinkingBudget</code> still works. A couple of
-            third-party guides say it returns HTTP 400 on Argon. It didn&apos;t for me:{" "}
+            Second, the old numeric <code>thinkingBudget</code> still worked. A couple of
+            third-party guides said it returned HTTP 400 on Argon. It didn&apos;t for me:{" "}
             <code>{`{"thinkingBudget": 1024}`}</code> came back 200 with a normal answer and no
             warning header over REST. Google&apos;s docs say it maps to the nearest level with a
             warning, which the SDK may surface. Either way, switch to <code>thinking_level</code>,
             which is what Google&apos;s docs now recommend. Here&apos;s the shape
-            from Google&apos;s quickstart, with low as my starting point for coding:
+            from Google&apos;s quickstart, now with Carbon&apos;s model ID and low as my starting point:
           </p>
 
-          <CodeBlock language="python" filename="argon_call.py" code={sdkCode} />
+          <CodeBlock language="python" filename="carbon_call.py" code={sdkCode} />
 
           <h3 className="text-2xl font-semibold mt-8 mb-4">What I measured across the three levels</h3>
 
@@ -697,18 +716,19 @@ export default function Gemini4ArgonAgenticCodingGuidePage() {
         <section id="claude-code-setup" className="mb-16">
           <h2 className="text-3xl font-bold mb-6 flex items-center gap-3">
             <CategoryIcon icon="Terminal" size="md" />
-            How to run Gemini 4 Argon inside Claude Code
+            How to run Gemini 4 Carbon inside Claude Code
           </h2>
 
           <p className="text-lg leading-relaxed mb-6">
             Claude Code only speaks the Anthropic Messages API, and I didn&apos;t find an
-            Anthropic-compatible endpoint from Google. So Argon needs a gateway in front of it that
+            Anthropic-compatible endpoint from Google. So a Gemini model needs a gateway in front of it that
             translates. I used{" "}
             <Ext href="https://docs.litellm.ai/docs/tutorials/claude_non_anthropic_models">
               LiteLLM
             </Ext>{" "}
-            (version 1.106.0) running locally with Claude Code 2.1.303. This is the config I
-            tested, not a sketch.
+            (version 1.106.0) running locally with Claude Code 2.1.303 and Argon in October. The
+            config below has one change, the model ID, which is now <code>gemini-4-carbon</code>. I
+            haven&apos;t rerun it with Carbon.
           </p>
 
           <CodeBlock language="yaml" filename="litellm.yaml" code={litellmYaml} />
@@ -728,7 +748,7 @@ export default function Gemini4ArgonAgenticCodingGuidePage() {
           <h3 className="text-2xl font-semibold mt-8 mb-4">The caching error you&apos;ll hit first</h3>
 
           <p className="text-lg leading-relaxed mb-6">
-            My first run didn&apos;t include <code>DISABLE_PROMPT_CACHING</code>. It failed on
+            My first Argon run didn&apos;t include <code>DISABLE_PROMPT_CACHING</code>. It failed on
             the first request:
           </p>
 
@@ -737,14 +757,14 @@ export default function Gemini4ArgonAgenticCodingGuidePage() {
           <p className="text-lg leading-relaxed mt-6 mb-6">
             Here&apos;s the chain. Claude Code tags its system prompt and conversation with
             Anthropic <code>cache_control</code> breakpoints. LiteLLM translates those into Gemini
-            explicit caching. Argon doesn&apos;t support explicit caching, so it rejects the whole
-            request. <code>DISABLE_PROMPT_CACHING=1</code> stops Claude Code
+            explicit caching. Argon didn&apos;t support explicit caching, so it rejected the whole
+            request. Google&apos;s docs say Carbon doesn&apos;t support it either. <code>DISABLE_PROMPT_CACHING=1</code> stops Claude Code
             sending the markers. You don&apos;t lose caching: Gemini&apos;s implicit cache still
             kicks in on its own.
           </p>
 
           <p className="text-lg leading-relaxed mb-6">
-            With that set, I gave headless Claude Code a small job in a scratch folder: fix a
+            With that set, I gave headless Claude Code on Argon a small job in a scratch folder: fix a
             broken <code>add()</code> in <code>calc.py</code> and report the Next.js version in{" "}
             <code>package.json</code>. It finished in 6 turns and 75 seconds, made the right
             one-line edit, and answered correctly. The usage report showed 36,391 uncached input
@@ -754,7 +774,7 @@ export default function Gemini4ArgonAgenticCodingGuidePage() {
 
           <p className="text-lg leading-relaxed mb-6">
             Two things in that report are wrong, and you should know which. Claude Code put the
-            cost at $0.29, because it doesn&apos;t know Argon&apos;s prices (the model entry says{" "}
+            cost at $0.29, because it didn&apos;t know Argon&apos;s prices (the model entry said{" "}
             <code>costBasis: &quot;unknown&quot;</code>). Use your gateway&apos;s spend log or the
             Google Cloud billing page instead, as I covered in{" "}
             <Link href="/blog/claude-code-cost-tracking" className="project-link">
@@ -773,8 +793,8 @@ export default function Gemini4ArgonAgenticCodingGuidePage() {
             If you&apos;d rather use OpenRouter, the same guide sets{" "}
             <code>ANTHROPIC_BASE_URL=https://openrouter.ai/api</code>, your OpenRouter key in{" "}
             <code>ANTHROPIC_AUTH_TOKEN</code>, and an explicitly empty{" "}
-            <code>ANTHROPIC_API_KEY</code>, with <code>google/gemini-4-argon</code> as the model.
-            Watch the cache on the first run. paddo.dev saw one OpenRouter run cache only 59k of
+            <code>ANTHROPIC_API_KEY</code>, with <code>google/gemini-4-carbon</code> as the model.
+            Watch the cache on the first run. With Argon, paddo.dev saw one OpenRouter run cache only 59k of
             8.4M input tokens ($17.60), because the way system messages were moved into
             Gemini&apos;s prompt broke the prefix match. A local proxy fixed it: same run, $2.62,
             94% cache hits. In my LiteLLM run, 70% of input came from cache.
@@ -789,18 +809,18 @@ export default function Gemini4ArgonAgenticCodingGuidePage() {
           </h2>
 
           <p className="text-lg leading-relaxed mb-6">
-            Antigravity is Google&apos;s own agent harness and the zero-setup way to use Argon, if
-            your account qualifies. That part is unclear. Google&apos;s launch post lists
-            Antigravity access for AI Ultra subscribers. The{" "}
-            <Ext href="https://antigravity.google/blog/gemini-4-argon-in-google-antigravity">
-              Antigravity blog
-            </Ext>{" "}
-            says Pro and Ultra, plus eligible Gemini Enterprise plans. paddo.dev reports a
-            Workspace account being refused. Check your own account before planning around it.
+            Antigravity is Google&apos;s own agent harness. Argon is now listed there for Enterprise only, while
+            Gemini Carbon and Gemini Neon are on paid Pro and Ultra plans, according to{" "}
+            <Ext href="https://antigravity.google/docs/models">Google&apos;s model table</Ext> on December 26. For the
+            current setup, see my guide to{" "}
+            <Link href="/blog/gemini-helium-agentic-coding-guide" className="project-link">
+            Gemini Helium in Antigravity Orchestrator
+            </Link>
+            .
           </p>
 
           <p className="text-lg leading-relaxed mb-6">
-            The harness itself drew most of the complaints in the{" "}
+            At launch, the harness itself drew most of the complaints in the{" "}
             <Ext href="https://news.ycombinator.com/item?id=49913571">Hacker News launch thread</Ext>{" "}
             (1,705 points and 1,199 comments when I checked): no skills or subagents, weak
             permission controls, tool calls that hang, and forced compaction around 250k tokens.
@@ -818,37 +838,35 @@ export default function Gemini4ArgonAgenticCodingGuidePage() {
         <section id="routing" className="mb-16">
           <h2 className="text-3xl font-bold mb-6 flex items-center gap-3">
             <CategoryIcon icon="Split" size="md" />
-            When to route coding work to Argon vs Opus 5.5
+            Where Argon beat Opus 5.5, and what to use now
           </h2>
 
           <p className="text-lg leading-relaxed mb-6">
-            Send Argon the work where its benchmark lead is large and the task tolerates a slow,
-            wordy model. Keep Opus 5.5 on the tight loop. This is how I&apos;d split it today:
+            Argon was worth using where its benchmark lead was large and the task tolerated a slow, wordy model.
+            Opus 5.5 was better in the tight loop. This is how I split it in October, kept as a record:
           </p>
 
           <DataTable
-            head={["Task", "Route to", "Why"]}
+            head={["Task", "October pick", "Why"]}
             rows={[
               ["Reading a large codebase (256k+ tokens)", "Argon", "GraphWalks 256k-1M: 84.2% vs 66.8%"],
               ["Long multi-file changes with a test suite", "Argon (trial)", "DeepSWE lead; 16 vs 13 full passes on paddo.dev"],
               ["Terminal-heavy agent loops", "Opus 5.5", "Terminal-Bench 4.0: 66.4% vs 57.4%"],
               ["Screenshot-to-UI and layout work", "Opus 5.5", "0.831 vs 0.754 on paddo.dev's screenshot-to-HTML"],
               ["Interactive, latency-sensitive sessions", "Opus 5.5", "About 2x faster on the one change timed"],
-              ["Cheap bulk edits and subagent fan-out", "Sonnet 5.5", "Same $2/$10 as Argon now, 5.5x fewer output tokens"],
+              ["Cheap bulk edits and subagent fan-out", "Sonnet 5.5", "Same $2/$10 as Argon at the time, 5.5x fewer output tokens"],
             ]}
           />
 
           <p className="text-lg leading-relaxed mb-6">
-            The date changes the math. Until November 30, Argon is worth a trial on any task in
-            the first two rows, because it&apos;s cheap to be wrong. After December 1 it only earns
-            a place where it beats Opus on pass rate, since it no longer beats it on price. For the
-            Claude side of the routing setup, see{" "}
+            Today, treat the first two rows as tasks to test on Carbon, with no assumption that Argon&apos;s lead
+            carries over. For the Claude side of the routing setup, see{" "}
             <Link href="/blog/claude-code-fable-5-model-routing" className="project-link">
-              Claude Code model routing with Fable 5
+            Claude Code model routing with Fable 5
             </Link>
             . If you&apos;re comparing Google&apos;s cheaper tier, I measured the trade-offs in{" "}
             <Link href="/blog/gemini-3-5-flash-agentic-coding-guide" className="project-link">
-              Gemini 3.5 Flash for agentic coding
+            Gemini 3.5 Flash for agentic coding
             </Link>
             .
           </p>

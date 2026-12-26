@@ -25,7 +25,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       slug: 'gemini-4-argon-agentic-coding-guide',
-      lastModified: '2026-10-20',
+      lastModified: '2026-12-26',
     },
     {
       slug: 'macos-full-disk-access-ai-coding-agents',

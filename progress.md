@@ -885,3 +885,4 @@ Scout side (separate repo): build_dashboard.py emits canonical→bio + nav (abso
 - 2026-12-17 GSC site-fix tasks (ClickUp): robots.txt /_next unblocked, VideoObject uploadDate full ISO, /showcase noindex + out of sitemap (pushed to main)
 - 2026-12-24 amazon-ergo-agentic-coding-guide: written from docs (no hands-on run) and published to /blog
 - 2026-12-26 gemini-helium-agentic-coding-guide: written from docs plus 8 Helium/Hydrogen CLI runs (Orchestrator not run) and published to /blog
+- 2026-12-26 gemini-4-argon-agentic-coding-guide: updated for Argon's retirement, setup moved to gemini-4-carbon (not re-tested), October results kept as history

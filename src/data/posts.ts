@@ -137,7 +137,7 @@ export const posts: Post[] = [
     slug: 'gemini-4-argon-agentic-coding-guide',
     title: 'Gemini 4 Argon for Agentic Coding: When It Beats Opus 5.5',
     description:
-      'Gemini 4 Argon for agentic coding: $2/$10 until Nov 30, then Opus 5.5 pricing. Where it beats Opus, where it loses, and how to run it from Claude Code.',
+      'Gemini 4 Argon is retired: API calls now route to Carbon at $4/$20. My October tests against Opus 5.5, what to use instead, and the Claude Code setup.',
     datePublished: '2026-10-20',
     topics: ['coding-agents', 'claude-code'],
     readTime: '11 min read',
