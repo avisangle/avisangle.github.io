@@ -98,6 +98,15 @@ export const topics: Topic[] = [
 
 export const posts: Post[] = [
   {
+    slug: 'gemini-helium-agentic-coding-guide',
+    title: 'Gemini Helium in Antigravity Orchestrator: Setup, Cost, Limits',
+    description:
+      'Set up Gemini Helium as the Antigravity Orchestrator executor, pick a thinking level, and see independent benchmarks, API costs and the quota catch.',
+    datePublished: '2026-12-26',
+    topics: ['coding-agents'],
+    readTime: '10 min read',
+  },
+  {
     slug: 'amazon-ergo-agentic-coding-guide',
     title: 'Amazon Ergo in Claude Code: Bedrock Setup, Costs and Limits',
     description:

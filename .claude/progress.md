@@ -494,3 +494,6 @@
 
 ## 2026-12-24
 - Published blog post: "Amazon Ergo in Claude Code: Bedrock Setup, Costs and Limits" at /blog/amazon-ergo-agentic-coding-guide
+
+## 2026-12-26
+- Published blog post: "Gemini Helium in Antigravity Orchestrator: Setup, Cost, Limits" at /blog/gemini-helium-agentic-coding-guide

@@ -57,6 +57,13 @@ export default function BlogPage() {
             blogPost: [
               {
                 "@type": "BlogPosting",
+                headline: "Gemini Helium in Antigravity Orchestrator: Setup, Cost, Limits",
+                url: "https://avinashsangle.com/blog/gemini-helium-agentic-coding-guide",
+                datePublished: "2026-12-26",
+                author: { "@type": "Person", name: "Avinash Sangle" },
+              },
+              {
+                "@type": "BlogPosting",
                 headline: "Amazon Ergo in Claude Code: Bedrock Setup, Costs and Limits",
                 url: "https://avinashsangle.com/blog/amazon-ergo-agentic-coding-guide",
                 datePublished: "2026-12-24",
@@ -358,22 +365,22 @@ export default function BlogPage() {
           <h2 className="section-title mb-8">Featured Article</h2>
           <Card className="p-6">
             <div className="grid md:grid-cols-[1fr_2fr] gap-8 items-center">
-              <CategoryIcon icon="Cloud" size="xl" className="mx-auto" />
+              <CategoryIcon icon="Workflow" size="xl" className="mx-auto" />
               <div>
                 <p className="text-accent font-semibold mb-2">AI DEVELOPMENT</p>
-                <h3 className="text-2xl font-bold mb-4">Amazon Ergo in Claude Code: Bedrock Setup, Costs and Limits</h3>
+                <h3 className="text-2xl font-bold mb-4">Gemini Helium in Antigravity Orchestrator: Setup, Cost, Limits</h3>
                 <p className="text-muted-foreground mb-4 leading-relaxed">
-                  Amazon&apos;s open-weight coding model runs in Claude Code through OpenRouter or a
-                  LiteLLM proxy. How to pin that proxy, what a session costs against Claude when the
-                  cache misses, and where the benchmarks fall short.
+                  Gemini Neon plans, Gemini Helium does the edits. How to set it up, which thinking
+                  level to use, why the benchmarks disagree, and what one developer&apos;s quota log
+                  shows.
                 </p>
                 <div className="flex gap-4 items-center flex-wrap text-muted-foreground text-sm mb-4">
-                  <span className="flex items-center gap-1"><CategoryIcon icon="Calendar" size="sm" /> Dec 24, 2026</span>
+                  <span className="flex items-center gap-1"><CategoryIcon icon="Calendar" size="sm" /> Dec 26, 2026</span>
                   <span>•</span>
-                  <span className="flex items-center gap-1"><CategoryIcon icon="Clock" size="sm" /> 11 min read</span>
+                  <span className="flex items-center gap-1"><CategoryIcon icon="Clock" size="sm" /> 10 min read</span>
                 </div>
                 <Button asChild>
-                  <Link href="/blog/amazon-ergo-agentic-coding-guide">Read Article →</Link>
+                  <Link href="/blog/gemini-helium-agentic-coding-guide">Read Article →</Link>
                 </Button>
               </div>
             </div>
@@ -386,6 +393,26 @@ export default function BlogPage() {
         <div className="container-project">
           <h2 className="section-title mb-8">All Articles</h2>
           <div className="grid-2">
+            <Card className="card-hover">
+              <CardHeader>
+                <CategoryIcon icon="Workflow" size="lg" animation="pulse" />
+                <CardTitle>Gemini Helium in Antigravity Orchestrator: Setup, Cost, Limits</CardTitle>
+              </CardHeader>
+              <CardContent>
+                <p className="text-muted-foreground mb-4">
+                  Pair a planner with Gemini Helium in Antigravity, with measured thinking-level costs
+                  and a cost per solved task against Sonnet 5.6 and GPT.
+                </p>
+                <div className="flex gap-4 items-center flex-wrap text-muted-foreground text-sm mb-4">
+                  <span className="flex items-center gap-1"><CategoryIcon icon="Calendar" size="sm" /> Dec 26, 2026</span>
+                  <span>•</span>
+                  <span>10 min read</span>
+                </div>
+                <Link href="/blog/gemini-helium-agentic-coding-guide" className="project-link">
+                  Read Article →
+                </Link>
+              </CardContent>
+            </Card>
             <Card className="card-hover">
               <CardHeader>
                 <CategoryIcon icon="Cloud" size="lg" animation="pulse" />
