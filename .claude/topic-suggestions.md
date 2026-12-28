@@ -953,3 +953,31 @@ Searching "Gemini Helium agentic coding guide" and "Gemini Helium setup tutorial
 ### Suggested next step
 
 `/research-topic "gemini-helium-agentic-coding-guide"` to produce the full content brief with keyword strategy, FAQ candidates, and outline.
+
+---
+
+## 2026-12-28: Claude Opus 5.6 Agentic Coding Guide - Setup, Effort Levels, and Over-Testing Fixes
+
+**Suggested slug:** `claude-opus-5-6-agentic-coding-guide`
+**Status:** pending research
+
+### Why this topic, why now
+
+Anthropic released Claude Opus 5.6 and Sonnet 5.6 on December 21, 2026, at the same price as the 5.5 generation ($4/$20 and $2/$10 per million tokens respectively). The launch drew massive developer attention - the HN submission pulled around 685 points and 100+ comments, and coverage across The New Stack, CodeRabbit, 9to5Mac, and DataCamp followed within days. The most discussed developer pain point is Opus 5.6's tendency to over-test: Anthropic published a dedicated prompting guide with three levers to control it (CLAUDE.md rules, max_tokens at 128k, and time budgets). Independent benchmarks show Opus 5.6 at 57.6% on FrontierCode 2.0 and 73% on Terminal-Bench 4.1, with CodeRabbit's tests confirming it catches more code review issues than 5.5 at every effort level.
+
+### Search demand evidence
+
+- [Opus 5.6 and Sonnet 5.6 (anthropic.com)](https://news.ycombinator.com/item?id=50999634) - ~685 points, 102+ comments (Hacker News, posted 2026-12-22)
+- [Anthropic publishes prompting guide for Claude Opus 5.6 to reduce over-testing](https://cryptobriefing.com/anthropic-claude-opus-5-6-prompting-guide/) - CryptoBriefing coverage of the developer-facing prompting fixes
+- [Claude Opus 5.6 Tested](https://thenewstack.io/claude-opus-5-6-tested/) - The New Stack found Opus 5.6 completed coding tasks in half the time of Opus 5.5
+- [Claude Opus 5.6 and Sonnet 5.6 Code Review](https://coderabbit.ai/blog/claude-opus-sonnet-5-6-code-review) - CodeRabbit independent benchmark: Opus 5.6 catches 73.0% of issues at Low effort
+- [OpenAI had the lead for ten days, then Anthropic shipped Opus 5.6](https://ai.plainenglish.io/openai-had-the-lead-for-ten-days-then-anthropic-shipped-opus-5-6-894bf7cfbb50) - Narrative framing the GPT-6.3 Astra vs Opus 5.6 race
+- [Claude Opus 5.6 announcement](https://www.anthropic.com/news/claude-opus-5-6) - Official Anthropic launch page
+
+### Competition check
+
+Searching "Claude Opus 5.6 agentic coding guide" turns up Product Compass's general overview, Promptessor's prompting guide summary, and several benchmark listicles (DataCamp, ComputingForGeeks). None provide a practitioner walkthrough covering CLAUDE.md rules for the over-testing problem, effort-level tuning for different task types, when to route to Sonnet 5.6 vs Opus 5.6 based on cost-per-task, or real workflow patterns with the new model. The blog's existing Claude Code content (CLAUDE.md guide, Fable 5 routing, cost tracking, dynamic workflows) creates a strong internal link cluster for this topic.
+
+### Suggested next step
+
+`/research-topic "claude-opus-5-6-agentic-coding-guide"` to produce the full content brief with keyword strategy, FAQ candidates, and outline.
