@@ -953,3 +953,32 @@ Searching "Gemini Helium agentic coding guide" and "Gemini Helium setup tutorial
 ### Suggested next step
 
 `/research-topic "gemini-helium-agentic-coding-guide"` to produce the full content brief with keyword strategy, FAQ candidates, and outline.
+
+---
+
+## 2026-12-30: Claude Opus 5.6 Safety Rerouting Guide - Detecting and Handling Classifier Redirects in Production
+
+**Suggested slug:** `claude-opus-5-6-safety-rerouting-guide`
+**Status:** pending research
+
+### Why this topic, why now
+
+Anthropic launched Claude Opus 5.6 on December 21, 2026, as the new default model on Pro, Max, Ultra, and Team plans. It ships with a multi-tier safety rerouting system that silently redirects flagged requests to older models based on risk category: biology requests go to Opus 5, cryptography and LLM pretraining requests go to Opus 5.5, and cybersecurity requests reportedly go to Opus 4.8. Anthropic's system card says Opus 5.6 crossed its CB-2 biological-risk threshold without safeguards, which delayed public release. Within nine days of launch, developers are reporting false positives from the pretraining classifier catching routine ML and tokenizer work. The model also introduces new Verification Programs (Cyber, Life Sciences) that vetted professionals can apply to for wider access, but documentation for these programs is scattered across help center pages. Every existing article about Opus 5.6 (15+ published within the first week) covers benchmarks, pricing, or general features. Not one walks a developer through the production workflow: detecting when a reroute happened in API responses, handling the quality downgrade in agentic loops, structuring prompts to minimize false positives, or applying for verification programs.
+
+### Search demand evidence
+
+- [Claude Opus 5.6 and Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) - Official Anthropic launch announcement, December 21, 2026. Describes the safety rerouting system and verification programs.
+- [Introducing Claude Opus 5.6 and Sonnet 5.6 - Hacker News](https://news.ycombinator.com/item?id=50997907) - Active discussion thread (posted Dec 22, 2026). Developers praising 3D modeling capabilities while expressing frustration with the safety classifiers.
+- [Claude Opus 5.6 is Capable but Troubled](https://www.lesswrong.com/posts/unH7hniKxLozs4qdh/claude-opus-5-6-is-capable-but-troubled) - LessWrong analysis. Frames Opus 5.6 as the strongest model on benchmarks but troubled by safety restrictions that affect real workflows.
+- [Claude Opus 5.6 Tops Benchmarks While Guardrails Frustrate Users](https://aiweekly.co/alerts/claude-opus-56-tops-benchmarks-while-guardrails-frustrate-users) - AI Weekly, December 2026. Headline captures the core developer tension.
+- [Why did Claude switch models in my chat?](https://www.nacionale.com/en/articles/why-did-claude-switch-models-opus-5-6-fallback-opus-5-5-flagged-message-how-to-turn-off) - Nacionale, December 2026. User-facing explainer showing active search demand from developers hitting the reroute for the first time.
+- [Anthropic's Claude 5.6 models arrive under a cloud of new research restrictions](https://zeli.app/story/50999634.md) - Hacker News discussion on the research restriction angle, December 2026.
+- [Claude Opus 5.6 Safeguards: Classifiers, Redirects, Trigger Rates](https://munderdiffl.in/blog/claude-opus-5-6-safeguards/) - Munderdiffl, December 2026. News coverage of the rerouting system with trigger rate estimates, but no practitioner guidance for handling it in production.
+
+### Competition check
+
+Searching "Claude Opus 5.6 safety rerouting guide" and "Claude Opus 5.6 classifier redirect handle API" returns 15+ news articles and feature overviews (BetaNews, DataCamp, NeuralTrust, SystemDesign Academy, Layer3Labs, FelloAI, Honra, CodingPass). All describe what gets rerouted and to which model. None cover the practitioner workflow: how the API response indicates a reroute happened (model ID in response metadata vs requested model), how to build retry logic that escalates to a different prompt structure rather than hitting the classifier again, the cost implications of being rerouted to a cheaper model (Opus 4.8 is $3/$15 vs Opus 5.6 at $4/$20), how to audit Claude Code sessions for silent reroutes, the application process for Cyber and Life Sciences Verification Programs, or how to structure CLAUDE.md files to avoid tripping the pretraining classifier with routine ML project context. The blog's existing `claude-code-fable-5-model-routing` suggestion covers Fable 5's simpler classifier system and fallback chain configuration - this post would cover the distinct and more complex Opus 5.6 safety architecture that affects all Claude users, not just Fable 5 adopters.
+
+### Suggested next step
+
+`/research-topic "claude-opus-5-6-safety-rerouting-guide"` to produce the full content brief with keyword strategy, FAQ candidates, and outline.
