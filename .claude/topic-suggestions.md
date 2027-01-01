@@ -953,3 +953,32 @@ Searching "Gemini Helium agentic coding guide" and "Gemini Helium setup tutorial
 ### Suggested next step
 
 `/research-topic "gemini-helium-agentic-coding-guide"` to produce the full content brief with keyword strategy, FAQ candidates, and outline.
+
+---
+
+## 2027-01-01: Open-Source Computer-Use Agents - Setting Up Your Own Skydive Alternative
+
+**Suggested slug:** `open-source-computer-use-agents-guide`
+**Status:** pending research
+
+### Why this topic, why now
+
+OpenAI launched Skydive on December 14, 2026 - a voice-controlled computer-use feature in the ChatGPT desktop app that streams your screen and mic to OpenAI's servers, requires the $100/month Pro tier, and is macOS-only (with Windows added December 18). Within 48 hours, a wave of open-source alternatives appeared: Freefall (reverse-engineered in under an hour), Dardo (a 32MB Rust rewrite with local speech recognition), Spacedive (built on Gemini Live), OpenSkydive (cross-platform, MIT-licensed, any model provider), and others. Then on December 22, CMU's L3 Lab released FlashCUA, an Apache 2.0 stack that turns off-the-shelf open vision-language models like Qwen4-35B into real-time computer-use agents without retraining - averaging 219ms per action versus Skydive's 504ms in a click-target benchmark, though at a 12% accuracy trade-off on OSWorld. The CUA framework (trycua/cua) passed 32k GitHub stars. This is the hottest developer tooling topic of the past two weeks, and no practitioner's guide exists that compares the options, shows how to set one up end to end, and gives honest cost and accuracy trade-offs.
+
+### Search demand evidence
+
+- [Skydive (HN launch thread)](https://news.ycombinator.com/item?id=50895017) - Hacker News front page, posted 2026-12-14. Comments debated the $100/month lock-in, privacy concerns with screen streaming, and whether APIs plus MCP would be a better architecture.
+- [I Replicated OpenAI's Skydive in 6 Hours](https://news.ycombinator.com/item?id=50918944) - Hacker News front page, posted ~2026-12-15. Demonstrated that the core pattern (screen capture + VLM + action execution) is reproducible with open tools.
+- [Show HN: Dardo, a super fast open source Rust reimplementation of Skydive](https://news.ycombinator.com/item?id=51011192) - Hacker News Show HN, posted ~2026-12-22. A 32MB binary with local speech recognition, built for Apple Silicon.
+- [CMU releases open-source FlashCUA for real-time computer-use agents](https://letsdatascience.com/news/cmu-releases-open-source-flashcua-for-real-time-computer-use-8fdc491b) - Published 2026-12-22. Qwen4-35B on a single B300 at ~100ms latency per action step.
+- [Open-source Go alternative to Skydive](https://news.ycombinator.com/item?id=50920909) - 281 points, 122 comments per a secondary source. Discussed efficiency of screen-based AI versus APIs and MCP.
+- [Ask HN: What are you building in your Christmas holidays?](https://news.ycombinator.com/item?id=51080177) - Multiple developers reported building local voice-controlled desktop agents over the holidays.
+- [CUA framework (trycua/cua)](https://github.com/trycua/cua) - 32.3k GitHub stars. Open-source drivers, cross-OS sandboxes, and benchmarks for computer-use agents.
+
+### Competition check
+
+Searching "open source computer use agent setup guide" and "Skydive alternative developer tutorial" returns thin "what is Skydive" explainers (honeyhive.ai, simular.ai, dev.to), listicles of open-source CU agents (fazm.ai, geekchamp.com), and CMU FlashCUA news coverage (wccftech, cryptobriefing). None provide a single practitioner's guide that covers: how to pick the right open-source CU agent for your use case (local-first vs cloud, voice vs text, macOS vs cross-platform), a working setup walkthrough, the architectural patterns (omni-VLA vs grounding vs screenshot-action loop), honest accuracy-versus-speed trade-offs with benchmark numbers, cost comparison (local GPU inference vs API calls vs Skydive's $100/month), and MCP integration for connecting these agents to your existing tool stack. The blog's existing macOS Full Disk Access guide, agent sandboxing post, and MCP content create a natural content cluster.
+
+### Suggested next step
+
+`/research-topic "open-source-computer-use-agents-guide"` to produce the full content brief with keyword strategy, FAQ candidates, and outline.
